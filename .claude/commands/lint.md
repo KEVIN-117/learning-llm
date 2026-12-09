@@ -1,8 +1,17 @@
 ---
-description: Revisión completa de la wiki (semanal)
+description: Revisión semanal de salud de la wiki (auditor-wiki → aprobación → redactor-wiki → bibliotecario)
 disable-model-invocation: true
 ---
-1. Revisa toda `wiki/` contra `index.md` y `raw/`. Busca contradicciones entre páginas, afirmaciones superadas por fuentes más nuevas, páginas huérfanas, conceptos mencionados sin página, enlaces que faltan, afirmaciones sin fuente y entradas de `index.md` sin página o páginas sin entrada.
-2. Dame el informe agrupado por tipo, con la página y el arreglo propuesto. No toques nada.
-3. Aplica solo los arreglos que apruebe. Respeta `revisado: true`. No borres páginas sin preguntarme.
-4. Entrada en `log.md` con lo aplicado. Propón el commit `wiki: lint | <fecha>`.
+
+Lint semanal de la wiki.
+
+1. Obtén la fecha con `date +%F`.
+2. Delega en **auditor-wiki** la revisión completa.
+3. Revisa su informe (descarta lo que no tenga evidencia) y preséntamelo agrupado en:
+   - **Arreglos mecánicos** (enlaces, índice, frontmatter): propón aplicarlos todos juntos.
+   - **Decisiones mías** (contradicciones, páginas `revisado: true`, páginas que conviene dividir): una por una.
+   - **Fuentes a buscar** (huecos que una fuente nueva cubriría).
+   **Espera mi aprobación.** No toques nada antes.
+4. Delega en **redactor-wiki** los arreglos aprobados y revisa lo que hizo. No borres páginas sin preguntarme.
+5. Delega en **bibliotecario**: operación `lint`, título `Revisión semanal`, fecha y archivos modificados.
+6. Propón el commit `wiki: lint | Revisión semanal <fecha>`.

@@ -24,24 +24,14 @@ Trabaja siempre en español. Este vault es mi sistema de aprendizaje y una LLM W
 
 ## Formatos
 
-- Archivos en kebab-case, sin tildes, con el término técnico como se usa (`agent-loop.md`, `teorema-cap.md`). Las páginas de `wiki/fuentes/` llevan el prefijo de origen: `rmsh-`, `ddia-`, `coursera-`.
+- Archivos en kebab-case, sin tildes, con el término técnico como se usa (`agent-loop.md`, `teorema-cap.md`).
+- Las páginas de `wiki/fuentes/` llevan un prefijo de origen, por ejemplo `rmsh-`, `ddia-`, `coursera-` o `gist-`.
 - Enlaces: `[[nombre]]` sin ruta, salvo los IDs de tarjeta, que siempre llevan carpeta: `[[cards/F2-06]]`, `[[mis-notas/F2-06]]`, `[[wiki/lint/F2-06]]`. Antes de crear una página fuera de `wiki/lint/`, comprueba que su nombre no exista ya en el vault.
 - Fechas: obtenlas con `date +%F`; nunca las supongas.
-- Frontmatter de la wiki:
-    
-    ```yaml
-    tipo: concepto        # concepto | tecnologia | fuente | comparativa | sintesis | lint
-    fuentes: ["[[ddia-cap-05]]"]
-    fases: [F2]
-    tarjetas: ["[[cards/F2-06]]"]
-    relacionados: []
-    actualizado: 2026-12-08
-    revisado: false       # true = corregida a mano por mí
-    ```
-    
+- Páginas nuevas de la wiki: usa la plantilla de su tipo en `.claude/plantillas/`. El frontmatter va con listas por líneas, como lo guarda Obsidian.
 - Página de concepto (máximo ~500 palabras; si crece más, divídela en subconceptos): Definición (2–3 frases) · Por qué importa (con tarjetas) · Cómo funciona (citando) · Relación con otros conceptos · Errores comunes · Contradicciones o matices.
 - `index.md`: `- [[nombre]]: resumen de una línea`, en su sección.
-- `log.md`: `## [AAAA-MM-DD] operación | Título` + Páginas creadas / Páginas actualizadas / Notas. Operaciones: ingest, query, lint, lint-dirigido, sintesis, clase.
+- `log.md`: `## [AAAA-MM-DD] operación | Título` y debajo la lista `- Páginas creadas: …` / `- Páginas actualizadas: …` / `- Notas: …`. Operaciones: ingest, query, lint, lint-dirigido, sintesis, clase.
 
 ## Tarjetas
 
@@ -50,6 +40,22 @@ De `cards/<ID>.md` usas `conceptos`, `fuentes`, `modo_agente`, `fase`, `depende_
 ## Operaciones
 
 Los procedimientos están en `.claude/commands/`: `/ingest`, `/query`, `/lint`, `/lint-dirigido`, `/sintesis`, `/clase`. En ingest y lint, propón primero y espera mi confirmación antes de escribir.
+
+## Orquestación
+
+Tú (sesión principal) orquestas, hablas conmigo y revisas. El trabajo mecánico va a subagentes de `.claude/agents/`:
+
+| Subagente | Modelo | Para qué |
+|---|---|---|
+| `lector-fuentes` | sonnet | Extraer ideas, conceptos y datos de una fuente de `raw/` (solo lectura) |
+| `redactor-wiki` | sonnet | Escribir páginas de `wiki/` según un plan ya aprobado |
+| `bibliotecario` | haiku | `index.md`, `log.md` y revisión de enlaces |
+| `auditor-wiki` | sonnet | Informe de salud de la wiki (solo lectura) |
+| `redactor-clases` | sonnet | Borradores Marp en `clases/` |
+
+- **No delegues**: el lint dirigido, la síntesis de fase, la conversación conmigo ni la revisión final de lo que escriben los subagentes.
+- Pásales siempre la fecha de hoy y el contexto que necesitan; no ven esta conversación.
+- Revisa lo que devuelven antes de darlo por bueno. Si un subagente se salta una regla, corrige o repite la tarea.
 
 ## Git
 
