@@ -1,13 +1,17 @@
 ---
 tipo: concepto
-fuentes: ["[[gist-karpathy-llm-wiki]]"]
-fases: [F0]
-tarjetas: ["[[cards/F0-01]]"]
-relacionados: ["[[rag]]", "[[obsidian]]"]
+fuentes:
+  - "[[gist-karpathy-llm-wiki]]"
+fases:
+  - F0
+tarjetas:
+  - "[[cards/F0-01]]"
+relacionados:
+  - "[[rag]]"
+  - "[[obsidian]]"
 actualizado: 2026-12-09
 revisado: false
 ---
-
 # LLM Wiki
 
 ## Definición
