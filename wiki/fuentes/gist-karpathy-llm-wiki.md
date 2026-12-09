@@ -11,7 +11,10 @@ revisado: false
 # Gist de Karpathy: «LLM Wiki»
 
 - **Archivo en raw:** [[karpathy-llm-wiki]] (`raw/docs/karpathy-llm-wiki.md`)
-- **Autor:** Andrej Karpathy
+- **Autor y origen:** pendientes de confirmar en `raw/`.
+
+> [!note] Sin fuente en raw/
+> El archivo de `raw/` no indica autor, URL ni que sea un gist. Que sea un gist de Andrej Karpathy viene de conocimiento externo, no de la fuente. Se confirmará cuando el archivo de `raw/` tenga esos metadatos.
 - **Tipo:** «idea file»: describe el patrón en abstracto, sin una implementación concreta, para pegarlo en un agente (Codex, Claude Code, OpenCode…) y construir con él la versión propia.
 
 ## Resumen

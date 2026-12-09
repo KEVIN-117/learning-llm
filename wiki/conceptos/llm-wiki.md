@@ -51,4 +51,4 @@ Patrón para construir una base de conocimiento personal en el que un LLM **cons
 
 - **¿Quién escribe la wiki?** El autor dice que el humano «nunca (o rara vez)» la escribe: no es una prohibición absoluta. En equipos menciona «humanos en el bucle» que revisan los cambios ([[gist-karpathy-llm-wiki]]).
 - **Ingest supervisado o por lotes:** el autor prefiere ingerir una fuente cada vez y supervisando, pero admite hacerlo por lotes con menos supervisión ([[gist-karpathy-llm-wiki]]).
-- **Límite de escala del índice:** «~100 fuentes, cientos de páginas» es una estimación del autor, no algo medido ([[gist-karpathy-llm-wiki]]).
+- **Límite de escala del índice:** «~100 fuentes, cientos de páginas» es la escala a la que, según el autor, el índice funciona «sorprendentemente bien». La fuente lo presenta como experiencia, sin datos, y no como un límite ([[gist-karpathy-llm-wiki]]).
