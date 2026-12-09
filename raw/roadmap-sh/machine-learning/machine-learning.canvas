@@ -1,0 +1,3593 @@
+{
+	"nodes": [
+		{
+			"id": "grupo-01",
+			"type": "group",
+			"label": "1. Introduction",
+			"x": 420,
+			"y": -40,
+			"width": 810,
+			"height": 368
+		},
+		{
+			"id": "grupo-02",
+			"type": "group",
+			"label": "2. Mathematical Foundations",
+			"x": 420,
+			"y": 488,
+			"width": 1160,
+			"height": 1824
+		},
+		{
+			"id": "grupo-03",
+			"type": "group",
+			"label": "3. Programming Fundamentals",
+			"x": 420,
+			"y": 2472,
+			"width": 1160,
+			"height": 1304
+		},
+		{
+			"id": "grupo-04",
+			"type": "group",
+			"label": "4. Data Collection and Data Cleaning",
+			"x": 420,
+			"y": 3936,
+			"width": 1160,
+			"height": 1640
+		},
+		{
+			"id": "grupo-05",
+			"type": "group",
+			"label": "5. Machine Learning",
+			"x": 420,
+			"y": 5736,
+			"width": 1160,
+			"height": 1304
+		},
+		{
+			"id": "grupo-06",
+			"type": "group",
+			"label": "6. Supervised Learning",
+			"x": 420,
+			"y": 7200,
+			"width": 1570,
+			"height": 1096
+		},
+		{
+			"id": "grupo-07",
+			"type": "group",
+			"label": "7. Unsupervised Learning",
+			"x": 420,
+			"y": 8456,
+			"width": 1570,
+			"height": 680
+		},
+		{
+			"id": "grupo-08",
+			"type": "group",
+			"label": "8. Reinforcement Learning",
+			"x": 420,
+			"y": 9296,
+			"width": 1160,
+			"height": 472
+		},
+		{
+			"id": "grupo-09",
+			"type": "group",
+			"label": "9. Model Evaluation",
+			"x": 420,
+			"y": 9928,
+			"width": 1160,
+			"height": 1200
+		},
+		{
+			"id": "grupo-10",
+			"type": "group",
+			"label": "10. Deep Learning",
+			"x": 420,
+			"y": 11288,
+			"width": 1570,
+			"height": 2448
+		},
+		{
+			"id": "grupo-11",
+			"type": "group",
+			"label": "11. Advanced Concepts in ML",
+			"x": 420,
+			"y": 13896,
+			"width": 1160,
+			"height": 888
+		},
+		{
+			"id": "titulo",
+			"type": "text",
+			"text": "# Machine Learning\n\nStep by step guide to becoming a Machine Learning Engineer.",
+			"x": 0,
+			"y": -460,
+			"width": 300,
+			"height": 260,
+			"color": "1"
+		},
+		{
+			"id": "procedencia",
+			"type": "file",
+			"file": "raw/roadmap-sh/machine-learning/_procedencia.md",
+			"width": 420,
+			"x": 380,
+			"y": -460,
+			"height": 260
+		},
+		{
+			"id": "leyenda",
+			"type": "text",
+			"width": 480,
+			"text": "### Leyenda\n\n- Amarillo intenso: *topic* · amarillo claro: *subtopic* (cada tarjeta es su nota)\n- Negrita sin color: agrupador o etiqueta de roadmap.sh (sin nota propia)\n- Morado: enlace a otro roadmap · flechas grises: ruta de etapas\n- Naranja *mismo tema* / *relacionado*: añadido, no está en roadmap.sh",
+			"x": 840,
+			"y": -460,
+			"height": 260
+		},
+		{
+			"id": "relacionados",
+			"type": "text",
+			"width": 360,
+			"color": "#4136D6",
+			"text": "**Related Roadmaps**\n\n- [AI Engineer Roadmap](https://roadmap.sh/ai-engineer)\n- [MLOps Roadmap](https://roadmap.sh/mlops)\n- [AI and Data Scientist Roadmap](https://roadmap.sh/ai-data-scientist)",
+			"x": 1360,
+			"y": -460,
+			"height": 260
+		},
+		{
+			"id": "etapa-01",
+			"type": "text",
+			"text": "## 1. Introduction",
+			"x": 0,
+			"y": 0,
+			"width": 300,
+			"height": 110,
+			"color": "6"
+		},
+		{
+			"id": "MEL6y3vwiqwAV6FQihF34",
+			"type": "file",
+			"file": "raw/roadmap-sh/machine-learning/introduction@MEL6y3vwiqwAV6FQihF34.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 104,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "FgzPlLUfGdlZPvPku0-Xl",
+			"type": "file",
+			"file": "raw/roadmap-sh/machine-learning/what-is-an-ml-engineer@FgzPlLUfGdlZPvPku0-Xl.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 0,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "GHO6lN3GTiIRH1P70IRaZ",
+			"type": "file",
+			"file": "raw/roadmap-sh/machine-learning/ml-engineer-vs-ai-engineer@GHO6lN3GTiIRH1P70IRaZ.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 104,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "BzZd-d5t63dY97SRSIb0J",
+			"type": "file",
+			"file": "raw/roadmap-sh/machine-learning/skills-and-responsibilities@BzZd-d5t63dY97SRSIb0J.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 208,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etapa-02",
+			"type": "text",
+			"text": "## 2. Mathematical Foundations",
+			"x": 0,
+			"y": 528,
+			"width": 300,
+			"height": 110,
+			"color": "6"
+		},
+		{
+			"id": "etiqueta-005",
+			"type": "text",
+			"text": "**Mathematical Foundations**",
+			"x": 460,
+			"y": 1372,
+			"width": 260,
+			"height": 56
+		},
+		{
+			"id": "83UDoO1vC0LjL-qpI0Jh-",
+			"type": "file",
+			"file": "raw/roadmap-sh/machine-learning/linear-algebra@83UDoO1vC0LjL-qpI0Jh-.md",
+			"color": "#FDFF00",
+			"x": 810,
+			"y": 736,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "1IhaXJxNREq2HA1nT-lMM",
+			"type": "file",
+			"file": "raw/roadmap-sh/machine-learning/matrix--matrix-operations@1IhaXJxNREq2HA1nT-lMM.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 528,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "d7J8GEkut61NDGRzROJoP",
+			"type": "file",
+			"file": "raw/roadmap-sh/machine-learning/scalars-vectors-tensors@d7J8GEkut61NDGRzROJoP.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 632,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "yGs2h10gZcO4GMaWfI3uW",
+			"type": "file",
+			"file": "raw/roadmap-sh/machine-learning/singular-value-decomposition@yGs2h10gZcO4GMaWfI3uW.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 736,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "XmnWnPE1sVXheuc-M_Ew7",
+			"type": "file",
+			"file": "raw/roadmap-sh/machine-learning/determinants-inverse-of-matrix@XmnWnPE1sVXheuc-M_Ew7.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 840,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "3p98Uwf8gyALDr-89lBEZ",
+			"type": "file",
+			"file": "raw/roadmap-sh/machine-learning/eigenvalues-diagonalization@3p98Uwf8gyALDr-89lBEZ.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 944,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "wHlEinHuRARp5OfSulpA-",
+			"type": "file",
+			"file": "raw/roadmap-sh/machine-learning/calculus@wHlEinHuRARp5OfSulpA-.md",
+			"color": "#FDFF00",
+			"x": 810,
+			"y": 1152,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "GN6SnI7RXIeW8JeD-qORW",
+			"type": "file",
+			"file": "raw/roadmap-sh/machine-learning/derivatives-partial-derivatives@GN6SnI7RXIeW8JeD-qORW.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 1048,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "jJukG4XxfFcID_VlQKqe-",
+			"type": "file",
+			"file": "raw/roadmap-sh/machine-learning/chain-rule-of-derivation@jJukG4XxfFcID_VlQKqe-.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 1152,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "3BxbkrBp8veZj38zdwN8s",
+			"type": "file",
+			"file": "raw/roadmap-sh/machine-learning/gradient-jacobian-hessian@3BxbkrBp8veZj38zdwN8s.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 1256,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "N_vLjBVdsGsoePtqlqh2w",
+			"type": "file",
+			"file": "raw/roadmap-sh/machine-learning/discrete-mathematics@N_vLjBVdsGsoePtqlqh2w.md",
+			"color": "#FDFF00",
+			"x": 810,
+			"y": 1360,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "5DiaZkljhHAGPi9DkaH3b",
+			"type": "file",
+			"file": "raw/roadmap-sh/machine-learning/statistics@5DiaZkljhHAGPi9DkaH3b.md",
+			"color": "#FDFF00",
+			"x": 810,
+			"y": 1620,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "P32Rmnln5NCFWz4LP0k05",
+			"type": "file",
+			"file": "raw/roadmap-sh/machine-learning/basic-concepts@P32Rmnln5NCFWz4LP0k05.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 1464,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "ZaoZ2XxicKuTDn4uxe52L",
+			"type": "file",
+			"file": "raw/roadmap-sh/machine-learning/descriptive-statistics@ZaoZ2XxicKuTDn4uxe52L.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 1568,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "MYZUJ1uHIaRd1Gb4ORzwG",
+			"type": "file",
+			"file": "raw/roadmap-sh/machine-learning/graphs--charts@MYZUJ1uHIaRd1Gb4ORzwG.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 1672,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "DUIrJwuYHlhJvZJT2acaY",
+			"type": "file",
+			"file": "raw/roadmap-sh/machine-learning/inferential-statistics@DUIrJwuYHlhJvZJT2acaY.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 1776,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "tP0oBkjvJC9hrtARkgLon",
+			"type": "file",
+			"file": "raw/roadmap-sh/machine-learning/probability@tP0oBkjvJC9hrtARkgLon.md",
+			"color": "#FDFF00",
+			"x": 810,
+			"y": 2036,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "p8q1Gtt9x19jw5_-YjAGh",
+			"type": "file",
+			"file": "raw/roadmap-sh/machine-learning/basics-of-probability@p8q1Gtt9x19jw5_-YjAGh.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 1880,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "7o6g0wQxHH9i9MMCoDq2C",
+			"type": "file",
+			"file": "raw/roadmap-sh/machine-learning/bayes-theorem@7o6g0wQxHH9i9MMCoDq2C.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 1984,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "P576TdYcbE6v3RpJntiKw",
+			"type": "file",
+			"file": "raw/roadmap-sh/machine-learning/random-variances-pdfs@P576TdYcbE6v3RpJntiKw.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 2088,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "WLlZE_vto-CYY5GLV_w7o",
+			"type": "file",
+			"file": "raw/roadmap-sh/machine-learning/types-of-distribution@WLlZE_vto-CYY5GLV_w7o.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 2192,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etapa-03",
+			"type": "text",
+			"text": "## 3. Programming Fundamentals",
+			"x": 0,
+			"y": 2512,
+			"width": 300,
+			"height": 110,
+			"color": "6"
+		},
+		{
+			"id": "etiqueta-028",
+			"type": "text",
+			"text": "**Programming Fundamentals**",
+			"x": 460,
+			"y": 3096,
+			"width": 260,
+			"height": 56
+		},
+		{
+			"id": "qDn1elMoPIBgQSCWiYkLI",
+			"type": "file",
+			"file": "raw/roadmap-sh/machine-learning/python@qDn1elMoPIBgQSCWiYkLI.md",
+			"color": "#FDFF00",
+			"x": 810,
+			"y": 2512,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "enlace-029",
+			"type": "text",
+			"text": "↗ [Python Roadmap](https://roadmap.sh/python-data-analysis)",
+			"color": "#4136D6",
+			"x": 1220,
+			"y": 2512,
+			"width": 260,
+			"height": 56
+		},
+		{
+			"id": "hWA7RtuqltMTmHdcCnmES",
+			"type": "file",
+			"file": "raw/roadmap-sh/machine-learning/basic-syntax@hWA7RtuqltMTmHdcCnmES.md",
+			"color": "#FDFF00",
+			"x": 810,
+			"y": 2876,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "dEFLBGpiH6nbSMeR7ecaT",
+			"type": "file",
+			"file": "raw/roadmap-sh/machine-learning/variables-and-data-types@dEFLBGpiH6nbSMeR7ecaT.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 2616,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "R9DQNc0AyAQ2HLpP4HOk6",
+			"type": "file",
+			"file": "raw/roadmap-sh/machine-learning/data-structures@R9DQNc0AyAQ2HLpP4HOk6.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 2720,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "Dvy7BnNzK55qbh_SgOk8m",
+			"type": "file",
+			"file": "raw/roadmap-sh/machine-learning/loops@Dvy7BnNzK55qbh_SgOk8m.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 2824,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "NP1kjSk0ujU0Gx-ajNHlR",
+			"type": "file",
+			"file": "raw/roadmap-sh/machine-learning/conditionals@NP1kjSk0ujU0Gx-ajNHlR.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 2928,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "fNTb9y3zs1HPYclAmu_Wv",
+			"type": "file",
+			"file": "raw/roadmap-sh/machine-learning/exceptions@fNTb9y3zs1HPYclAmu_Wv.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 3032,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "-DJgS6l2qngfwurExlmmT",
+			"type": "file",
+			"file": "raw/roadmap-sh/machine-learning/functions-builtin-functions@-DJgS6l2qngfwurExlmmT.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 3136,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "nN9BumBHi-c9HKFlgL2GH",
+			"type": "file",
+			"file": "raw/roadmap-sh/machine-learning/object-oriented-programming@nN9BumBHi-c9HKFlgL2GH.md",
+			"color": "#FDFF00",
+			"x": 810,
+			"y": 3240,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "ybqwtlHG4HMm5lyUKW2SO",
+			"type": "file",
+			"file": "raw/roadmap-sh/machine-learning/essential-libraries@ybqwtlHG4HMm5lyUKW2SO.md",
+			"color": "#FDFF00",
+			"x": 810,
+			"y": 3500,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "nKE9sO-f2fdMiuLu2xby1",
+			"type": "file",
+			"file": "raw/roadmap-sh/machine-learning/numpy@nKE9sO-f2fdMiuLu2xby1.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 3344,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "PnOoShqB3z4LuUvp0Gh2e",
+			"type": "file",
+			"file": "raw/roadmap-sh/machine-learning/pandas@PnOoShqB3z4LuUvp0Gh2e.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 3448,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "OXbATvlhBXTQ1iRGwPUfb",
+			"type": "file",
+			"file": "raw/roadmap-sh/machine-learning/matplotlib@OXbATvlhBXTQ1iRGwPUfb.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 3552,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "VYVLUxhp3XxxknNr5V966",
+			"type": "file",
+			"file": "raw/roadmap-sh/machine-learning/seaborn@VYVLUxhp3XxxknNr5V966.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 3656,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etapa-04",
+			"type": "text",
+			"text": "## 4. Data Collection and Data Cleaning",
+			"x": 0,
+			"y": 3976,
+			"width": 300,
+			"height": 110,
+			"color": "6"
+		},
+		{
+			"id": "etiqueta-046",
+			"type": "text",
+			"text": "**Data Collection**",
+			"x": 460,
+			"y": 4456,
+			"width": 260,
+			"height": 56
+		},
+		{
+			"id": "-oRH7LgigHcfBkNF1xwxh",
+			"type": "file",
+			"file": "raw/roadmap-sh/machine-learning/data-sources@-oRH7LgigHcfBkNF1xwxh.md",
+			"color": "#FDFF00",
+			"x": 810,
+			"y": 4184,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "VdMhrAi48V-JXw544YTKI",
+			"type": "file",
+			"file": "raw/roadmap-sh/machine-learning/databases-sql-no-sql@VdMhrAi48V-JXw544YTKI.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 3976,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "cxTriSZvrmXP4axKynIZW",
+			"type": "file",
+			"file": "raw/roadmap-sh/machine-learning/internet@cxTriSZvrmXP4axKynIZW.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 4080,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "s-wUPMaagyRupT2RdfHks",
+			"type": "file",
+			"file": "raw/roadmap-sh/machine-learning/apis@s-wUPMaagyRupT2RdfHks.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 4184,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "dJZqe47kzRqYIG-4AZTlz",
+			"type": "file",
+			"file": "raw/roadmap-sh/machine-learning/mobile-apps@dJZqe47kzRqYIG-4AZTlz.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 4288,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "KeGCHoJRHp-mBX-P5to4Y",
+			"type": "file",
+			"file": "raw/roadmap-sh/machine-learning/iot@KeGCHoJRHp-mBX-P5to4Y.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 4392,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "U4LGIEE3igeE5Ed3EWzsu",
+			"type": "file",
+			"file": "raw/roadmap-sh/machine-learning/data-formats@U4LGIEE3igeE5Ed3EWzsu.md",
+			"color": "#FDFF00",
+			"x": 810,
+			"y": 4704,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "MWfdLCb_w06A0jqwUJUxl",
+			"type": "file",
+			"file": "raw/roadmap-sh/machine-learning/csv@MWfdLCb_w06A0jqwUJUxl.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 4496,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "K9Si7kJe946CcGWBGmDsZ",
+			"type": "file",
+			"file": "raw/roadmap-sh/machine-learning/excel@K9Si7kJe946CcGWBGmDsZ.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 4600,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "kagKVPUyLtx8UPAFjRvbN",
+			"type": "file",
+			"file": "raw/roadmap-sh/machine-learning/json@kagKVPUyLtx8UPAFjRvbN.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 4704,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "tq6WRwUpaCok9fX-0bY7m",
+			"type": "file",
+			"file": "raw/roadmap-sh/machine-learning/parquet@tq6WRwUpaCok9fX-0bY7m.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 4808,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "qRHeaD2udDaItAxmiIiUg",
+			"type": "file",
+			"file": "raw/roadmap-sh/machine-learning/other-data-formats@qRHeaD2udDaItAxmiIiUg.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 4912,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etiqueta-060",
+			"type": "text",
+			"text": "**Data Cleaning**",
+			"x": 460,
+			"y": 5260,
+			"width": 260,
+			"height": 56
+		},
+		{
+			"id": "MdhfkuKWTDCE73hczzG3D",
+			"type": "file",
+			"file": "raw/roadmap-sh/machine-learning/preprocessing-techniques@MdhfkuKWTDCE73hczzG3D.md",
+			"color": "#FDFF00",
+			"x": 810,
+			"y": 5248,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "5v0jRBYrRuVXQC90IseRG",
+			"type": "file",
+			"file": "raw/roadmap-sh/machine-learning/data-cleaning@5v0jRBYrRuVXQC90IseRG.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 5040,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "UmGdV94afOIbAL8MaxOWv",
+			"type": "file",
+			"file": "raw/roadmap-sh/machine-learning/feature-engineering@UmGdV94afOIbAL8MaxOWv.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 5144,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "iBkTNbk8Xz626F_a3Bo5J",
+			"type": "file",
+			"file": "raw/roadmap-sh/machine-learning/feature-scaling--normalization@iBkTNbk8Xz626F_a3Bo5J.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 5248,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "y3-nWiDjlY6ZwqmxBUvhd",
+			"type": "file",
+			"file": "raw/roadmap-sh/machine-learning/dimensionality-reduction@y3-nWiDjlY6ZwqmxBUvhd.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 5352,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "cigwKoltemM0q-M5O50Is",
+			"type": "file",
+			"file": "raw/roadmap-sh/machine-learning/feature-selection@cigwKoltemM0q-M5O50Is.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 5456,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etapa-05",
+			"type": "text",
+			"text": "## 5. Machine Learning",
+			"x": 0,
+			"y": 5776,
+			"width": 300,
+			"height": 110,
+			"color": "6"
+		},
+		{
+			"id": "etiqueta-068",
+			"type": "text",
+			"text": "**Machine Learning**",
+			"x": 460,
+			"y": 6360,
+			"width": 260,
+			"height": 56
+		},
+		{
+			"id": "rzhVFzl5H5MWtcvr8ayRk",
+			"type": "file",
+			"file": "raw/roadmap-sh/machine-learning/what-is-machine-learning@rzhVFzl5H5MWtcvr8ayRk.md",
+			"color": "#FDFF00",
+			"x": 810,
+			"y": 5776,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "Ns2zKn8BL_kTEI6O65pCp",
+			"type": "file",
+			"file": "raw/roadmap-sh/machine-learning/types-of-machine-learning@Ns2zKn8BL_kTEI6O65pCp.md",
+			"color": "#FDFF00",
+			"x": 810,
+			"y": 6088,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "5MUwKGfSTKlam8KCG0A1U",
+			"type": "file",
+			"file": "raw/roadmap-sh/machine-learning/supervised-learning@5MUwKGfSTKlam8KCG0A1U.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 5880,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "36ryjK5isV1MD4MgZP2Jn",
+			"type": "file",
+			"file": "raw/roadmap-sh/machine-learning/unsupervised-learning@36ryjK5isV1MD4MgZP2Jn.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 5984,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "Yho0zf9F-ROhEnTxRMq_M",
+			"type": "file",
+			"file": "raw/roadmap-sh/machine-learning/semi-supervised-learning@Yho0zf9F-ROhEnTxRMq_M.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 6088,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "lgO7luG7-R_FY5nwFjRE0",
+			"type": "file",
+			"file": "raw/roadmap-sh/machine-learning/self-supervised-learning@lgO7luG7-R_FY5nwFjRE0.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 6192,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "NC1A2SQVyc1n-KEf6yl-4",
+			"type": "file",
+			"file": "raw/roadmap-sh/machine-learning/reinforcement-learning@NC1A2SQVyc1n-KEf6yl-4.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 6296,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "ZVbnAF9I1r8qWFFYG6nXv",
+			"type": "file",
+			"file": "raw/roadmap-sh/machine-learning/scikit-learn@ZVbnAF9I1r8qWFFYG6nXv.md",
+			"color": "#FDFF00",
+			"x": 810,
+			"y": 6660,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "bIhGv4886V4RWJD3tX0a0",
+			"type": "file",
+			"file": "raw/roadmap-sh/machine-learning/data-loading@bIhGv4886V4RWJD3tX0a0.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 6400,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "5xxAg18h74pDAUPy6P8NQ",
+			"type": "file",
+			"file": "raw/roadmap-sh/machine-learning/train---test-data@5xxAg18h74pDAUPy6P8NQ.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 6504,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "-W2uAccH7Y2XIwhfl9mDF",
+			"type": "file",
+			"file": "raw/roadmap-sh/machine-learning/data-preparation@-W2uAccH7Y2XIwhfl9mDF.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 6608,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "Ddhph9saFgfMi-uUFGK75",
+			"type": "file",
+			"file": "raw/roadmap-sh/machine-learning/model-selection@Ddhph9saFgfMi-uUFGK75.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 6712,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "m4vmnxRMBf7zwNnwrMEnk",
+			"type": "file",
+			"file": "raw/roadmap-sh/machine-learning/tuning@m4vmnxRMBf7zwNnwrMEnk.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 6816,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "vBnqnIh_xSn0OuY9oQ5e-",
+			"type": "file",
+			"file": "raw/roadmap-sh/machine-learning/prediction@vBnqnIh_xSn0OuY9oQ5e-.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 6920,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etapa-06",
+			"type": "text",
+			"text": "## 6. Supervised Learning",
+			"x": 0,
+			"y": 7240,
+			"width": 300,
+			"height": 110,
+			"color": "6"
+		},
+		{
+			"id": "etiqueta-084",
+			"type": "text",
+			"text": "**Supervised Learning**",
+			"x": 460,
+			"y": 7720,
+			"width": 260,
+			"height": 56
+		},
+		{
+			"id": "ajKU5CPlbn7BbWHEhUNaB",
+			"type": "file",
+			"file": "raw/roadmap-sh/machine-learning/what-is-supervised-learning@ajKU5CPlbn7BbWHEhUNaB.md",
+			"color": "#FDFF00",
+			"x": 810,
+			"y": 7708,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "cffITx6oAcnvJlK1VLdi8",
+			"type": "file",
+			"file": "raw/roadmap-sh/machine-learning/classification@cffITx6oAcnvJlK1VLdi8.md",
+			"color": "#FDFF00",
+			"x": 1220,
+			"y": 7448,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "x7vlCNAxfJzobj9HcTaJy",
+			"type": "file",
+			"file": "raw/roadmap-sh/machine-learning/k-nearest-neighbors-knn@x7vlCNAxfJzobj9HcTaJy.md",
+			"color": "#FFE599",
+			"x": 1630,
+			"y": 7240,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "aHOjajXwkDMOssqW1VGrm",
+			"type": "file",
+			"file": "raw/roadmap-sh/machine-learning/logistic-regression@aHOjajXwkDMOssqW1VGrm.md",
+			"color": "#FFE599",
+			"x": 1630,
+			"y": 7344,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "_jS66rGAWecXH3zVF-5ds",
+			"type": "file",
+			"file": "raw/roadmap-sh/machine-learning/support-vector-machines@_jS66rGAWecXH3zVF-5ds.md",
+			"color": "#FFE599",
+			"x": 1630,
+			"y": 7448,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "arlmRF5pYglsbHb-HR-2x",
+			"type": "file",
+			"file": "raw/roadmap-sh/machine-learning/decision-trees-random-forest@arlmRF5pYglsbHb-HR-2x.md",
+			"color": "#FFE599",
+			"x": 1630,
+			"y": 7552,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "JuTTbL_pm1ltGvhUsIzQd",
+			"type": "file",
+			"file": "raw/roadmap-sh/machine-learning/gradient-boosting-machines@JuTTbL_pm1ltGvhUsIzQd.md",
+			"color": "#FFE599",
+			"x": 1630,
+			"y": 7656,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "gKu6tnpTO2PhDDMYp2u7F",
+			"type": "file",
+			"file": "raw/roadmap-sh/machine-learning/regression@gKu6tnpTO2PhDDMYp2u7F.md",
+			"color": "#FDFF00",
+			"x": 1220,
+			"y": 7968,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "xGO1X9aZRgKcgzi6r1xq8",
+			"type": "file",
+			"file": "raw/roadmap-sh/machine-learning/linear-regression@xGO1X9aZRgKcgzi6r1xq8.md",
+			"color": "#FFE599",
+			"x": 1630,
+			"y": 7760,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "hfr2MU8QkVt9KhVi1Okpv",
+			"type": "file",
+			"file": "raw/roadmap-sh/machine-learning/polynomial-regression@hfr2MU8QkVt9KhVi1Okpv.md",
+			"color": "#FFE599",
+			"x": 1630,
+			"y": 7864,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "EXogp25SPW1bBfb1gRDAe",
+			"type": "file",
+			"file": "raw/roadmap-sh/machine-learning/lasso@EXogp25SPW1bBfb1gRDAe.md",
+			"color": "#FFE599",
+			"x": 1630,
+			"y": 7968,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "1aX_vO5zxfTV8_kUIFHkR",
+			"type": "file",
+			"file": "raw/roadmap-sh/machine-learning/ridge@1aX_vO5zxfTV8_kUIFHkR.md",
+			"color": "#FFE599",
+			"x": 1630,
+			"y": 8072,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "0-6BV-MggAyD7g3JH45B7",
+			"type": "file",
+			"file": "raw/roadmap-sh/machine-learning/elasticnet-regularization@0-6BV-MggAyD7g3JH45B7.md",
+			"color": "#FFE599",
+			"x": 1630,
+			"y": 8176,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etapa-07",
+			"type": "text",
+			"text": "## 7. Unsupervised Learning",
+			"x": 0,
+			"y": 8496,
+			"width": 300,
+			"height": 110,
+			"color": "6"
+		},
+		{
+			"id": "etiqueta-099",
+			"type": "text",
+			"text": "**Unsupervised Learning**",
+			"x": 460,
+			"y": 8768,
+			"width": 260,
+			"height": 56
+		},
+		{
+			"id": "9oWdnQd-vwVJi62JQLgJ5",
+			"type": "file",
+			"file": "raw/roadmap-sh/machine-learning/what-is-unsupervised-learning@9oWdnQd-vwVJi62JQLgJ5.md",
+			"color": "#FDFF00",
+			"x": 810,
+			"y": 8756,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "CBSGvGPoI53p7BezXNm6M",
+			"type": "file",
+			"file": "raw/roadmap-sh/machine-learning/clustering@CBSGvGPoI53p7BezXNm6M.md",
+			"color": "#FDFF00",
+			"x": 1220,
+			"y": 8652,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "eErzKbR8sRNlrYcwNSRSh",
+			"type": "file",
+			"file": "raw/roadmap-sh/machine-learning/exclusive@eErzKbR8sRNlrYcwNSRSh.md",
+			"color": "#FFE599",
+			"x": 1630,
+			"y": 8496,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "BzUunjJrUMlh6K1NOOD87",
+			"type": "file",
+			"file": "raw/roadmap-sh/machine-learning/overlapping@BzUunjJrUMlh6K1NOOD87.md",
+			"color": "#FFE599",
+			"x": 1630,
+			"y": 8600,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "jJ8cXfHV2LG5PJGZRTHxB",
+			"type": "file",
+			"file": "raw/roadmap-sh/machine-learning/hierarchical@jJ8cXfHV2LG5PJGZRTHxB.md",
+			"color": "#FFE599",
+			"x": 1630,
+			"y": 8704,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "VrLaUipVKWvwnFF0ZbIlo",
+			"type": "file",
+			"file": "raw/roadmap-sh/machine-learning/probabilistic@VrLaUipVKWvwnFF0ZbIlo.md",
+			"color": "#FFE599",
+			"x": 1630,
+			"y": 8808,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "vQI-4uFQJ6694nm1SCpDR",
+			"type": "file",
+			"file": "raw/roadmap-sh/machine-learning/dimensionality-reduction@vQI-4uFQJ6694nm1SCpDR.md",
+			"color": "#FDFF00",
+			"x": 1220,
+			"y": 8964,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "K-x_L3z8JTSHwtTeHm4EG",
+			"type": "file",
+			"file": "raw/roadmap-sh/machine-learning/principal-component-analysis@K-x_L3z8JTSHwtTeHm4EG.md",
+			"color": "#FFE599",
+			"x": 1630,
+			"y": 8912,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "owSUO9Ut9sggd1OiWr3O7",
+			"type": "file",
+			"file": "raw/roadmap-sh/machine-learning/autoencoders@owSUO9Ut9sggd1OiWr3O7.md",
+			"color": "#FFE599",
+			"x": 1630,
+			"y": 9016,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etapa-08",
+			"type": "text",
+			"text": "## 8. Reinforcement Learning",
+			"x": 0,
+			"y": 9336,
+			"width": 300,
+			"height": 110,
+			"color": "6"
+		},
+		{
+			"id": "etiqueta-110",
+			"type": "text",
+			"text": "**Reinforcement Learning**",
+			"x": 460,
+			"y": 9504,
+			"width": 260,
+			"height": 56
+		},
+		{
+			"id": "EtU_9MOklVBvnvyg30Yfx",
+			"type": "file",
+			"file": "raw/roadmap-sh/machine-learning/what-is-reinforcement-learning@EtU_9MOklVBvnvyg30Yfx.md",
+			"color": "#FDFF00",
+			"x": 810,
+			"y": 9492,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "9o-ZT9oZIE3hCXD6eWZI0",
+			"type": "file",
+			"file": "raw/roadmap-sh/machine-learning/deep-q-networks@9o-ZT9oZIE3hCXD6eWZI0.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 9336,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "PZ-WxKGTcWTrXmYI_inD_",
+			"type": "file",
+			"file": "raw/roadmap-sh/machine-learning/policy-gradient@PZ-WxKGTcWTrXmYI_inD_.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 9440,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "4Vy6lW9vF_SWwbKLU0qno",
+			"type": "file",
+			"file": "raw/roadmap-sh/machine-learning/actor-critic-methods@4Vy6lW9vF_SWwbKLU0qno.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 9544,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "wxq5dkrpgvs3axmLmeHCk",
+			"type": "file",
+			"file": "raw/roadmap-sh/machine-learning/q-learning@wxq5dkrpgvs3axmLmeHCk.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 9648,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etapa-09",
+			"type": "text",
+			"text": "## 9. Model Evaluation",
+			"x": 0,
+			"y": 9968,
+			"width": 300,
+			"height": 110,
+			"color": "6"
+		},
+		{
+			"id": "etiqueta-117",
+			"type": "text",
+			"text": "**Model Evaluation**",
+			"x": 460,
+			"y": 10500,
+			"width": 260,
+			"height": 56
+		},
+		{
+			"id": "99TI95HVGrXIYr-PIDxhC",
+			"type": "file",
+			"file": "raw/roadmap-sh/machine-learning/what-is-model-evaluation@99TI95HVGrXIYr-PIDxhC.md",
+			"color": "#FDFF00",
+			"x": 810,
+			"y": 9968,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "vmERbhRIevLLNc7Ny2pWp",
+			"type": "file",
+			"file": "raw/roadmap-sh/machine-learning/why-is-it-important@vmERbhRIevLLNc7Ny2pWp.md",
+			"color": "#FDFF00",
+			"x": 810,
+			"y": 10072,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "5dKl6SUQhOsZfUtVR5hzw",
+			"type": "file",
+			"file": "raw/roadmap-sh/machine-learning/metrics-to-evaluate@5dKl6SUQhOsZfUtVR5hzw.md",
+			"color": "#FDFF00",
+			"x": 810,
+			"y": 10488,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "3wib9UH0_OLhKjqKoZEMv",
+			"type": "file",
+			"file": "raw/roadmap-sh/machine-learning/accuracy@3wib9UH0_OLhKjqKoZEMv.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 10176,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "mja35tndhAT5z_ysv-hDe",
+			"type": "file",
+			"file": "raw/roadmap-sh/machine-learning/precision@mja35tndhAT5z_ysv-hDe.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 10280,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "FdNY8QUbPPpeHFgD8TTaD",
+			"type": "file",
+			"file": "raw/roadmap-sh/machine-learning/f1-score@FdNY8QUbPPpeHFgD8TTaD.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 10384,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "DH33Na9zz_WGmbD-Dxvq1",
+			"type": "file",
+			"file": "raw/roadmap-sh/machine-learning/recall@DH33Na9zz_WGmbD-Dxvq1.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 10488,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "anEGWHVpcp75e3jQrj_LZ",
+			"type": "file",
+			"file": "raw/roadmap-sh/machine-learning/roc-auc@anEGWHVpcp75e3jQrj_LZ.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 10592,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "7fOp3t283GeOn6Tf4kEuN",
+			"type": "file",
+			"file": "raw/roadmap-sh/machine-learning/log-loss@7fOp3t283GeOn6Tf4kEuN.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 10696,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "oyL0M2OP4NTNbIO3zq-Hz",
+			"type": "file",
+			"file": "raw/roadmap-sh/machine-learning/confusion-matrix@oyL0M2OP4NTNbIO3zq-Hz.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 10800,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "0hi0LdCtj9Paimgfc-l1O",
+			"type": "file",
+			"file": "raw/roadmap-sh/machine-learning/validation-techniques@0hi0LdCtj9Paimgfc-l1O.md",
+			"color": "#FDFF00",
+			"x": 810,
+			"y": 10956,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "vRS7DW2WUaXiHk9oJgg3z",
+			"type": "file",
+			"file": "raw/roadmap-sh/machine-learning/k-fold-cross-validation@vRS7DW2WUaXiHk9oJgg3z.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 10904,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "GKMhIXEuSKdW75-24Zopb",
+			"type": "file",
+			"file": "raw/roadmap-sh/machine-learning/loocv@GKMhIXEuSKdW75-24Zopb.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 11008,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etapa-10",
+			"type": "text",
+			"text": "## 10. Deep Learning",
+			"x": 0,
+			"y": 11328,
+			"width": 300,
+			"height": 110,
+			"color": "6"
+		},
+		{
+			"id": "etiqueta-132",
+			"type": "text",
+			"text": "**Deep Learning**",
+			"x": 460,
+			"y": 12484,
+			"width": 260,
+			"height": 56
+		},
+		{
+			"id": "4dxZmLg0UEaaVEORupOOC",
+			"type": "file",
+			"file": "raw/roadmap-sh/machine-learning/neural-network-nn-basics@4dxZmLg0UEaaVEORupOOC.md",
+			"color": "#FDFF00",
+			"x": 810,
+			"y": 11536,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "8425N_E43Dv5mcmEcXRIa",
+			"type": "file",
+			"file": "raw/roadmap-sh/machine-learning/perceptron-multi-layer-perceptrons@8425N_E43Dv5mcmEcXRIa.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 11328,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "LWLqa61GK5ukYzHpjinYi",
+			"type": "file",
+			"file": "raw/roadmap-sh/machine-learning/forward-propagation@LWLqa61GK5ukYzHpjinYi.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 11432,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "0meihv22e11GwqnRdSJ9g",
+			"type": "file",
+			"file": "raw/roadmap-sh/machine-learning/back-propagation@0meihv22e11GwqnRdSJ9g.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 11536,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "RXTci1N6i6D9HqTbsLYIy",
+			"type": "file",
+			"file": "raw/roadmap-sh/machine-learning/activation-functions@RXTci1N6i6D9HqTbsLYIy.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 11640,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "KcfFjpxFTFxI6HR6hBPrl",
+			"type": "file",
+			"file": "raw/roadmap-sh/machine-learning/loss-functions@KcfFjpxFTFxI6HR6hBPrl.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 11744,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "A_Kx3pEj0jpnLJzdOpcQ9",
+			"type": "file",
+			"file": "raw/roadmap-sh/machine-learning/deep-learning-libraries@A_Kx3pEj0jpnLJzdOpcQ9.md",
+			"color": "#FDFF00",
+			"x": 810,
+			"y": 12004,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "Ru8_xMyFxye1hyzCUYvnj",
+			"type": "file",
+			"file": "raw/roadmap-sh/machine-learning/tensorflow@Ru8_xMyFxye1hyzCUYvnj.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 11848,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "zoXnXI4Wf5sxddHqYwQjP",
+			"type": "file",
+			"file": "raw/roadmap-sh/machine-learning/keras@zoXnXI4Wf5sxddHqYwQjP.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 11952,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "yKtRmgwrJ75VVz7_txZ-S",
+			"type": "file",
+			"file": "raw/roadmap-sh/machine-learning/scikit-learn@yKtRmgwrJ75VVz7_txZ-S.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 12056,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "7RSW-Pypf3QpZp4O21AGl",
+			"type": "file",
+			"file": "raw/roadmap-sh/machine-learning/pytorch@7RSW-Pypf3QpZp4O21AGl.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 12160,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "_Z2miSW4PwILMRtBFajBn",
+			"type": "file",
+			"file": "raw/roadmap-sh/machine-learning/deep-learning-architectures@_Z2miSW4PwILMRtBFajBn.md",
+			"color": "#FDFF00",
+			"x": 810,
+			"y": 12940,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "BtO2wH7YYqE25HShI6sd9",
+			"type": "file",
+			"file": "raw/roadmap-sh/machine-learning/convolutional-neural-network@BtO2wH7YYqE25HShI6sd9.md",
+			"color": "#FDFF00",
+			"x": 1220,
+			"y": 12420,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "MtoYStcZBduLSbjRuPjq0",
+			"type": "file",
+			"file": "raw/roadmap-sh/machine-learning/convolution@MtoYStcZBduLSbjRuPjq0.md",
+			"color": "#FFE599",
+			"x": 1630,
+			"y": 12264,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "I-GEE7PvpQmhQSfZmxqwA",
+			"type": "file",
+			"file": "raw/roadmap-sh/machine-learning/pooling@I-GEE7PvpQmhQSfZmxqwA.md",
+			"color": "#FFE599",
+			"x": 1630,
+			"y": 12368,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "a2PGTDnXKp759vFZzkjSF",
+			"type": "file",
+			"file": "raw/roadmap-sh/machine-learning/padding@a2PGTDnXKp759vFZzkjSF.md",
+			"color": "#FFE599",
+			"x": 1630,
+			"y": 12472,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "YWxSI45e5K_4YOrvmh6LV",
+			"type": "file",
+			"file": "raw/roadmap-sh/machine-learning/strides@YWxSI45e5K_4YOrvmh6LV.md",
+			"color": "#FFE599",
+			"x": 1630,
+			"y": 12576,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "gCGHtxqD4V_Ite_AXMspf",
+			"type": "file",
+			"file": "raw/roadmap-sh/machine-learning/applications-of-cnns@gCGHtxqD4V_Ite_AXMspf.md",
+			"color": "#FDFF00",
+			"x": 1220,
+			"y": 12836,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "jPvZdgye7cBf0bPMVGf7a",
+			"type": "file",
+			"file": "raw/roadmap-sh/machine-learning/image--video-recognition@jPvZdgye7cBf0bPMVGf7a.md",
+			"color": "#FFE599",
+			"x": 1630,
+			"y": 12680,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "E4k6WgNXdnNoApR675VKb",
+			"type": "file",
+			"file": "raw/roadmap-sh/machine-learning/image-classification@E4k6WgNXdnNoApR675VKb.md",
+			"color": "#FFE599",
+			"x": 1630,
+			"y": 12784,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "iSX9YExs1gS4L2CBQux5w",
+			"type": "file",
+			"file": "raw/roadmap-sh/machine-learning/image-segmentation@iSX9YExs1gS4L2CBQux5w.md",
+			"color": "#FFE599",
+			"x": 1630,
+			"y": 12888,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "_eKuBhCCwUHnEGwHNQY-g",
+			"type": "file",
+			"file": "raw/roadmap-sh/machine-learning/recommendation-systems@_eKuBhCCwUHnEGwHNQY-g.md",
+			"color": "#FFE599",
+			"x": 1630,
+			"y": 12992,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "H0cscBaExZPNZuFubBUv7",
+			"type": "file",
+			"file": "raw/roadmap-sh/machine-learning/recurrent-neural-networks@H0cscBaExZPNZuFubBUv7.md",
+			"color": "#FDFF00",
+			"x": 1220,
+			"y": 13200,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "LpggrF1MMvAxtO9EJe3wY",
+			"type": "file",
+			"file": "raw/roadmap-sh/machine-learning/rnn@LpggrF1MMvAxtO9EJe3wY.md",
+			"color": "#FFE599",
+			"x": 1630,
+			"y": 13096,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "ZWDSLqxmfg3aPBZFH479q",
+			"type": "file",
+			"file": "raw/roadmap-sh/machine-learning/gru@ZWDSLqxmfg3aPBZFH479q.md",
+			"color": "#FFE599",
+			"x": 1630,
+			"y": 13200,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "LdUwTWfCIcowwC-e6q3ac",
+			"type": "file",
+			"file": "raw/roadmap-sh/machine-learning/lstm@LdUwTWfCIcowwC-e6q3ac.md",
+			"color": "#FFE599",
+			"x": 1630,
+			"y": 13304,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "-tzeA13f2jYDm4aO5JciT",
+			"type": "file",
+			"file": "raw/roadmap-sh/machine-learning/attention-mechanisms@-tzeA13f2jYDm4aO5JciT.md",
+			"color": "#FDFF00",
+			"x": 1220,
+			"y": 13512,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "oTKC1o1OOnPiTh60a8yVc",
+			"type": "file",
+			"file": "raw/roadmap-sh/machine-learning/self-attention@oTKC1o1OOnPiTh60a8yVc.md",
+			"color": "#FFE599",
+			"x": 1630,
+			"y": 13408,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "rDIg16eb6B6um1P8uMy51",
+			"type": "file",
+			"file": "raw/roadmap-sh/machine-learning/transformers@rDIg16eb6B6um1P8uMy51.md",
+			"color": "#FFE599",
+			"x": 1630,
+			"y": 13512,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "J1aGPkZqDZfUwpVmC88AL",
+			"type": "file",
+			"file": "raw/roadmap-sh/machine-learning/multi-head-attention@J1aGPkZqDZfUwpVmC88AL.md",
+			"color": "#FFE599",
+			"x": 1630,
+			"y": 13616,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etapa-11",
+			"type": "text",
+			"text": "## 11. Advanced Concepts in ML",
+			"x": 0,
+			"y": 13936,
+			"width": 300,
+			"height": 110,
+			"color": "6"
+		},
+		{
+			"id": "etiqueta-164",
+			"type": "text",
+			"text": "**Advanced Concepts in ML**",
+			"x": 460,
+			"y": 14312,
+			"width": 260,
+			"height": 56
+		},
+		{
+			"id": "kvf2CUKBe4qSbZla4Brh3",
+			"type": "file",
+			"file": "raw/roadmap-sh/machine-learning/autoencoders@kvf2CUKBe4qSbZla4Brh3.md",
+			"color": "#FDFF00",
+			"x": 810,
+			"y": 13936,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "IR0wVIcu1MxOOBiLBnn8S",
+			"type": "file",
+			"file": "raw/roadmap-sh/machine-learning/generative-adversarial-networks@IR0wVIcu1MxOOBiLBnn8S.md",
+			"color": "#FDFF00",
+			"x": 810,
+			"y": 14040,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "Tv3sZvus76dmu0X9AqCIU",
+			"type": "file",
+			"file": "raw/roadmap-sh/machine-learning/explainable-ai@Tv3sZvus76dmu0X9AqCIU.md",
+			"color": "#FDFF00",
+			"x": 810,
+			"y": 14144,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "JVXe2QDQaqiJYPupIMhWe",
+			"type": "file",
+			"file": "raw/roadmap-sh/machine-learning/natural-language-processing@JVXe2QDQaqiJYPupIMhWe.md",
+			"color": "#FDFF00",
+			"x": 810,
+			"y": 14456,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "QbftToskhtBlTz1jyiRkb",
+			"type": "file",
+			"file": "raw/roadmap-sh/machine-learning/tokenization@QbftToskhtBlTz1jyiRkb.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 14248,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "pP0VeUSK9CDodgz-BQmrP",
+			"type": "file",
+			"file": "raw/roadmap-sh/machine-learning/lemmatization@pP0VeUSK9CDodgz-BQmrP.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 14352,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "CaHbAXDIJQXcQ9DZqziod",
+			"type": "file",
+			"file": "raw/roadmap-sh/machine-learning/embeddings@CaHbAXDIJQXcQ9DZqziod.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 14456,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "sChxcuQ2OruKVx8P4wAK_",
+			"type": "file",
+			"file": "raw/roadmap-sh/machine-learning/attention-models@sChxcuQ2OruKVx8P4wAK_.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 14560,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "UO1GEUe8e22uRB6DAxfpe",
+			"type": "file",
+			"file": "raw/roadmap-sh/machine-learning/stemming@UO1GEUe8e22uRB6DAxfpe.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 14664,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "siguientes",
+			"type": "text",
+			"x": 0,
+			"y": 14984,
+			"width": 420,
+			"height": 200,
+			"color": "#4136D6",
+			"text": "**Also visit the following related roadmaps**\n\n- [AI & Data Scientist](https://roadmap.sh/ai-data-scientist)\n- [MLOps](https://roadmap.sh/mlops)\n- [AI Engineer](https://roadmap.sh/ai-engineer)\n- [AI Agents](https://roadmap.sh/ai-agents)"
+		}
+	],
+	"edges": [
+		{
+			"id": "e-titulo-procedencia",
+			"fromNode": "titulo",
+			"fromSide": "right",
+			"toNode": "procedencia",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-procedencia-leyenda",
+			"fromNode": "procedencia",
+			"fromSide": "right",
+			"toNode": "leyenda",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-leyenda-relacionados",
+			"fromNode": "leyenda",
+			"fromSide": "right",
+			"toNode": "relacionados",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-001",
+			"fromNode": "MEL6y3vwiqwAV6FQihF34",
+			"fromSide": "right",
+			"toNode": "FgzPlLUfGdlZPvPku0-Xl",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-002",
+			"fromNode": "MEL6y3vwiqwAV6FQihF34",
+			"fromSide": "right",
+			"toNode": "GHO6lN3GTiIRH1P70IRaZ",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-003",
+			"fromNode": "MEL6y3vwiqwAV6FQihF34",
+			"fromSide": "right",
+			"toNode": "BzZd-d5t63dY97SRSIb0J",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-004",
+			"fromNode": "etapa-01",
+			"fromSide": "right",
+			"toNode": "MEL6y3vwiqwAV6FQihF34",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "ruta-01",
+			"fromNode": "titulo",
+			"fromSide": "bottom",
+			"toNode": "etapa-01",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "e-006",
+			"fromNode": "83UDoO1vC0LjL-qpI0Jh-",
+			"fromSide": "right",
+			"toNode": "1IhaXJxNREq2HA1nT-lMM",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-007",
+			"fromNode": "83UDoO1vC0LjL-qpI0Jh-",
+			"fromSide": "right",
+			"toNode": "d7J8GEkut61NDGRzROJoP",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-008",
+			"fromNode": "83UDoO1vC0LjL-qpI0Jh-",
+			"fromSide": "right",
+			"toNode": "yGs2h10gZcO4GMaWfI3uW",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-009",
+			"fromNode": "83UDoO1vC0LjL-qpI0Jh-",
+			"fromSide": "right",
+			"toNode": "XmnWnPE1sVXheuc-M_Ew7",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-010",
+			"fromNode": "83UDoO1vC0LjL-qpI0Jh-",
+			"fromSide": "right",
+			"toNode": "3p98Uwf8gyALDr-89lBEZ",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-011",
+			"fromNode": "etiqueta-005",
+			"fromSide": "right",
+			"toNode": "83UDoO1vC0LjL-qpI0Jh-",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-012",
+			"fromNode": "wHlEinHuRARp5OfSulpA-",
+			"fromSide": "right",
+			"toNode": "GN6SnI7RXIeW8JeD-qORW",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-013",
+			"fromNode": "wHlEinHuRARp5OfSulpA-",
+			"fromSide": "right",
+			"toNode": "jJukG4XxfFcID_VlQKqe-",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-014",
+			"fromNode": "wHlEinHuRARp5OfSulpA-",
+			"fromSide": "right",
+			"toNode": "3BxbkrBp8veZj38zdwN8s",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-015",
+			"fromNode": "etiqueta-005",
+			"fromSide": "right",
+			"toNode": "wHlEinHuRARp5OfSulpA-",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-016",
+			"fromNode": "etiqueta-005",
+			"fromSide": "right",
+			"toNode": "N_vLjBVdsGsoePtqlqh2w",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-017",
+			"fromNode": "5DiaZkljhHAGPi9DkaH3b",
+			"fromSide": "right",
+			"toNode": "P32Rmnln5NCFWz4LP0k05",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-018",
+			"fromNode": "5DiaZkljhHAGPi9DkaH3b",
+			"fromSide": "right",
+			"toNode": "ZaoZ2XxicKuTDn4uxe52L",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-019",
+			"fromNode": "5DiaZkljhHAGPi9DkaH3b",
+			"fromSide": "right",
+			"toNode": "MYZUJ1uHIaRd1Gb4ORzwG",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-020",
+			"fromNode": "5DiaZkljhHAGPi9DkaH3b",
+			"fromSide": "right",
+			"toNode": "DUIrJwuYHlhJvZJT2acaY",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-021",
+			"fromNode": "etiqueta-005",
+			"fromSide": "right",
+			"toNode": "5DiaZkljhHAGPi9DkaH3b",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-022",
+			"fromNode": "tP0oBkjvJC9hrtARkgLon",
+			"fromSide": "right",
+			"toNode": "p8q1Gtt9x19jw5_-YjAGh",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-023",
+			"fromNode": "tP0oBkjvJC9hrtARkgLon",
+			"fromSide": "right",
+			"toNode": "7o6g0wQxHH9i9MMCoDq2C",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-024",
+			"fromNode": "tP0oBkjvJC9hrtARkgLon",
+			"fromSide": "right",
+			"toNode": "P576TdYcbE6v3RpJntiKw",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-025",
+			"fromNode": "tP0oBkjvJC9hrtARkgLon",
+			"fromSide": "right",
+			"toNode": "WLlZE_vto-CYY5GLV_w7o",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-026",
+			"fromNode": "etiqueta-005",
+			"fromSide": "right",
+			"toNode": "tP0oBkjvJC9hrtARkgLon",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-027",
+			"fromNode": "etapa-02",
+			"fromSide": "right",
+			"toNode": "etiqueta-005",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "ruta-02",
+			"fromNode": "etapa-01",
+			"fromSide": "bottom",
+			"toNode": "etapa-02",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "e-030",
+			"fromNode": "qDn1elMoPIBgQSCWiYkLI",
+			"fromSide": "right",
+			"toNode": "enlace-029",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-031",
+			"fromNode": "etiqueta-028",
+			"fromSide": "right",
+			"toNode": "qDn1elMoPIBgQSCWiYkLI",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-032",
+			"fromNode": "hWA7RtuqltMTmHdcCnmES",
+			"fromSide": "right",
+			"toNode": "dEFLBGpiH6nbSMeR7ecaT",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-033",
+			"fromNode": "hWA7RtuqltMTmHdcCnmES",
+			"fromSide": "right",
+			"toNode": "R9DQNc0AyAQ2HLpP4HOk6",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-034",
+			"fromNode": "hWA7RtuqltMTmHdcCnmES",
+			"fromSide": "right",
+			"toNode": "Dvy7BnNzK55qbh_SgOk8m",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-035",
+			"fromNode": "hWA7RtuqltMTmHdcCnmES",
+			"fromSide": "right",
+			"toNode": "NP1kjSk0ujU0Gx-ajNHlR",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-036",
+			"fromNode": "hWA7RtuqltMTmHdcCnmES",
+			"fromSide": "right",
+			"toNode": "fNTb9y3zs1HPYclAmu_Wv",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-037",
+			"fromNode": "hWA7RtuqltMTmHdcCnmES",
+			"fromSide": "right",
+			"toNode": "-DJgS6l2qngfwurExlmmT",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-038",
+			"fromNode": "etiqueta-028",
+			"fromSide": "right",
+			"toNode": "hWA7RtuqltMTmHdcCnmES",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-039",
+			"fromNode": "etiqueta-028",
+			"fromSide": "right",
+			"toNode": "nN9BumBHi-c9HKFlgL2GH",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-040",
+			"fromNode": "ybqwtlHG4HMm5lyUKW2SO",
+			"fromSide": "right",
+			"toNode": "nKE9sO-f2fdMiuLu2xby1",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-041",
+			"fromNode": "ybqwtlHG4HMm5lyUKW2SO",
+			"fromSide": "right",
+			"toNode": "PnOoShqB3z4LuUvp0Gh2e",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-042",
+			"fromNode": "ybqwtlHG4HMm5lyUKW2SO",
+			"fromSide": "right",
+			"toNode": "OXbATvlhBXTQ1iRGwPUfb",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-043",
+			"fromNode": "ybqwtlHG4HMm5lyUKW2SO",
+			"fromSide": "right",
+			"toNode": "VYVLUxhp3XxxknNr5V966",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-044",
+			"fromNode": "etiqueta-028",
+			"fromSide": "right",
+			"toNode": "ybqwtlHG4HMm5lyUKW2SO",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-045",
+			"fromNode": "etapa-03",
+			"fromSide": "right",
+			"toNode": "etiqueta-028",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "ruta-03",
+			"fromNode": "etapa-02",
+			"fromSide": "bottom",
+			"toNode": "etapa-03",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "e-047",
+			"fromNode": "-oRH7LgigHcfBkNF1xwxh",
+			"fromSide": "right",
+			"toNode": "VdMhrAi48V-JXw544YTKI",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-048",
+			"fromNode": "-oRH7LgigHcfBkNF1xwxh",
+			"fromSide": "right",
+			"toNode": "cxTriSZvrmXP4axKynIZW",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-049",
+			"fromNode": "-oRH7LgigHcfBkNF1xwxh",
+			"fromSide": "right",
+			"toNode": "s-wUPMaagyRupT2RdfHks",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-050",
+			"fromNode": "-oRH7LgigHcfBkNF1xwxh",
+			"fromSide": "right",
+			"toNode": "dJZqe47kzRqYIG-4AZTlz",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-051",
+			"fromNode": "-oRH7LgigHcfBkNF1xwxh",
+			"fromSide": "right",
+			"toNode": "KeGCHoJRHp-mBX-P5to4Y",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-052",
+			"fromNode": "etiqueta-046",
+			"fromSide": "right",
+			"toNode": "-oRH7LgigHcfBkNF1xwxh",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-053",
+			"fromNode": "U4LGIEE3igeE5Ed3EWzsu",
+			"fromSide": "right",
+			"toNode": "MWfdLCb_w06A0jqwUJUxl",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-054",
+			"fromNode": "U4LGIEE3igeE5Ed3EWzsu",
+			"fromSide": "right",
+			"toNode": "K9Si7kJe946CcGWBGmDsZ",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-055",
+			"fromNode": "U4LGIEE3igeE5Ed3EWzsu",
+			"fromSide": "right",
+			"toNode": "kagKVPUyLtx8UPAFjRvbN",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-056",
+			"fromNode": "U4LGIEE3igeE5Ed3EWzsu",
+			"fromSide": "right",
+			"toNode": "tq6WRwUpaCok9fX-0bY7m",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-057",
+			"fromNode": "U4LGIEE3igeE5Ed3EWzsu",
+			"fromSide": "right",
+			"toNode": "qRHeaD2udDaItAxmiIiUg",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-058",
+			"fromNode": "etiqueta-046",
+			"fromSide": "right",
+			"toNode": "U4LGIEE3igeE5Ed3EWzsu",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-059",
+			"fromNode": "etapa-04",
+			"fromSide": "right",
+			"toNode": "etiqueta-046",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-061",
+			"fromNode": "MdhfkuKWTDCE73hczzG3D",
+			"fromSide": "right",
+			"toNode": "5v0jRBYrRuVXQC90IseRG",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-062",
+			"fromNode": "MdhfkuKWTDCE73hczzG3D",
+			"fromSide": "right",
+			"toNode": "UmGdV94afOIbAL8MaxOWv",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-063",
+			"fromNode": "MdhfkuKWTDCE73hczzG3D",
+			"fromSide": "right",
+			"toNode": "iBkTNbk8Xz626F_a3Bo5J",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-064",
+			"fromNode": "MdhfkuKWTDCE73hczzG3D",
+			"fromSide": "right",
+			"toNode": "y3-nWiDjlY6ZwqmxBUvhd",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-065",
+			"fromNode": "MdhfkuKWTDCE73hczzG3D",
+			"fromSide": "right",
+			"toNode": "cigwKoltemM0q-M5O50Is",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-066",
+			"fromNode": "etiqueta-060",
+			"fromSide": "right",
+			"toNode": "MdhfkuKWTDCE73hczzG3D",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-067",
+			"fromNode": "etapa-04",
+			"fromSide": "right",
+			"toNode": "etiqueta-060",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "ruta-04",
+			"fromNode": "etapa-03",
+			"fromSide": "bottom",
+			"toNode": "etapa-04",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "e-069",
+			"fromNode": "etiqueta-068",
+			"fromSide": "right",
+			"toNode": "rzhVFzl5H5MWtcvr8ayRk",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-070",
+			"fromNode": "Ns2zKn8BL_kTEI6O65pCp",
+			"fromSide": "right",
+			"toNode": "5MUwKGfSTKlam8KCG0A1U",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-071",
+			"fromNode": "Ns2zKn8BL_kTEI6O65pCp",
+			"fromSide": "right",
+			"toNode": "36ryjK5isV1MD4MgZP2Jn",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-072",
+			"fromNode": "Ns2zKn8BL_kTEI6O65pCp",
+			"fromSide": "right",
+			"toNode": "Yho0zf9F-ROhEnTxRMq_M",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-073",
+			"fromNode": "Ns2zKn8BL_kTEI6O65pCp",
+			"fromSide": "right",
+			"toNode": "lgO7luG7-R_FY5nwFjRE0",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-074",
+			"fromNode": "Ns2zKn8BL_kTEI6O65pCp",
+			"fromSide": "right",
+			"toNode": "NC1A2SQVyc1n-KEf6yl-4",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-075",
+			"fromNode": "etiqueta-068",
+			"fromSide": "right",
+			"toNode": "Ns2zKn8BL_kTEI6O65pCp",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-076",
+			"fromNode": "ZVbnAF9I1r8qWFFYG6nXv",
+			"fromSide": "right",
+			"toNode": "bIhGv4886V4RWJD3tX0a0",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-077",
+			"fromNode": "ZVbnAF9I1r8qWFFYG6nXv",
+			"fromSide": "right",
+			"toNode": "5xxAg18h74pDAUPy6P8NQ",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-078",
+			"fromNode": "ZVbnAF9I1r8qWFFYG6nXv",
+			"fromSide": "right",
+			"toNode": "-W2uAccH7Y2XIwhfl9mDF",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-079",
+			"fromNode": "ZVbnAF9I1r8qWFFYG6nXv",
+			"fromSide": "right",
+			"toNode": "Ddhph9saFgfMi-uUFGK75",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-080",
+			"fromNode": "ZVbnAF9I1r8qWFFYG6nXv",
+			"fromSide": "right",
+			"toNode": "m4vmnxRMBf7zwNnwrMEnk",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-081",
+			"fromNode": "ZVbnAF9I1r8qWFFYG6nXv",
+			"fromSide": "right",
+			"toNode": "vBnqnIh_xSn0OuY9oQ5e-",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-082",
+			"fromNode": "etiqueta-068",
+			"fromSide": "right",
+			"toNode": "ZVbnAF9I1r8qWFFYG6nXv",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-083",
+			"fromNode": "etapa-05",
+			"fromSide": "right",
+			"toNode": "etiqueta-068",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "ruta-05",
+			"fromNode": "etapa-04",
+			"fromSide": "bottom",
+			"toNode": "etapa-05",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "e-085",
+			"fromNode": "cffITx6oAcnvJlK1VLdi8",
+			"fromSide": "right",
+			"toNode": "x7vlCNAxfJzobj9HcTaJy",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-086",
+			"fromNode": "cffITx6oAcnvJlK1VLdi8",
+			"fromSide": "right",
+			"toNode": "aHOjajXwkDMOssqW1VGrm",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-087",
+			"fromNode": "cffITx6oAcnvJlK1VLdi8",
+			"fromSide": "right",
+			"toNode": "_jS66rGAWecXH3zVF-5ds",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-088",
+			"fromNode": "cffITx6oAcnvJlK1VLdi8",
+			"fromSide": "right",
+			"toNode": "arlmRF5pYglsbHb-HR-2x",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-089",
+			"fromNode": "cffITx6oAcnvJlK1VLdi8",
+			"fromSide": "right",
+			"toNode": "JuTTbL_pm1ltGvhUsIzQd",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-090",
+			"fromNode": "ajKU5CPlbn7BbWHEhUNaB",
+			"fromSide": "right",
+			"toNode": "cffITx6oAcnvJlK1VLdi8",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-091",
+			"fromNode": "gKu6tnpTO2PhDDMYp2u7F",
+			"fromSide": "right",
+			"toNode": "xGO1X9aZRgKcgzi6r1xq8",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-092",
+			"fromNode": "gKu6tnpTO2PhDDMYp2u7F",
+			"fromSide": "right",
+			"toNode": "hfr2MU8QkVt9KhVi1Okpv",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-093",
+			"fromNode": "gKu6tnpTO2PhDDMYp2u7F",
+			"fromSide": "right",
+			"toNode": "EXogp25SPW1bBfb1gRDAe",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-094",
+			"fromNode": "gKu6tnpTO2PhDDMYp2u7F",
+			"fromSide": "right",
+			"toNode": "1aX_vO5zxfTV8_kUIFHkR",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-095",
+			"fromNode": "gKu6tnpTO2PhDDMYp2u7F",
+			"fromSide": "right",
+			"toNode": "0-6BV-MggAyD7g3JH45B7",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-096",
+			"fromNode": "ajKU5CPlbn7BbWHEhUNaB",
+			"fromSide": "right",
+			"toNode": "gKu6tnpTO2PhDDMYp2u7F",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-097",
+			"fromNode": "etiqueta-084",
+			"fromSide": "right",
+			"toNode": "ajKU5CPlbn7BbWHEhUNaB",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-098",
+			"fromNode": "etapa-06",
+			"fromSide": "right",
+			"toNode": "etiqueta-084",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "ruta-06",
+			"fromNode": "etapa-05",
+			"fromSide": "bottom",
+			"toNode": "etapa-06",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "e-100",
+			"fromNode": "CBSGvGPoI53p7BezXNm6M",
+			"fromSide": "right",
+			"toNode": "eErzKbR8sRNlrYcwNSRSh",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-101",
+			"fromNode": "CBSGvGPoI53p7BezXNm6M",
+			"fromSide": "right",
+			"toNode": "BzUunjJrUMlh6K1NOOD87",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-102",
+			"fromNode": "CBSGvGPoI53p7BezXNm6M",
+			"fromSide": "right",
+			"toNode": "jJ8cXfHV2LG5PJGZRTHxB",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-103",
+			"fromNode": "CBSGvGPoI53p7BezXNm6M",
+			"fromSide": "right",
+			"toNode": "VrLaUipVKWvwnFF0ZbIlo",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-104",
+			"fromNode": "9oWdnQd-vwVJi62JQLgJ5",
+			"fromSide": "right",
+			"toNode": "CBSGvGPoI53p7BezXNm6M",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-105",
+			"fromNode": "vQI-4uFQJ6694nm1SCpDR",
+			"fromSide": "right",
+			"toNode": "K-x_L3z8JTSHwtTeHm4EG",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-106",
+			"fromNode": "vQI-4uFQJ6694nm1SCpDR",
+			"fromSide": "right",
+			"toNode": "owSUO9Ut9sggd1OiWr3O7",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-107",
+			"fromNode": "9oWdnQd-vwVJi62JQLgJ5",
+			"fromSide": "right",
+			"toNode": "vQI-4uFQJ6694nm1SCpDR",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-108",
+			"fromNode": "etiqueta-099",
+			"fromSide": "right",
+			"toNode": "9oWdnQd-vwVJi62JQLgJ5",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-109",
+			"fromNode": "etapa-07",
+			"fromSide": "right",
+			"toNode": "etiqueta-099",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "ruta-07",
+			"fromNode": "etapa-06",
+			"fromSide": "bottom",
+			"toNode": "etapa-07",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "e-111",
+			"fromNode": "EtU_9MOklVBvnvyg30Yfx",
+			"fromSide": "right",
+			"toNode": "9o-ZT9oZIE3hCXD6eWZI0",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-112",
+			"fromNode": "EtU_9MOklVBvnvyg30Yfx",
+			"fromSide": "right",
+			"toNode": "PZ-WxKGTcWTrXmYI_inD_",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-113",
+			"fromNode": "EtU_9MOklVBvnvyg30Yfx",
+			"fromSide": "right",
+			"toNode": "4Vy6lW9vF_SWwbKLU0qno",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-114",
+			"fromNode": "EtU_9MOklVBvnvyg30Yfx",
+			"fromSide": "right",
+			"toNode": "wxq5dkrpgvs3axmLmeHCk",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-115",
+			"fromNode": "etiqueta-110",
+			"fromSide": "right",
+			"toNode": "EtU_9MOklVBvnvyg30Yfx",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-116",
+			"fromNode": "etapa-08",
+			"fromSide": "right",
+			"toNode": "etiqueta-110",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "ruta-08",
+			"fromNode": "etapa-07",
+			"fromSide": "bottom",
+			"toNode": "etapa-08",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "e-118",
+			"fromNode": "etiqueta-117",
+			"fromSide": "right",
+			"toNode": "99TI95HVGrXIYr-PIDxhC",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-119",
+			"fromNode": "etiqueta-117",
+			"fromSide": "right",
+			"toNode": "vmERbhRIevLLNc7Ny2pWp",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-120",
+			"fromNode": "5dKl6SUQhOsZfUtVR5hzw",
+			"fromSide": "right",
+			"toNode": "3wib9UH0_OLhKjqKoZEMv",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-121",
+			"fromNode": "5dKl6SUQhOsZfUtVR5hzw",
+			"fromSide": "right",
+			"toNode": "mja35tndhAT5z_ysv-hDe",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-122",
+			"fromNode": "5dKl6SUQhOsZfUtVR5hzw",
+			"fromSide": "right",
+			"toNode": "FdNY8QUbPPpeHFgD8TTaD",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-123",
+			"fromNode": "5dKl6SUQhOsZfUtVR5hzw",
+			"fromSide": "right",
+			"toNode": "DH33Na9zz_WGmbD-Dxvq1",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-124",
+			"fromNode": "5dKl6SUQhOsZfUtVR5hzw",
+			"fromSide": "right",
+			"toNode": "anEGWHVpcp75e3jQrj_LZ",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-125",
+			"fromNode": "5dKl6SUQhOsZfUtVR5hzw",
+			"fromSide": "right",
+			"toNode": "7fOp3t283GeOn6Tf4kEuN",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-126",
+			"fromNode": "5dKl6SUQhOsZfUtVR5hzw",
+			"fromSide": "right",
+			"toNode": "oyL0M2OP4NTNbIO3zq-Hz",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-127",
+			"fromNode": "etiqueta-117",
+			"fromSide": "right",
+			"toNode": "5dKl6SUQhOsZfUtVR5hzw",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-128",
+			"fromNode": "0hi0LdCtj9Paimgfc-l1O",
+			"fromSide": "right",
+			"toNode": "vRS7DW2WUaXiHk9oJgg3z",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-129",
+			"fromNode": "0hi0LdCtj9Paimgfc-l1O",
+			"fromSide": "right",
+			"toNode": "GKMhIXEuSKdW75-24Zopb",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-130",
+			"fromNode": "etiqueta-117",
+			"fromSide": "right",
+			"toNode": "0hi0LdCtj9Paimgfc-l1O",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-131",
+			"fromNode": "etapa-09",
+			"fromSide": "right",
+			"toNode": "etiqueta-117",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "ruta-09",
+			"fromNode": "etapa-08",
+			"fromSide": "bottom",
+			"toNode": "etapa-09",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "e-133",
+			"fromNode": "4dxZmLg0UEaaVEORupOOC",
+			"fromSide": "right",
+			"toNode": "8425N_E43Dv5mcmEcXRIa",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-134",
+			"fromNode": "4dxZmLg0UEaaVEORupOOC",
+			"fromSide": "right",
+			"toNode": "LWLqa61GK5ukYzHpjinYi",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-135",
+			"fromNode": "4dxZmLg0UEaaVEORupOOC",
+			"fromSide": "right",
+			"toNode": "0meihv22e11GwqnRdSJ9g",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-136",
+			"fromNode": "4dxZmLg0UEaaVEORupOOC",
+			"fromSide": "right",
+			"toNode": "RXTci1N6i6D9HqTbsLYIy",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-137",
+			"fromNode": "4dxZmLg0UEaaVEORupOOC",
+			"fromSide": "right",
+			"toNode": "KcfFjpxFTFxI6HR6hBPrl",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-138",
+			"fromNode": "etiqueta-132",
+			"fromSide": "right",
+			"toNode": "4dxZmLg0UEaaVEORupOOC",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-139",
+			"fromNode": "A_Kx3pEj0jpnLJzdOpcQ9",
+			"fromSide": "right",
+			"toNode": "Ru8_xMyFxye1hyzCUYvnj",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-140",
+			"fromNode": "A_Kx3pEj0jpnLJzdOpcQ9",
+			"fromSide": "right",
+			"toNode": "zoXnXI4Wf5sxddHqYwQjP",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-141",
+			"fromNode": "A_Kx3pEj0jpnLJzdOpcQ9",
+			"fromSide": "right",
+			"toNode": "yKtRmgwrJ75VVz7_txZ-S",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-142",
+			"fromNode": "A_Kx3pEj0jpnLJzdOpcQ9",
+			"fromSide": "right",
+			"toNode": "7RSW-Pypf3QpZp4O21AGl",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-143",
+			"fromNode": "etiqueta-132",
+			"fromSide": "right",
+			"toNode": "A_Kx3pEj0jpnLJzdOpcQ9",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-144",
+			"fromNode": "BtO2wH7YYqE25HShI6sd9",
+			"fromSide": "right",
+			"toNode": "MtoYStcZBduLSbjRuPjq0",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-145",
+			"fromNode": "BtO2wH7YYqE25HShI6sd9",
+			"fromSide": "right",
+			"toNode": "I-GEE7PvpQmhQSfZmxqwA",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-146",
+			"fromNode": "BtO2wH7YYqE25HShI6sd9",
+			"fromSide": "right",
+			"toNode": "a2PGTDnXKp759vFZzkjSF",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-147",
+			"fromNode": "BtO2wH7YYqE25HShI6sd9",
+			"fromSide": "right",
+			"toNode": "YWxSI45e5K_4YOrvmh6LV",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-148",
+			"fromNode": "_Z2miSW4PwILMRtBFajBn",
+			"fromSide": "right",
+			"toNode": "BtO2wH7YYqE25HShI6sd9",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-149",
+			"fromNode": "gCGHtxqD4V_Ite_AXMspf",
+			"fromSide": "right",
+			"toNode": "jPvZdgye7cBf0bPMVGf7a",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-150",
+			"fromNode": "gCGHtxqD4V_Ite_AXMspf",
+			"fromSide": "right",
+			"toNode": "E4k6WgNXdnNoApR675VKb",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-151",
+			"fromNode": "gCGHtxqD4V_Ite_AXMspf",
+			"fromSide": "right",
+			"toNode": "iSX9YExs1gS4L2CBQux5w",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-152",
+			"fromNode": "gCGHtxqD4V_Ite_AXMspf",
+			"fromSide": "right",
+			"toNode": "_eKuBhCCwUHnEGwHNQY-g",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-153",
+			"fromNode": "_Z2miSW4PwILMRtBFajBn",
+			"fromSide": "right",
+			"toNode": "gCGHtxqD4V_Ite_AXMspf",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-154",
+			"fromNode": "H0cscBaExZPNZuFubBUv7",
+			"fromSide": "right",
+			"toNode": "LpggrF1MMvAxtO9EJe3wY",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-155",
+			"fromNode": "H0cscBaExZPNZuFubBUv7",
+			"fromSide": "right",
+			"toNode": "ZWDSLqxmfg3aPBZFH479q",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-156",
+			"fromNode": "H0cscBaExZPNZuFubBUv7",
+			"fromSide": "right",
+			"toNode": "LdUwTWfCIcowwC-e6q3ac",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-157",
+			"fromNode": "_Z2miSW4PwILMRtBFajBn",
+			"fromSide": "right",
+			"toNode": "H0cscBaExZPNZuFubBUv7",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-158",
+			"fromNode": "-tzeA13f2jYDm4aO5JciT",
+			"fromSide": "right",
+			"toNode": "oTKC1o1OOnPiTh60a8yVc",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-159",
+			"fromNode": "-tzeA13f2jYDm4aO5JciT",
+			"fromSide": "right",
+			"toNode": "rDIg16eb6B6um1P8uMy51",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-160",
+			"fromNode": "-tzeA13f2jYDm4aO5JciT",
+			"fromSide": "right",
+			"toNode": "J1aGPkZqDZfUwpVmC88AL",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-161",
+			"fromNode": "_Z2miSW4PwILMRtBFajBn",
+			"fromSide": "right",
+			"toNode": "-tzeA13f2jYDm4aO5JciT",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-162",
+			"fromNode": "etiqueta-132",
+			"fromSide": "right",
+			"toNode": "_Z2miSW4PwILMRtBFajBn",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-163",
+			"fromNode": "etapa-10",
+			"fromSide": "right",
+			"toNode": "etiqueta-132",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "ruta-10",
+			"fromNode": "etapa-09",
+			"fromSide": "bottom",
+			"toNode": "etapa-10",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "e-165",
+			"fromNode": "etiqueta-164",
+			"fromSide": "right",
+			"toNode": "kvf2CUKBe4qSbZla4Brh3",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-166",
+			"fromNode": "etiqueta-164",
+			"fromSide": "right",
+			"toNode": "IR0wVIcu1MxOOBiLBnn8S",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-167",
+			"fromNode": "etiqueta-164",
+			"fromSide": "right",
+			"toNode": "Tv3sZvus76dmu0X9AqCIU",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-168",
+			"fromNode": "JVXe2QDQaqiJYPupIMhWe",
+			"fromSide": "right",
+			"toNode": "QbftToskhtBlTz1jyiRkb",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-169",
+			"fromNode": "JVXe2QDQaqiJYPupIMhWe",
+			"fromSide": "right",
+			"toNode": "pP0VeUSK9CDodgz-BQmrP",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-170",
+			"fromNode": "JVXe2QDQaqiJYPupIMhWe",
+			"fromSide": "right",
+			"toNode": "CaHbAXDIJQXcQ9DZqziod",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-171",
+			"fromNode": "JVXe2QDQaqiJYPupIMhWe",
+			"fromSide": "right",
+			"toNode": "sChxcuQ2OruKVx8P4wAK_",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-172",
+			"fromNode": "JVXe2QDQaqiJYPupIMhWe",
+			"fromSide": "right",
+			"toNode": "UO1GEUe8e22uRB6DAxfpe",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-173",
+			"fromNode": "etiqueta-164",
+			"fromSide": "right",
+			"toNode": "JVXe2QDQaqiJYPupIMhWe",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-174",
+			"fromNode": "etapa-11",
+			"fromSide": "right",
+			"toNode": "etiqueta-164",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "ruta-11",
+			"fromNode": "etapa-10",
+			"fromSide": "bottom",
+			"toNode": "etapa-11",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "ruta-fin",
+			"fromNode": "etapa-11",
+			"fromSide": "bottom",
+			"toNode": "siguientes",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "rel-175",
+			"fromNode": "owSUO9Ut9sggd1OiWr3O7",
+			"fromSide": "right",
+			"toNode": "kvf2CUKBe4qSbZla4Brh3",
+			"toSide": "right",
+			"toEnd": "arrow",
+			"color": "2",
+			"label": "mismo tema"
+		},
+		{
+			"id": "rel-176",
+			"fromNode": "y3-nWiDjlY6ZwqmxBUvhd",
+			"fromSide": "right",
+			"toNode": "vQI-4uFQJ6694nm1SCpDR",
+			"toSide": "right",
+			"toEnd": "arrow",
+			"color": "2",
+			"label": "mismo tema"
+		},
+		{
+			"id": "rel-177",
+			"fromNode": "ZVbnAF9I1r8qWFFYG6nXv",
+			"fromSide": "right",
+			"toNode": "yKtRmgwrJ75VVz7_txZ-S",
+			"toSide": "right",
+			"toEnd": "arrow",
+			"color": "2",
+			"label": "mismo tema"
+		},
+		{
+			"id": "extra-178",
+			"toEnd": "arrow",
+			"fromNode": "5MUwKGfSTKlam8KCG0A1U",
+			"fromSide": "right",
+			"toNode": "ajKU5CPlbn7BbWHEhUNaB",
+			"toSide": "right",
+			"color": "2",
+			"label": "relacionado"
+		},
+		{
+			"id": "extra-179",
+			"toEnd": "arrow",
+			"fromNode": "36ryjK5isV1MD4MgZP2Jn",
+			"fromSide": "right",
+			"toNode": "9oWdnQd-vwVJi62JQLgJ5",
+			"toSide": "right",
+			"color": "2",
+			"label": "relacionado"
+		},
+		{
+			"id": "extra-180",
+			"toEnd": "arrow",
+			"fromNode": "NC1A2SQVyc1n-KEf6yl-4",
+			"fromSide": "right",
+			"toNode": "EtU_9MOklVBvnvyg30Yfx",
+			"toSide": "right",
+			"color": "2",
+			"label": "relacionado"
+		},
+		{
+			"id": "extra-181",
+			"toEnd": "arrow",
+			"fromNode": "jJukG4XxfFcID_VlQKqe-",
+			"fromSide": "right",
+			"toNode": "0meihv22e11GwqnRdSJ9g",
+			"toSide": "right",
+			"color": "2",
+			"label": "relacionado"
+		},
+		{
+			"id": "extra-182",
+			"toEnd": "arrow",
+			"fromNode": "yGs2h10gZcO4GMaWfI3uW",
+			"fromSide": "right",
+			"toNode": "K-x_L3z8JTSHwtTeHm4EG",
+			"toSide": "right",
+			"color": "2",
+			"label": "relacionado"
+		},
+		{
+			"id": "extra-183",
+			"toEnd": "arrow",
+			"fromNode": "3p98Uwf8gyALDr-89lBEZ",
+			"fromSide": "right",
+			"toNode": "K-x_L3z8JTSHwtTeHm4EG",
+			"toSide": "right",
+			"color": "2",
+			"label": "relacionado"
+		},
+		{
+			"id": "extra-184",
+			"toEnd": "arrow",
+			"fromNode": "d7J8GEkut61NDGRzROJoP",
+			"fromSide": "right",
+			"toNode": "nKE9sO-f2fdMiuLu2xby1",
+			"toSide": "right",
+			"color": "2",
+			"label": "relacionado"
+		},
+		{
+			"id": "extra-185",
+			"toEnd": "arrow",
+			"fromNode": "KcfFjpxFTFxI6HR6hBPrl",
+			"fromSide": "right",
+			"toNode": "7fOp3t283GeOn6Tf4kEuN",
+			"toSide": "right",
+			"color": "2",
+			"label": "relacionado"
+		},
+		{
+			"id": "extra-186",
+			"toEnd": "arrow",
+			"fromNode": "sChxcuQ2OruKVx8P4wAK_",
+			"fromSide": "right",
+			"toNode": "-tzeA13f2jYDm4aO5JciT",
+			"toSide": "right",
+			"color": "2",
+			"label": "relacionado"
+		},
+		{
+			"id": "extra-187",
+			"toEnd": "arrow",
+			"fromNode": "5v0jRBYrRuVXQC90IseRG",
+			"fromSide": "right",
+			"toNode": "-W2uAccH7Y2XIwhfl9mDF",
+			"toSide": "right",
+			"color": "2",
+			"label": "relacionado"
+		},
+		{
+			"id": "extra-188",
+			"toEnd": "arrow",
+			"fromNode": "5xxAg18h74pDAUPy6P8NQ",
+			"fromSide": "right",
+			"toNode": "0hi0LdCtj9Paimgfc-l1O",
+			"toSide": "right",
+			"color": "2",
+			"label": "relacionado"
+		}
+	]
+}

@@ -17,6 +17,22 @@
     {
       "folder": "cards",
       "template": "plantillas/plantilla-card.md"
+    },
+    {
+      "folder": "raw",
+      "template": "plantillas/plantilla-fuente-raw.md"
+    },
+    {
+      "folder": "adr",
+      "template": "plantillas/plantilla-adr.md"
+    },
+    {
+      "folder": "clases",
+      "template": "plantillas/plantilla-clase.md"
+    },
+    {
+      "folder": "mis-notas",
+      "template": "plantillas/plantilla-mis-notas.md"
     }
   ],
   "file_templates": [],

@@ -1,0 +1,2713 @@
+{
+	"nodes": [
+		{
+			"id": "grupo-01",
+			"type": "group",
+			"label": "1. Introduction",
+			"x": 420,
+			"y": -40,
+			"width": 810,
+			"height": 576
+		},
+		{
+			"id": "grupo-02",
+			"type": "group",
+			"label": "2. Getting Started: HCL, Project Initialization and Providers",
+			"x": 420,
+			"y": 696,
+			"width": 810,
+			"height": 728
+		},
+		{
+			"id": "grupo-03",
+			"type": "group",
+			"label": "3. Resources",
+			"x": 420,
+			"y": 1584,
+			"width": 1220,
+			"height": 784
+		},
+		{
+			"id": "grupo-04",
+			"type": "group",
+			"label": "4. Variables and Outputs",
+			"x": 420,
+			"y": 2528,
+			"width": 810,
+			"height": 1016
+		},
+		{
+			"id": "grupo-05",
+			"type": "group",
+			"label": "5. Format & Validate, Deployment and Clean Up",
+			"x": 420,
+			"y": 3704,
+			"width": 810,
+			"height": 728
+		},
+		{
+			"id": "grupo-06",
+			"type": "group",
+			"label": "6. State Management",
+			"x": 420,
+			"y": 4592,
+			"width": 1160,
+			"height": 1872
+		},
+		{
+			"id": "grupo-07",
+			"type": "group",
+			"label": "7. Modules",
+			"x": 420,
+			"y": 6624,
+			"width": 810,
+			"height": 576
+		},
+		{
+			"id": "grupo-08",
+			"type": "group",
+			"label": "8. Provisioners",
+			"x": 420,
+			"y": 7360,
+			"width": 810,
+			"height": 680
+		},
+		{
+			"id": "grupo-09",
+			"type": "group",
+			"label": "9. Data Sources, Template Files and Workspaces",
+			"x": 420,
+			"y": 8200,
+			"width": 400,
+			"height": 416
+		},
+		{
+			"id": "grupo-10",
+			"type": "group",
+			"label": "10. CI / CD Integration",
+			"x": 420,
+			"y": 8776,
+			"width": 810,
+			"height": 472
+		},
+		{
+			"id": "grupo-11",
+			"type": "group",
+			"label": "11. Testing",
+			"x": 420,
+			"y": 9408,
+			"width": 810,
+			"height": 576
+		},
+		{
+			"id": "grupo-12",
+			"type": "group",
+			"label": "12. Scaling Terraform",
+			"x": 420,
+			"y": 10144,
+			"width": 810,
+			"height": 680
+		},
+		{
+			"id": "grupo-13",
+			"type": "group",
+			"label": "13. Security",
+			"x": 420,
+			"y": 10984,
+			"width": 810,
+			"height": 680
+		},
+		{
+			"id": "grupo-14",
+			"type": "group",
+			"label": "14. HCP",
+			"x": 420,
+			"y": 11824,
+			"width": 810,
+			"height": 680
+		},
+		{
+			"id": "titulo",
+			"type": "text",
+			"text": "# Terraform\n\nStep by step guide to learn Terraform.",
+			"x": 0,
+			"y": -460,
+			"width": 300,
+			"height": 260,
+			"color": "1"
+		},
+		{
+			"id": "procedencia",
+			"type": "file",
+			"file": "raw/roadmap-sh/terraform/_procedencia.md",
+			"width": 420,
+			"x": 380,
+			"y": -460,
+			"height": 260
+		},
+		{
+			"id": "leyenda",
+			"type": "text",
+			"width": 480,
+			"text": "### Leyenda\n\n- Amarillo intenso: *topic* · amarillo claro: *subtopic* (cada tarjeta es su nota)\n- Negrita sin color: agrupador de roadmap.sh (sin nota propia)\n- Morado: enlace a otro roadmap · flechas grises: ruta de etapas\n- Naranja *mismo tema* / *relacionado*: añadido, no está en roadmap.sh",
+			"x": 840,
+			"y": -460,
+			"height": 260
+		},
+		{
+			"id": "devops",
+			"type": "text",
+			"width": 320,
+			"color": "#4136D6",
+			"text": "Make sure to visit DevOps roadmap\n\n↗ [DevOps Roadmap](https://roadmap.sh/devops)",
+			"x": 1360,
+			"y": -460,
+			"height": 260
+		},
+		{
+			"id": "relacionados",
+			"type": "text",
+			"width": 340,
+			"color": "#4136D6",
+			"text": "**Related Roadmaps**\n\n- [DevOps Roadmap](https://roadmap.sh/devops)\n- [Linux Roadmap](https://roadmap.sh/linux)\n- [Docker Roadmap](https://roadmap.sh/docker)\n- [Kubernetes Roadmap](https://roadmap.sh/kubernetes)\n- [Cloud Computing](https://roadmap.sh/cloud-computing)",
+			"x": 1720,
+			"y": -460,
+			"height": 260
+		},
+		{
+			"id": "faq",
+			"type": "text",
+			"width": 640,
+			"color": "4",
+			"text": "### Preguntas frecuentes (FAQ de roadmap.sh)\n\n#### What is Terraform used for?\n\nTerraform is an infrastructure-as-code tool made by HashiCorp. It allows you to define cloud infrastructure, like servers, databases, networking, and DNS records, in configuration files, then create or destroy that infrastructure with a single command. It works with major cloud providers, including AWS, GCP, and Azure. Teams use it to manage infrastructure and [backends](https://roadmap.sh/terraform/backend) consistently across environments instead of clicking through cloud consoles by hand. Check out our Terraform backend guide to get started with Terraform today.\n\n#### Is Terraform like GitHub?\n\nNo. GitHub is a platform for storing and collaborating on code. Terraform is a tool for provisioning infrastructure. The two are often used together: you store your Terraform configuration files in a GitHub repo, but they serve completely different purposes. GitHub tracks code history, whereas Terraform talks to cloud APIs to create actual resources.\n\n#### Is Terraform based on Python?\n\nNo, Terraform is written in [Go](https://roadmap.sh/golang). Configuration files use a language called HCL (HashiCorp Configuration Language), which is designed to be human-readable and focused on describing infrastructure. You don't need to know Python or Go to use Terraform; knowing how to write HCL files should be enough.",
+			"x": 2100,
+			"y": -460,
+			"height": 260
+		},
+		{
+			"id": "etapa-01",
+			"type": "text",
+			"text": "## 1. Introduction",
+			"x": 0,
+			"y": 0,
+			"width": 300,
+			"height": 110,
+			"color": "6"
+		},
+		{
+			"id": "h6qRrUe-bn25s0UkxU600",
+			"type": "file",
+			"file": "raw/roadmap-sh/terraform/introduction@h6qRrUe-bn25s0UkxU600.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 208,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "twR3k9D-qDr1CbyW6K0Fs",
+			"type": "file",
+			"file": "raw/roadmap-sh/terraform/what-is-infrastructure-as-code@twR3k9D-qDr1CbyW6K0Fs.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 0,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "CU9V3iRdssamsG-xMouXT",
+			"type": "file",
+			"file": "raw/roadmap-sh/terraform/what-is-terraform@CU9V3iRdssamsG-xMouXT.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 104,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "hRIDJHIxWc5Iav7tsu8l-",
+			"type": "file",
+			"file": "raw/roadmap-sh/terraform/usecases-and-benefits@hRIDJHIxWc5Iav7tsu8l-.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 208,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "UsINvx84pBF1hp8XoLF4c",
+			"type": "file",
+			"file": "raw/roadmap-sh/terraform/cac-vs-iac@UsINvx84pBF1hp8XoLF4c.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 312,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "AYtBLFU1nowEq-EVlXrEZ",
+			"type": "file",
+			"file": "raw/roadmap-sh/terraform/installing-terraform@AYtBLFU1nowEq-EVlXrEZ.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 416,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etapa-02",
+			"type": "text",
+			"text": "## 2. Getting Started: HCL, Project Initialization and Providers",
+			"x": 0,
+			"y": 736,
+			"width": 300,
+			"height": 110,
+			"color": "6"
+		},
+		{
+			"id": "qhO7CY-1_vuh2BVJYQCzh",
+			"type": "file",
+			"file": "raw/roadmap-sh/terraform/hashicorp-config-language-hcl@qhO7CY-1_vuh2BVJYQCzh.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 788,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "Hma2IgatFME8STHPwpeMG",
+			"type": "file",
+			"file": "raw/roadmap-sh/terraform/what-is-hcl@Hma2IgatFME8STHPwpeMG.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 736,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "LaD0H7XhoEEaXbcwjxAbw",
+			"type": "file",
+			"file": "raw/roadmap-sh/terraform/basic-syntax@LaD0H7XhoEEaXbcwjxAbw.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 840,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "GlIXmCuvR_C81RMeMM1Kz",
+			"type": "file",
+			"file": "raw/roadmap-sh/terraform/project-initialization@GlIXmCuvR_C81RMeMM1Kz.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 968,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "ZRVv9onD7KGz1cJLcsnwy",
+			"type": "file",
+			"file": "raw/roadmap-sh/terraform/providers@ZRVv9onD7KGz1cJLcsnwy.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 1200,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "iIjUG_N_mQtLHG25v4-xg",
+			"type": "file",
+			"file": "raw/roadmap-sh/terraform/terraform-registry@iIjUG_N_mQtLHG25v4-xg.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 1096,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "JJ-QhLWqT0luis_kVDVHW",
+			"type": "file",
+			"file": "raw/roadmap-sh/terraform/configuring-providers@JJ-QhLWqT0luis_kVDVHW.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 1200,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "bnQ2YLHd7E-vRxX3PnUEX",
+			"type": "file",
+			"file": "raw/roadmap-sh/terraform/versions@bnQ2YLHd7E-vRxX3PnUEX.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 1304,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etapa-03",
+			"type": "text",
+			"text": "## 3. Resources",
+			"x": 0,
+			"y": 1624,
+			"width": 300,
+			"height": 110,
+			"color": "6"
+		},
+		{
+			"id": "BYydmFc2e-YPCC4MCWmh2",
+			"type": "file",
+			"file": "raw/roadmap-sh/terraform/resources@BYydmFc2e-YPCC4MCWmh2.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 1936,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "BgZu7Xao5GjR8StVL7qhM",
+			"type": "file",
+			"file": "raw/roadmap-sh/terraform/resource-behavior@BgZu7Xao5GjR8StVL7qhM.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 1624,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "76kp98rvph_8UOXZR-PBC",
+			"type": "file",
+			"file": "raw/roadmap-sh/terraform/resource-lifecycle@76kp98rvph_8UOXZR-PBC.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 1728,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "TPd00dRndj1P8674KTTrm",
+			"type": "file",
+			"file": "raw/roadmap-sh/terraform/meta-arguments@TPd00dRndj1P8674KTTrm.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 2040,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "EIsex6gNHDRYHn0o2spzi",
+			"type": "file",
+			"file": "raw/roadmap-sh/terraform/depends_on@EIsex6gNHDRYHn0o2spzi.md",
+			"color": "#FFE599",
+			"x": 1280,
+			"y": 1832,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "kyScfijEntX9H1mp7tmej",
+			"type": "file",
+			"file": "raw/roadmap-sh/terraform/count@kyScfijEntX9H1mp7tmej.md",
+			"color": "#FFE599",
+			"x": 1280,
+			"y": 1936,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "gcdg_GhAacIWzv19ITTE_",
+			"type": "file",
+			"file": "raw/roadmap-sh/terraform/for_each@gcdg_GhAacIWzv19ITTE_.md",
+			"color": "#FFE599",
+			"x": 1280,
+			"y": 2040,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "5FLOFTP_nCa3qi1wbV4qE",
+			"type": "file",
+			"file": "raw/roadmap-sh/terraform/provider@5FLOFTP_nCa3qi1wbV4qE.md",
+			"color": "#FFE599",
+			"x": 1280,
+			"y": 2144,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "0A8zTuCXVmcruJdfH3cNu",
+			"type": "file",
+			"file": "raw/roadmap-sh/terraform/lifecycle@0A8zTuCXVmcruJdfH3cNu.md",
+			"color": "#FFE599",
+			"x": 1280,
+			"y": 2248,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etapa-04",
+			"type": "text",
+			"text": "## 4. Variables and Outputs",
+			"x": 0,
+			"y": 2568,
+			"width": 300,
+			"height": 110,
+			"color": "6"
+		},
+		{
+			"id": "AY7_xUeCl6ilqZzg1YFoP",
+			"type": "file",
+			"file": "raw/roadmap-sh/terraform/variables@AY7_xUeCl6ilqZzg1YFoP.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 2828,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "VxMse1VTZAUtVhpKv1OHS",
+			"type": "file",
+			"file": "raw/roadmap-sh/terraform/input-variables@VxMse1VTZAUtVhpKv1OHS.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 2568,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "HUiodBFIp_rsQDkf3WgbI",
+			"type": "file",
+			"file": "raw/roadmap-sh/terraform/type-constraints@HUiodBFIp_rsQDkf3WgbI.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 2672,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "rdphcVd-Vq972y4H8CxIj",
+			"type": "file",
+			"file": "raw/roadmap-sh/terraform/variable-definition-file@rdphcVd-Vq972y4H8CxIj.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 2776,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "1mFih8uFs3Lc-1PLgwiAU",
+			"type": "file",
+			"file": "raw/roadmap-sh/terraform/local-values@1mFih8uFs3Lc-1PLgwiAU.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 2880,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "fm8oUyNvfdGWTgLsYANUr",
+			"type": "file",
+			"file": "raw/roadmap-sh/terraform/environment-variables@fm8oUyNvfdGWTgLsYANUr.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 2984,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "U2n2BtyUrOFLnw9SZYV_w",
+			"type": "file",
+			"file": "raw/roadmap-sh/terraform/validation-rules@U2n2BtyUrOFLnw9SZYV_w.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 3088,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "7GK4fQf1FRKrZgZkxNahj",
+			"type": "file",
+			"file": "raw/roadmap-sh/terraform/outputs@7GK4fQf1FRKrZgZkxNahj.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 3320,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "31fa8kBzCEn-uCrTSoPM4",
+			"type": "file",
+			"file": "raw/roadmap-sh/terraform/output-syntax@31fa8kBzCEn-uCrTSoPM4.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 3216,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "8giL6H5944M2L0rwxjPso",
+			"type": "file",
+			"file": "raw/roadmap-sh/terraform/sensitive-outputs@8giL6H5944M2L0rwxjPso.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 3320,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "DB-p_S4Ce4tDWF4wDiGSt",
+			"type": "file",
+			"file": "raw/roadmap-sh/terraform/preconditions@DB-p_S4Ce4tDWF4wDiGSt.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 3424,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etapa-05",
+			"type": "text",
+			"text": "## 5. Format & Validate, Deployment and Clean Up",
+			"x": 0,
+			"y": 3744,
+			"width": 300,
+			"height": 110,
+			"color": "6"
+		},
+		{
+			"id": "Xes24SqkwSaO844kLbClj",
+			"type": "file",
+			"file": "raw/roadmap-sh/terraform/format--validate@Xes24SqkwSaO844kLbClj.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 3848,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "78bGm8J5Y1I8H4qioOvWb",
+			"type": "file",
+			"file": "raw/roadmap-sh/terraform/terraform-fmt@78bGm8J5Y1I8H4qioOvWb.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 3744,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "wdYLjB-tKg76B7YcnhevQ",
+			"type": "file",
+			"file": "raw/roadmap-sh/terraform/terraform-validate@wdYLjB-tKg76B7YcnhevQ.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 3848,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "YftsQYpcqJqBKPjy5tWOq",
+			"type": "file",
+			"file": "raw/roadmap-sh/terraform/tflint@YftsQYpcqJqBKPjy5tWOq.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 3952,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "pjmOK1MEMnIV_zAlaOF01",
+			"type": "file",
+			"file": "raw/roadmap-sh/terraform/deployment@pjmOK1MEMnIV_zAlaOF01.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 4132,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "LDxAXmTKyvogvgUpvN5pT",
+			"type": "file",
+			"file": "raw/roadmap-sh/terraform/terraform-plan@LDxAXmTKyvogvgUpvN5pT.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 4080,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "LDpj-LY_SOXzno04D-Y25",
+			"type": "file",
+			"file": "raw/roadmap-sh/terraform/terraform-apply@LDpj-LY_SOXzno04D-Y25.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 4184,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "inbTto9Qukdj6egRJ0Zh9",
+			"type": "file",
+			"file": "raw/roadmap-sh/terraform/clean-up@inbTto9Qukdj6egRJ0Zh9.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 4312,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "LPI13FILvkD55hWcWbPrV",
+			"type": "file",
+			"file": "raw/roadmap-sh/terraform/terraform-destroy@LPI13FILvkD55hWcWbPrV.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 4312,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etapa-06",
+			"type": "text",
+			"text": "## 6. State Management",
+			"x": 0,
+			"y": 4632,
+			"width": 300,
+			"height": 110,
+			"color": "6"
+		},
+		{
+			"id": "5xAE-9viD7DP_ugQ6NE_C",
+			"type": "file",
+			"file": "raw/roadmap-sh/terraform/state@5xAE-9viD7DP_ugQ6NE_C.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 4892,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "16vLOPP9lTCuBh0q-UVMk",
+			"type": "file",
+			"file": "raw/roadmap-sh/terraform/sensitive-data@16vLOPP9lTCuBh0q-UVMk.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 4632,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "1T35eNO18qoyXcX7S-Jox",
+			"type": "file",
+			"file": "raw/roadmap-sh/terraform/versioning@1T35eNO18qoyXcX7S-Jox.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 4736,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "a0rUMnYluVUGhyhlDK5S8",
+			"type": "file",
+			"file": "raw/roadmap-sh/terraform/splitting-state-files@a0rUMnYluVUGhyhlDK5S8.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 4840,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "L7wAMGi_yU-Bbc9fXlmxZ",
+			"type": "file",
+			"file": "raw/roadmap-sh/terraform/import-existing-resources@L7wAMGi_yU-Bbc9fXlmxZ.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 4944,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "GseYuG9wT8H9R_enxWzuQ",
+			"type": "file",
+			"file": "raw/roadmap-sh/terraform/state-locking@GseYuG9wT8H9R_enxWzuQ.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 5048,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "pDm08NBVwGf9rAIZC_ZIR",
+			"type": "file",
+			"file": "raw/roadmap-sh/terraform/remote-state@pDm08NBVwGf9rAIZC_ZIR.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 5152,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "jas0XILqCUXjWRk3ZoSEO",
+			"type": "file",
+			"file": "raw/roadmap-sh/terraform/best-practices-for-state@jas0XILqCUXjWRk3ZoSEO.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 5280,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "KXlLlaR0_S7gE_ZB1hNEd",
+			"type": "file",
+			"file": "raw/roadmap-sh/terraform/inspect--modify-state@KXlLlaR0_S7gE_ZB1hNEd.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 5876,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etiqueta-052",
+			"type": "text",
+			"text": "**Basic / Advanced Commands**",
+			"x": 870,
+			"y": 5888,
+			"width": 260,
+			"height": 56
+		},
+		{
+			"id": "vAFFgKSthyj_3Lxt-Z6pg",
+			"type": "file",
+			"file": "raw/roadmap-sh/terraform/graph@vAFFgKSthyj_3Lxt-Z6pg.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 5408,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "7DZB2VeyuouFXOdFEfeZt",
+			"type": "file",
+			"file": "raw/roadmap-sh/terraform/show@7DZB2VeyuouFXOdFEfeZt.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 5512,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "Y-mgCkDpawt5NrMwDH9Ki",
+			"type": "file",
+			"file": "raw/roadmap-sh/terraform/list@Y-mgCkDpawt5NrMwDH9Ki.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 5616,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "kw32gb4HSeCEoBwkeziS_",
+			"type": "file",
+			"file": "raw/roadmap-sh/terraform/output@kw32gb4HSeCEoBwkeziS_.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 5720,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "uR6Vjm8cek9JRzZV0iTXh",
+			"type": "file",
+			"file": "raw/roadmap-sh/terraform/rm@uR6Vjm8cek9JRzZV0iTXh.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 5824,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "0xVXwjWPFXDGRw_3p6th6",
+			"type": "file",
+			"file": "raw/roadmap-sh/terraform/mv@0xVXwjWPFXDGRw_3p6th6.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 5928,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "jvHtSRLuCXJrGIiesgbE-",
+			"type": "file",
+			"file": "raw/roadmap-sh/terraform/-replace-option-in-apply@jvHtSRLuCXJrGIiesgbE-.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 6032,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "wSh7bbPswcFAzOicX8VPx",
+			"type": "file",
+			"file": "raw/roadmap-sh/terraform/state-pull--push@wSh7bbPswcFAzOicX8VPx.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 6136,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "Os6AOXp1CVI_Bh3NYnX17",
+			"type": "file",
+			"file": "raw/roadmap-sh/terraform/state-replace-provider@Os6AOXp1CVI_Bh3NYnX17.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 6240,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "Trpi2ZlnXZVYJCibE2bQ8",
+			"type": "file",
+			"file": "raw/roadmap-sh/terraform/state-force-unlock@Trpi2ZlnXZVYJCibE2bQ8.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 6344,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etapa-07",
+			"type": "text",
+			"text": "## 7. Modules",
+			"x": 0,
+			"y": 6664,
+			"width": 300,
+			"height": 110,
+			"color": "6"
+		},
+		{
+			"id": "R2AORYmc1NgGTqLZY5Fu-",
+			"type": "file",
+			"file": "raw/roadmap-sh/terraform/modules@R2AORYmc1NgGTqLZY5Fu-.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 6872,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "6W4_akHG9YtvN6dpbZnG-",
+			"type": "file",
+			"file": "raw/roadmap-sh/terraform/root-vs-child-modules@6W4_akHG9YtvN6dpbZnG-.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 6664,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "AAg_iFggkEZNL12-6nkgK",
+			"type": "file",
+			"file": "raw/roadmap-sh/terraform/published-modules-usage@AAg_iFggkEZNL12-6nkgK.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 6768,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "wQN1QrK9VB_fHlXrBzDoU",
+			"type": "file",
+			"file": "raw/roadmap-sh/terraform/creating-local-modules@wQN1QrK9VB_fHlXrBzDoU.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 6872,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "NsBJTYH9KXvjJuhPzjE_L",
+			"type": "file",
+			"file": "raw/roadmap-sh/terraform/inputs--outputs@NsBJTYH9KXvjJuhPzjE_L.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 6976,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "gTMPK0tfs2JYgoL7SAGW6",
+			"type": "file",
+			"file": "raw/roadmap-sh/terraform/modules-best-practices@gTMPK0tfs2JYgoL7SAGW6.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 7080,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etapa-08",
+			"type": "text",
+			"text": "## 8. Provisioners",
+			"x": 0,
+			"y": 7400,
+			"width": 300,
+			"height": 110,
+			"color": "6"
+		},
+		{
+			"id": "6vs1VvjeILgAPLL6g7dfy",
+			"type": "file",
+			"file": "raw/roadmap-sh/terraform/provisioners@6vs1VvjeILgAPLL6g7dfy.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 7660,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "CmmoshFC1dKE4y3SMN2bl",
+			"type": "file",
+			"file": "raw/roadmap-sh/terraform/when-to-use@CmmoshFC1dKE4y3SMN2bl.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 7400,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "CJfCpRN_oVf6n_EfLNJSV",
+			"type": "file",
+			"file": "raw/roadmap-sh/terraform/creation--destroy-time@CJfCpRN_oVf6n_EfLNJSV.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 7504,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "Qch8k6e4pS8OlmG_sI0hH",
+			"type": "file",
+			"file": "raw/roadmap-sh/terraform/file-provisioner@Qch8k6e4pS8OlmG_sI0hH.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 7608,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "g2F5-nX4Aw-xWZiypNbnL",
+			"type": "file",
+			"file": "raw/roadmap-sh/terraform/local-exec-provisioner@g2F5-nX4Aw-xWZiypNbnL.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 7712,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "JQE3_KakBXZdMVP_pPFNS",
+			"type": "file",
+			"file": "raw/roadmap-sh/terraform/remote-exec-provisioner@JQE3_KakBXZdMVP_pPFNS.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 7816,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "HEr-BBxE3jRKTqRnguds1",
+			"type": "file",
+			"file": "raw/roadmap-sh/terraform/custom-provisioners@HEr-BBxE3jRKTqRnguds1.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 7920,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etapa-09",
+			"type": "text",
+			"text": "## 9. Data Sources, Template Files and Workspaces",
+			"x": 0,
+			"y": 8240,
+			"width": 300,
+			"height": 110,
+			"color": "6"
+		},
+		{
+			"id": "huXZz55P7kVJwTn5BS_Wk",
+			"type": "file",
+			"file": "raw/roadmap-sh/terraform/data-sources@huXZz55P7kVJwTn5BS_Wk.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 8240,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "tB4zfwY4E3GmXo-XQwS-l",
+			"type": "file",
+			"file": "raw/roadmap-sh/terraform/template-files@tB4zfwY4E3GmXo-XQwS-l.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 8368,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "nFq-64JQoYAKjN9YkmOfO",
+			"type": "file",
+			"file": "raw/roadmap-sh/terraform/workspaces@nFq-64JQoYAKjN9YkmOfO.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 8496,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etapa-10",
+			"type": "text",
+			"text": "## 10. CI / CD Integration",
+			"x": 0,
+			"y": 8816,
+			"width": 300,
+			"height": 110,
+			"color": "6"
+		},
+		{
+			"id": "O194eWh529jj4VDhKxNSj",
+			"type": "file",
+			"file": "raw/roadmap-sh/terraform/ci--cd-integration@O194eWh529jj4VDhKxNSj.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 8972,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "weIlGqGN15U8BH1yE9moA",
+			"type": "file",
+			"file": "raw/roadmap-sh/terraform/github-actions@weIlGqGN15U8BH1yE9moA.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 8816,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "6OoAdvikyp0byMH2oZhyQ",
+			"type": "file",
+			"file": "raw/roadmap-sh/terraform/circle-ci@6OoAdvikyp0byMH2oZhyQ.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 8920,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "fH27mGrdnkDQCrGGDFU6p",
+			"type": "file",
+			"file": "raw/roadmap-sh/terraform/gitlab-ci@fH27mGrdnkDQCrGGDFU6p.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 9024,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "qFpaqOSoefTyKxmI-FRZt",
+			"type": "file",
+			"file": "raw/roadmap-sh/terraform/jenkins@qFpaqOSoefTyKxmI-FRZt.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 9128,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etapa-11",
+			"type": "text",
+			"text": "## 11. Testing",
+			"x": 0,
+			"y": 9448,
+			"width": 300,
+			"height": 110,
+			"color": "6"
+		},
+		{
+			"id": "QSftI21seX6I_xPonlfmU",
+			"type": "file",
+			"file": "raw/roadmap-sh/terraform/testing@QSftI21seX6I_xPonlfmU.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 9656,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "V7_NnDIY1MefV_xjCCsnI",
+			"type": "file",
+			"file": "raw/roadmap-sh/terraform/unit-testing@V7_NnDIY1MefV_xjCCsnI.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 9448,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "bjozhkpOI9UjjNfmT5HhY",
+			"type": "file",
+			"file": "raw/roadmap-sh/terraform/contract-testing@bjozhkpOI9UjjNfmT5HhY.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 9552,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "ENkLj3z6hR2cKT7rBhYp5",
+			"type": "file",
+			"file": "raw/roadmap-sh/terraform/integration-testing@ENkLj3z6hR2cKT7rBhYp5.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 9656,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "QqwlAtz7VfrMtNEGpT5Sa",
+			"type": "file",
+			"file": "raw/roadmap-sh/terraform/end-to-end-testing@QqwlAtz7VfrMtNEGpT5Sa.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 9760,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "H3_So6qX-s2131WHGR_GO",
+			"type": "file",
+			"file": "raw/roadmap-sh/terraform/testing-modules@H3_So6qX-s2131WHGR_GO.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 9864,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etapa-12",
+			"type": "text",
+			"text": "## 12. Scaling Terraform",
+			"x": 0,
+			"y": 10184,
+			"width": 300,
+			"height": 110,
+			"color": "6"
+		},
+		{
+			"id": "ECcHo0KTDN27MuVTC-Fwy",
+			"type": "file",
+			"file": "raw/roadmap-sh/terraform/scaling-terraform@ECcHo0KTDN27MuVTC-Fwy.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 10444,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "zCU02_5Pide5BZiuMuqEU",
+			"type": "file",
+			"file": "raw/roadmap-sh/terraform/splitting-large-state@zCU02_5Pide5BZiuMuqEU.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 10184,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "RtwZy60ruRpskmgr1qYYf",
+			"type": "file",
+			"file": "raw/roadmap-sh/terraform/parallelism@RtwZy60ruRpskmgr1qYYf.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 10288,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "wL3WWhjPEgFmumOmCPRDf",
+			"type": "file",
+			"file": "raw/roadmap-sh/terraform/deployment-workflow@wL3WWhjPEgFmumOmCPRDf.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 10392,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "6zFuSNOfbPaYIE_t--2nr",
+			"type": "file",
+			"file": "raw/roadmap-sh/terraform/version-management@6zFuSNOfbPaYIE_t--2nr.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 10496,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "AEtW6j2GcfZz7IXk4sM6c",
+			"type": "file",
+			"file": "raw/roadmap-sh/terraform/terragrunt@AEtW6j2GcfZz7IXk4sM6c.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 10600,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "oANePqjkwtNMwvV-_W0B7",
+			"type": "file",
+			"file": "raw/roadmap-sh/terraform/infracost@oANePqjkwtNMwvV-_W0B7.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 10704,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etapa-13",
+			"type": "text",
+			"text": "## 13. Security",
+			"x": 0,
+			"y": 11024,
+			"width": 300,
+			"height": 110,
+			"color": "6"
+		},
+		{
+			"id": "3MnZK2V5KhBhw67SyUVPk",
+			"type": "file",
+			"file": "raw/roadmap-sh/terraform/security@3MnZK2V5KhBhw67SyUVPk.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 11284,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "uVz9WwVAgMu1ZU0qjqVnc",
+			"type": "file",
+			"file": "raw/roadmap-sh/terraform/secret-management@uVz9WwVAgMu1ZU0qjqVnc.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 11024,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "z0PcbgpHbR6Fm07-On4P8",
+			"type": "file",
+			"file": "raw/roadmap-sh/terraform/compliance--sentinel@z0PcbgpHbR6Fm07-On4P8.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 11128,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "NSWG79dEygyl6pb54wLrE",
+			"type": "file",
+			"file": "raw/roadmap-sh/terraform/terrascan@NSWG79dEygyl6pb54wLrE.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 11232,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "ljj7ngl1N4ezCXQ0o6Y8x",
+			"type": "file",
+			"file": "raw/roadmap-sh/terraform/checkov@ljj7ngl1N4ezCXQ0o6Y8x.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 11336,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "Vxo_gNdFl3CZXV7GLPqjD",
+			"type": "file",
+			"file": "raw/roadmap-sh/terraform/trivy@Vxo_gNdFl3CZXV7GLPqjD.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 11440,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "MUkbLTMzmaVWbAJj6G3aj",
+			"type": "file",
+			"file": "raw/roadmap-sh/terraform/kics@MUkbLTMzmaVWbAJj6G3aj.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 11544,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etapa-14",
+			"type": "text",
+			"text": "## 14. HCP",
+			"x": 0,
+			"y": 11864,
+			"width": 300,
+			"height": 110,
+			"color": "6"
+		},
+		{
+			"id": "erxow5xNRj01WepdFOhVf",
+			"type": "file",
+			"file": "raw/roadmap-sh/terraform/hcp@erxow5xNRj01WepdFOhVf.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 12124,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "K_7dB-5cCYzGbwYXXaoiY",
+			"type": "file",
+			"file": "raw/roadmap-sh/terraform/what-and-when-to-use-hcp@K_7dB-5cCYzGbwYXXaoiY.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 11864,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "elW7IMBSF0ydmlb7rtI1o",
+			"type": "file",
+			"file": "raw/roadmap-sh/terraform/enterprise-features@elW7IMBSF0ydmlb7rtI1o.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 11968,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "RPcsyhIG027uP7KF0hwaY",
+			"type": "file",
+			"file": "raw/roadmap-sh/terraform/authentication@RPcsyhIG027uP7KF0hwaY.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 12072,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "JoUWF6AQoreELxFHNi9oo",
+			"type": "file",
+			"file": "raw/roadmap-sh/terraform/workspaces@JoUWF6AQoreELxFHNi9oo.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 12176,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "Z6dG92afC8SGwCFNTx4ac",
+			"type": "file",
+			"file": "raw/roadmap-sh/terraform/vcs-integration@Z6dG92afC8SGwCFNTx4ac.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 12280,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "nU1WoRtxRF9KeNhzuwNUB",
+			"type": "file",
+			"file": "raw/roadmap-sh/terraform/run-tasks@nU1WoRtxRF9KeNhzuwNUB.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 12384,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "siguientes",
+			"type": "text",
+			"x": 0,
+			"y": 12704,
+			"width": 420,
+			"height": 200,
+			"color": "#4136D6",
+			"text": "**Have a look at the following relevant roadmaps**\n\n- [Cloud Computing](https://roadmap.sh/cloud-computing)\n- [DevOps](https://roadmap.sh/devops)\n- [Linux](https://roadmap.sh/linux)\n- [Docker](https://roadmap.sh/docker)\n- [Kubernetes](https://roadmap.sh/kubernetes)"
+		}
+	],
+	"edges": [
+		{
+			"id": "e-titulo-procedencia",
+			"fromNode": "titulo",
+			"fromSide": "right",
+			"toNode": "procedencia",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-procedencia-leyenda",
+			"fromNode": "procedencia",
+			"fromSide": "right",
+			"toNode": "leyenda",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-leyenda-devops",
+			"fromNode": "leyenda",
+			"fromSide": "right",
+			"toNode": "devops",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-devops-relacionados",
+			"fromNode": "devops",
+			"fromSide": "right",
+			"toNode": "relacionados",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-relacionados-faq",
+			"fromNode": "relacionados",
+			"fromSide": "right",
+			"toNode": "faq",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-001",
+			"fromNode": "h6qRrUe-bn25s0UkxU600",
+			"fromSide": "right",
+			"toNode": "twR3k9D-qDr1CbyW6K0Fs",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-002",
+			"fromNode": "h6qRrUe-bn25s0UkxU600",
+			"fromSide": "right",
+			"toNode": "CU9V3iRdssamsG-xMouXT",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-003",
+			"fromNode": "h6qRrUe-bn25s0UkxU600",
+			"fromSide": "right",
+			"toNode": "hRIDJHIxWc5Iav7tsu8l-",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-004",
+			"fromNode": "h6qRrUe-bn25s0UkxU600",
+			"fromSide": "right",
+			"toNode": "UsINvx84pBF1hp8XoLF4c",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-005",
+			"fromNode": "h6qRrUe-bn25s0UkxU600",
+			"fromSide": "right",
+			"toNode": "AYtBLFU1nowEq-EVlXrEZ",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-006",
+			"fromNode": "etapa-01",
+			"fromSide": "right",
+			"toNode": "h6qRrUe-bn25s0UkxU600",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "ruta-01",
+			"fromNode": "titulo",
+			"fromSide": "bottom",
+			"toNode": "etapa-01",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "e-007",
+			"fromNode": "qhO7CY-1_vuh2BVJYQCzh",
+			"fromSide": "right",
+			"toNode": "Hma2IgatFME8STHPwpeMG",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-008",
+			"fromNode": "qhO7CY-1_vuh2BVJYQCzh",
+			"fromSide": "right",
+			"toNode": "LaD0H7XhoEEaXbcwjxAbw",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-009",
+			"fromNode": "etapa-02",
+			"fromSide": "right",
+			"toNode": "qhO7CY-1_vuh2BVJYQCzh",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-010",
+			"fromNode": "etapa-02",
+			"fromSide": "right",
+			"toNode": "GlIXmCuvR_C81RMeMM1Kz",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-011",
+			"fromNode": "ZRVv9onD7KGz1cJLcsnwy",
+			"fromSide": "right",
+			"toNode": "iIjUG_N_mQtLHG25v4-xg",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-012",
+			"fromNode": "ZRVv9onD7KGz1cJLcsnwy",
+			"fromSide": "right",
+			"toNode": "JJ-QhLWqT0luis_kVDVHW",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-013",
+			"fromNode": "ZRVv9onD7KGz1cJLcsnwy",
+			"fromSide": "right",
+			"toNode": "bnQ2YLHd7E-vRxX3PnUEX",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-014",
+			"fromNode": "etapa-02",
+			"fromSide": "right",
+			"toNode": "ZRVv9onD7KGz1cJLcsnwy",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "ruta-02",
+			"fromNode": "etapa-01",
+			"fromSide": "bottom",
+			"toNode": "etapa-02",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "e-015",
+			"fromNode": "BYydmFc2e-YPCC4MCWmh2",
+			"fromSide": "right",
+			"toNode": "BgZu7Xao5GjR8StVL7qhM",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-016",
+			"fromNode": "BYydmFc2e-YPCC4MCWmh2",
+			"fromSide": "right",
+			"toNode": "76kp98rvph_8UOXZR-PBC",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-017",
+			"fromNode": "TPd00dRndj1P8674KTTrm",
+			"fromSide": "right",
+			"toNode": "EIsex6gNHDRYHn0o2spzi",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-018",
+			"fromNode": "TPd00dRndj1P8674KTTrm",
+			"fromSide": "right",
+			"toNode": "kyScfijEntX9H1mp7tmej",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-019",
+			"fromNode": "TPd00dRndj1P8674KTTrm",
+			"fromSide": "right",
+			"toNode": "gcdg_GhAacIWzv19ITTE_",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-020",
+			"fromNode": "TPd00dRndj1P8674KTTrm",
+			"fromSide": "right",
+			"toNode": "5FLOFTP_nCa3qi1wbV4qE",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-021",
+			"fromNode": "TPd00dRndj1P8674KTTrm",
+			"fromSide": "right",
+			"toNode": "0A8zTuCXVmcruJdfH3cNu",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-022",
+			"fromNode": "BYydmFc2e-YPCC4MCWmh2",
+			"fromSide": "right",
+			"toNode": "TPd00dRndj1P8674KTTrm",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-023",
+			"fromNode": "etapa-03",
+			"fromSide": "right",
+			"toNode": "BYydmFc2e-YPCC4MCWmh2",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "ruta-03",
+			"fromNode": "etapa-02",
+			"fromSide": "bottom",
+			"toNode": "etapa-03",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "e-024",
+			"fromNode": "AY7_xUeCl6ilqZzg1YFoP",
+			"fromSide": "right",
+			"toNode": "VxMse1VTZAUtVhpKv1OHS",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-025",
+			"fromNode": "AY7_xUeCl6ilqZzg1YFoP",
+			"fromSide": "right",
+			"toNode": "HUiodBFIp_rsQDkf3WgbI",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-026",
+			"fromNode": "AY7_xUeCl6ilqZzg1YFoP",
+			"fromSide": "right",
+			"toNode": "rdphcVd-Vq972y4H8CxIj",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-027",
+			"fromNode": "AY7_xUeCl6ilqZzg1YFoP",
+			"fromSide": "right",
+			"toNode": "1mFih8uFs3Lc-1PLgwiAU",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-028",
+			"fromNode": "AY7_xUeCl6ilqZzg1YFoP",
+			"fromSide": "right",
+			"toNode": "fm8oUyNvfdGWTgLsYANUr",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-029",
+			"fromNode": "AY7_xUeCl6ilqZzg1YFoP",
+			"fromSide": "right",
+			"toNode": "U2n2BtyUrOFLnw9SZYV_w",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-030",
+			"fromNode": "etapa-04",
+			"fromSide": "right",
+			"toNode": "AY7_xUeCl6ilqZzg1YFoP",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-031",
+			"fromNode": "7GK4fQf1FRKrZgZkxNahj",
+			"fromSide": "right",
+			"toNode": "31fa8kBzCEn-uCrTSoPM4",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-032",
+			"fromNode": "7GK4fQf1FRKrZgZkxNahj",
+			"fromSide": "right",
+			"toNode": "8giL6H5944M2L0rwxjPso",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-033",
+			"fromNode": "7GK4fQf1FRKrZgZkxNahj",
+			"fromSide": "right",
+			"toNode": "DB-p_S4Ce4tDWF4wDiGSt",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-034",
+			"fromNode": "etapa-04",
+			"fromSide": "right",
+			"toNode": "7GK4fQf1FRKrZgZkxNahj",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "ruta-04",
+			"fromNode": "etapa-03",
+			"fromSide": "bottom",
+			"toNode": "etapa-04",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "e-035",
+			"fromNode": "Xes24SqkwSaO844kLbClj",
+			"fromSide": "right",
+			"toNode": "78bGm8J5Y1I8H4qioOvWb",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-036",
+			"fromNode": "Xes24SqkwSaO844kLbClj",
+			"fromSide": "right",
+			"toNode": "wdYLjB-tKg76B7YcnhevQ",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-037",
+			"fromNode": "Xes24SqkwSaO844kLbClj",
+			"fromSide": "right",
+			"toNode": "YftsQYpcqJqBKPjy5tWOq",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-038",
+			"fromNode": "etapa-05",
+			"fromSide": "right",
+			"toNode": "Xes24SqkwSaO844kLbClj",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-039",
+			"fromNode": "pjmOK1MEMnIV_zAlaOF01",
+			"fromSide": "right",
+			"toNode": "LDxAXmTKyvogvgUpvN5pT",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-040",
+			"fromNode": "pjmOK1MEMnIV_zAlaOF01",
+			"fromSide": "right",
+			"toNode": "LDpj-LY_SOXzno04D-Y25",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-041",
+			"fromNode": "etapa-05",
+			"fromSide": "right",
+			"toNode": "pjmOK1MEMnIV_zAlaOF01",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-042",
+			"fromNode": "inbTto9Qukdj6egRJ0Zh9",
+			"fromSide": "right",
+			"toNode": "LPI13FILvkD55hWcWbPrV",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-043",
+			"fromNode": "etapa-05",
+			"fromSide": "right",
+			"toNode": "inbTto9Qukdj6egRJ0Zh9",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "ruta-05",
+			"fromNode": "etapa-04",
+			"fromSide": "bottom",
+			"toNode": "etapa-05",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "e-044",
+			"fromNode": "5xAE-9viD7DP_ugQ6NE_C",
+			"fromSide": "right",
+			"toNode": "16vLOPP9lTCuBh0q-UVMk",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-045",
+			"fromNode": "5xAE-9viD7DP_ugQ6NE_C",
+			"fromSide": "right",
+			"toNode": "1T35eNO18qoyXcX7S-Jox",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-046",
+			"fromNode": "5xAE-9viD7DP_ugQ6NE_C",
+			"fromSide": "right",
+			"toNode": "a0rUMnYluVUGhyhlDK5S8",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-047",
+			"fromNode": "5xAE-9viD7DP_ugQ6NE_C",
+			"fromSide": "right",
+			"toNode": "L7wAMGi_yU-Bbc9fXlmxZ",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-048",
+			"fromNode": "5xAE-9viD7DP_ugQ6NE_C",
+			"fromSide": "right",
+			"toNode": "GseYuG9wT8H9R_enxWzuQ",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-049",
+			"fromNode": "5xAE-9viD7DP_ugQ6NE_C",
+			"fromSide": "right",
+			"toNode": "pDm08NBVwGf9rAIZC_ZIR",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-050",
+			"fromNode": "etapa-06",
+			"fromSide": "right",
+			"toNode": "5xAE-9viD7DP_ugQ6NE_C",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-051",
+			"fromNode": "etapa-06",
+			"fromSide": "right",
+			"toNode": "jas0XILqCUXjWRk3ZoSEO",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-053",
+			"fromNode": "etiqueta-052",
+			"fromSide": "right",
+			"toNode": "vAFFgKSthyj_3Lxt-Z6pg",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-054",
+			"fromNode": "etiqueta-052",
+			"fromSide": "right",
+			"toNode": "7DZB2VeyuouFXOdFEfeZt",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-055",
+			"fromNode": "etiqueta-052",
+			"fromSide": "right",
+			"toNode": "Y-mgCkDpawt5NrMwDH9Ki",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-056",
+			"fromNode": "etiqueta-052",
+			"fromSide": "right",
+			"toNode": "kw32gb4HSeCEoBwkeziS_",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-057",
+			"fromNode": "etiqueta-052",
+			"fromSide": "right",
+			"toNode": "uR6Vjm8cek9JRzZV0iTXh",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-058",
+			"fromNode": "etiqueta-052",
+			"fromSide": "right",
+			"toNode": "0xVXwjWPFXDGRw_3p6th6",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-059",
+			"fromNode": "etiqueta-052",
+			"fromSide": "right",
+			"toNode": "jvHtSRLuCXJrGIiesgbE-",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-060",
+			"fromNode": "etiqueta-052",
+			"fromSide": "right",
+			"toNode": "wSh7bbPswcFAzOicX8VPx",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-061",
+			"fromNode": "etiqueta-052",
+			"fromSide": "right",
+			"toNode": "Os6AOXp1CVI_Bh3NYnX17",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-062",
+			"fromNode": "etiqueta-052",
+			"fromSide": "right",
+			"toNode": "Trpi2ZlnXZVYJCibE2bQ8",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-063",
+			"fromNode": "KXlLlaR0_S7gE_ZB1hNEd",
+			"fromSide": "right",
+			"toNode": "etiqueta-052",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-064",
+			"fromNode": "etapa-06",
+			"fromSide": "right",
+			"toNode": "KXlLlaR0_S7gE_ZB1hNEd",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "ruta-06",
+			"fromNode": "etapa-05",
+			"fromSide": "bottom",
+			"toNode": "etapa-06",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "e-065",
+			"fromNode": "R2AORYmc1NgGTqLZY5Fu-",
+			"fromSide": "right",
+			"toNode": "6W4_akHG9YtvN6dpbZnG-",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-066",
+			"fromNode": "R2AORYmc1NgGTqLZY5Fu-",
+			"fromSide": "right",
+			"toNode": "AAg_iFggkEZNL12-6nkgK",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-067",
+			"fromNode": "R2AORYmc1NgGTqLZY5Fu-",
+			"fromSide": "right",
+			"toNode": "wQN1QrK9VB_fHlXrBzDoU",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-068",
+			"fromNode": "R2AORYmc1NgGTqLZY5Fu-",
+			"fromSide": "right",
+			"toNode": "NsBJTYH9KXvjJuhPzjE_L",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-069",
+			"fromNode": "R2AORYmc1NgGTqLZY5Fu-",
+			"fromSide": "right",
+			"toNode": "gTMPK0tfs2JYgoL7SAGW6",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-070",
+			"fromNode": "etapa-07",
+			"fromSide": "right",
+			"toNode": "R2AORYmc1NgGTqLZY5Fu-",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "ruta-07",
+			"fromNode": "etapa-06",
+			"fromSide": "bottom",
+			"toNode": "etapa-07",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "e-071",
+			"fromNode": "6vs1VvjeILgAPLL6g7dfy",
+			"fromSide": "right",
+			"toNode": "CmmoshFC1dKE4y3SMN2bl",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-072",
+			"fromNode": "6vs1VvjeILgAPLL6g7dfy",
+			"fromSide": "right",
+			"toNode": "CJfCpRN_oVf6n_EfLNJSV",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-073",
+			"fromNode": "6vs1VvjeILgAPLL6g7dfy",
+			"fromSide": "right",
+			"toNode": "Qch8k6e4pS8OlmG_sI0hH",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-074",
+			"fromNode": "6vs1VvjeILgAPLL6g7dfy",
+			"fromSide": "right",
+			"toNode": "g2F5-nX4Aw-xWZiypNbnL",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-075",
+			"fromNode": "6vs1VvjeILgAPLL6g7dfy",
+			"fromSide": "right",
+			"toNode": "JQE3_KakBXZdMVP_pPFNS",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-076",
+			"fromNode": "6vs1VvjeILgAPLL6g7dfy",
+			"fromSide": "right",
+			"toNode": "HEr-BBxE3jRKTqRnguds1",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-077",
+			"fromNode": "etapa-08",
+			"fromSide": "right",
+			"toNode": "6vs1VvjeILgAPLL6g7dfy",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "ruta-08",
+			"fromNode": "etapa-07",
+			"fromSide": "bottom",
+			"toNode": "etapa-08",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "e-078",
+			"fromNode": "etapa-09",
+			"fromSide": "right",
+			"toNode": "huXZz55P7kVJwTn5BS_Wk",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-079",
+			"fromNode": "etapa-09",
+			"fromSide": "right",
+			"toNode": "tB4zfwY4E3GmXo-XQwS-l",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-080",
+			"fromNode": "etapa-09",
+			"fromSide": "right",
+			"toNode": "nFq-64JQoYAKjN9YkmOfO",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "ruta-09",
+			"fromNode": "etapa-08",
+			"fromSide": "bottom",
+			"toNode": "etapa-09",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "e-081",
+			"fromNode": "O194eWh529jj4VDhKxNSj",
+			"fromSide": "right",
+			"toNode": "weIlGqGN15U8BH1yE9moA",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-082",
+			"fromNode": "O194eWh529jj4VDhKxNSj",
+			"fromSide": "right",
+			"toNode": "6OoAdvikyp0byMH2oZhyQ",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-083",
+			"fromNode": "O194eWh529jj4VDhKxNSj",
+			"fromSide": "right",
+			"toNode": "fH27mGrdnkDQCrGGDFU6p",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-084",
+			"fromNode": "O194eWh529jj4VDhKxNSj",
+			"fromSide": "right",
+			"toNode": "qFpaqOSoefTyKxmI-FRZt",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-085",
+			"fromNode": "etapa-10",
+			"fromSide": "right",
+			"toNode": "O194eWh529jj4VDhKxNSj",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "ruta-10",
+			"fromNode": "etapa-09",
+			"fromSide": "bottom",
+			"toNode": "etapa-10",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "e-086",
+			"fromNode": "QSftI21seX6I_xPonlfmU",
+			"fromSide": "right",
+			"toNode": "V7_NnDIY1MefV_xjCCsnI",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-087",
+			"fromNode": "QSftI21seX6I_xPonlfmU",
+			"fromSide": "right",
+			"toNode": "bjozhkpOI9UjjNfmT5HhY",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-088",
+			"fromNode": "QSftI21seX6I_xPonlfmU",
+			"fromSide": "right",
+			"toNode": "ENkLj3z6hR2cKT7rBhYp5",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-089",
+			"fromNode": "QSftI21seX6I_xPonlfmU",
+			"fromSide": "right",
+			"toNode": "QqwlAtz7VfrMtNEGpT5Sa",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-090",
+			"fromNode": "QSftI21seX6I_xPonlfmU",
+			"fromSide": "right",
+			"toNode": "H3_So6qX-s2131WHGR_GO",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-091",
+			"fromNode": "etapa-11",
+			"fromSide": "right",
+			"toNode": "QSftI21seX6I_xPonlfmU",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "ruta-11",
+			"fromNode": "etapa-10",
+			"fromSide": "bottom",
+			"toNode": "etapa-11",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "e-092",
+			"fromNode": "ECcHo0KTDN27MuVTC-Fwy",
+			"fromSide": "right",
+			"toNode": "zCU02_5Pide5BZiuMuqEU",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-093",
+			"fromNode": "ECcHo0KTDN27MuVTC-Fwy",
+			"fromSide": "right",
+			"toNode": "RtwZy60ruRpskmgr1qYYf",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-094",
+			"fromNode": "ECcHo0KTDN27MuVTC-Fwy",
+			"fromSide": "right",
+			"toNode": "wL3WWhjPEgFmumOmCPRDf",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-095",
+			"fromNode": "ECcHo0KTDN27MuVTC-Fwy",
+			"fromSide": "right",
+			"toNode": "6zFuSNOfbPaYIE_t--2nr",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-096",
+			"fromNode": "ECcHo0KTDN27MuVTC-Fwy",
+			"fromSide": "right",
+			"toNode": "AEtW6j2GcfZz7IXk4sM6c",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-097",
+			"fromNode": "ECcHo0KTDN27MuVTC-Fwy",
+			"fromSide": "right",
+			"toNode": "oANePqjkwtNMwvV-_W0B7",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-098",
+			"fromNode": "etapa-12",
+			"fromSide": "right",
+			"toNode": "ECcHo0KTDN27MuVTC-Fwy",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "ruta-12",
+			"fromNode": "etapa-11",
+			"fromSide": "bottom",
+			"toNode": "etapa-12",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "e-099",
+			"fromNode": "3MnZK2V5KhBhw67SyUVPk",
+			"fromSide": "right",
+			"toNode": "uVz9WwVAgMu1ZU0qjqVnc",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-100",
+			"fromNode": "3MnZK2V5KhBhw67SyUVPk",
+			"fromSide": "right",
+			"toNode": "z0PcbgpHbR6Fm07-On4P8",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-101",
+			"fromNode": "3MnZK2V5KhBhw67SyUVPk",
+			"fromSide": "right",
+			"toNode": "NSWG79dEygyl6pb54wLrE",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-102",
+			"fromNode": "3MnZK2V5KhBhw67SyUVPk",
+			"fromSide": "right",
+			"toNode": "ljj7ngl1N4ezCXQ0o6Y8x",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-103",
+			"fromNode": "3MnZK2V5KhBhw67SyUVPk",
+			"fromSide": "right",
+			"toNode": "Vxo_gNdFl3CZXV7GLPqjD",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-104",
+			"fromNode": "3MnZK2V5KhBhw67SyUVPk",
+			"fromSide": "right",
+			"toNode": "MUkbLTMzmaVWbAJj6G3aj",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-105",
+			"fromNode": "etapa-13",
+			"fromSide": "right",
+			"toNode": "3MnZK2V5KhBhw67SyUVPk",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "ruta-13",
+			"fromNode": "etapa-12",
+			"fromSide": "bottom",
+			"toNode": "etapa-13",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "e-106",
+			"fromNode": "erxow5xNRj01WepdFOhVf",
+			"fromSide": "right",
+			"toNode": "K_7dB-5cCYzGbwYXXaoiY",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-107",
+			"fromNode": "erxow5xNRj01WepdFOhVf",
+			"fromSide": "right",
+			"toNode": "elW7IMBSF0ydmlb7rtI1o",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-108",
+			"fromNode": "erxow5xNRj01WepdFOhVf",
+			"fromSide": "right",
+			"toNode": "RPcsyhIG027uP7KF0hwaY",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-109",
+			"fromNode": "erxow5xNRj01WepdFOhVf",
+			"fromSide": "right",
+			"toNode": "JoUWF6AQoreELxFHNi9oo",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-110",
+			"fromNode": "erxow5xNRj01WepdFOhVf",
+			"fromSide": "right",
+			"toNode": "Z6dG92afC8SGwCFNTx4ac",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-111",
+			"fromNode": "erxow5xNRj01WepdFOhVf",
+			"fromSide": "right",
+			"toNode": "nU1WoRtxRF9KeNhzuwNUB",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-112",
+			"fromNode": "etapa-14",
+			"fromSide": "right",
+			"toNode": "erxow5xNRj01WepdFOhVf",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "ruta-14",
+			"fromNode": "etapa-13",
+			"fromSide": "bottom",
+			"toNode": "etapa-14",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "ruta-fin",
+			"fromNode": "etapa-14",
+			"fromSide": "bottom",
+			"toNode": "siguientes",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "rel-113",
+			"fromNode": "nFq-64JQoYAKjN9YkmOfO",
+			"fromSide": "right",
+			"toNode": "JoUWF6AQoreELxFHNi9oo",
+			"toSide": "right",
+			"toEnd": "arrow",
+			"color": "2",
+			"label": "mismo tema"
+		},
+		{
+			"id": "extra-114",
+			"toEnd": "arrow",
+			"fromNode": "76kp98rvph_8UOXZR-PBC",
+			"fromSide": "right",
+			"toNode": "0A8zTuCXVmcruJdfH3cNu",
+			"toSide": "right",
+			"color": "2",
+			"label": "relacionado"
+		},
+		{
+			"id": "extra-115",
+			"toEnd": "arrow",
+			"fromNode": "16vLOPP9lTCuBh0q-UVMk",
+			"fromSide": "right",
+			"toNode": "8giL6H5944M2L0rwxjPso",
+			"toSide": "right",
+			"color": "2",
+			"label": "relacionado"
+		},
+		{
+			"id": "extra-116",
+			"toEnd": "arrow",
+			"fromNode": "uVz9WwVAgMu1ZU0qjqVnc",
+			"fromSide": "right",
+			"toNode": "16vLOPP9lTCuBh0q-UVMk",
+			"toSide": "right",
+			"color": "2",
+			"label": "relacionado"
+		},
+		{
+			"id": "extra-117",
+			"toEnd": "arrow",
+			"fromNode": "a0rUMnYluVUGhyhlDK5S8",
+			"fromSide": "right",
+			"toNode": "zCU02_5Pide5BZiuMuqEU",
+			"toSide": "right",
+			"color": "2",
+			"label": "relacionado"
+		},
+		{
+			"id": "extra-118",
+			"toEnd": "arrow",
+			"fromNode": "bnQ2YLHd7E-vRxX3PnUEX",
+			"fromSide": "right",
+			"toNode": "6zFuSNOfbPaYIE_t--2nr",
+			"toSide": "right",
+			"color": "2",
+			"label": "relacionado"
+		},
+		{
+			"id": "extra-119",
+			"toEnd": "arrow",
+			"fromNode": "iIjUG_N_mQtLHG25v4-xg",
+			"fromSide": "right",
+			"toNode": "AAg_iFggkEZNL12-6nkgK",
+			"toSide": "right",
+			"color": "2",
+			"label": "relacionado"
+		},
+		{
+			"id": "extra-120",
+			"toEnd": "arrow",
+			"fromNode": "NsBJTYH9KXvjJuhPzjE_L",
+			"fromSide": "right",
+			"toNode": "AY7_xUeCl6ilqZzg1YFoP",
+			"toSide": "right",
+			"color": "2",
+			"label": "relacionado"
+		},
+		{
+			"id": "extra-121",
+			"toEnd": "arrow",
+			"fromNode": "H3_So6qX-s2131WHGR_GO",
+			"fromSide": "right",
+			"toNode": "R2AORYmc1NgGTqLZY5Fu-",
+			"toSide": "right",
+			"color": "2",
+			"label": "relacionado"
+		},
+		{
+			"id": "extra-122",
+			"toEnd": "arrow",
+			"fromNode": "kw32gb4HSeCEoBwkeziS_",
+			"fromSide": "right",
+			"toNode": "7GK4fQf1FRKrZgZkxNahj",
+			"toSide": "right",
+			"color": "2",
+			"label": "relacionado"
+		}
+	]
+}

@@ -1,0 +1,3590 @@
+{
+	"nodes": [
+		{
+			"id": "grupo-01",
+			"type": "group",
+			"label": "1. Learn the Basics",
+			"x": 420,
+			"y": -40,
+			"width": 810,
+			"height": 472
+		},
+		{
+			"id": "grupo-02",
+			"type": "group",
+			"label": "2. What is a Repository",
+			"x": 420,
+			"y": 592,
+			"width": 1160,
+			"height": 888
+		},
+		{
+			"id": "grupo-03",
+			"type": "group",
+			"label": "3. Branching Basics",
+			"x": 420,
+			"y": 1640,
+			"width": 810,
+			"height": 576
+		},
+		{
+			"id": "grupo-04",
+			"type": "group",
+			"label": "4. Basic Collaboration",
+			"x": 420,
+			"y": 2376,
+			"width": 1220,
+			"height": 1456
+		},
+		{
+			"id": "grupo-05",
+			"type": "group",
+			"label": "5. Collaboration on GitHub",
+			"x": 420,
+			"y": 3992,
+			"width": 1570,
+			"height": 992
+		},
+		{
+			"id": "grupo-06",
+			"type": "group",
+			"label": "6. Best Practices and Documentation",
+			"x": 420,
+			"y": 5144,
+			"width": 810,
+			"height": 1120
+		},
+		{
+			"id": "grupo-07",
+			"type": "group",
+			"label": "7. Working in a Team",
+			"x": 420,
+			"y": 6424,
+			"width": 810,
+			"height": 808
+		},
+		{
+			"id": "grupo-08",
+			"type": "group",
+			"label": "8. Intermediate Git: History, Undo and Diffs",
+			"x": 420,
+			"y": 7392,
+			"width": 1220,
+			"height": 1480
+		},
+		{
+			"id": "grupo-09",
+			"type": "group",
+			"label": "9. Intermediate Git: Rewriting, Tags and Hooks",
+			"x": 420,
+			"y": 9032,
+			"width": 1160,
+			"height": 2024
+		},
+		{
+			"id": "grupo-10",
+			"type": "group",
+			"label": "10. GitHub Workflow",
+			"x": 420,
+			"y": 11216,
+			"width": 810,
+			"height": 1952
+		},
+		{
+			"id": "grupo-11",
+			"type": "group",
+			"label": "11. Advanced Git Topics",
+			"x": 420,
+			"y": 13328,
+			"width": 750,
+			"height": 576
+		},
+		{
+			"id": "grupo-12",
+			"type": "group",
+			"label": "12. GitHub Developer Tools",
+			"x": 420,
+			"y": 14064,
+			"width": 810,
+			"height": 624
+		},
+		{
+			"id": "grupo-13",
+			"type": "group",
+			"label": "13. More GitHub Features",
+			"x": 420,
+			"y": 14848,
+			"width": 810,
+			"height": 1728
+		},
+		{
+			"id": "titulo",
+			"type": "text",
+			"text": "# Git and GitHub\n\nStep by step guide to learn Git and GitHub.",
+			"x": 0,
+			"y": -460,
+			"width": 300,
+			"height": 260,
+			"color": "1"
+		},
+		{
+			"id": "procedencia",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/_procedencia.md",
+			"width": 420,
+			"x": 380,
+			"y": -460,
+			"height": 260
+		},
+		{
+			"id": "leyenda",
+			"type": "text",
+			"width": 480,
+			"text": "### Leyenda\n\n- Amarillo intenso: *topic* · amarillo claro: *subtopic* (cada tarjeta es su nota)\n- Negrita sin color: agrupador de roadmap.sh (sin nota propia)\n- Amarillo claro con texto en cursiva: nodo del roadmap sin nota en raw/\n- Morado: enlace a otro roadmap · flechas grises: ruta de etapas\n- Naranja *mismo tema* / *relacionado*: añadido, no está en roadmap.sh",
+			"x": 840,
+			"y": -460,
+			"height": 260
+		},
+		{
+			"id": "principiante",
+			"type": "text",
+			"width": 380,
+			"color": "#4136D6",
+			"text": "If you are a beginner, we'd recommend you to start with the beginner version of this roadmap.\n\n↗ [Visit the Beginner Version](https://roadmap.sh/git-github?r=git-github-beginner)",
+			"x": 1360,
+			"y": -460,
+			"height": 260
+		},
+		{
+			"id": "etapa-01",
+			"type": "text",
+			"text": "## 1. Learn the Basics",
+			"x": 0,
+			"y": 0,
+			"width": 300,
+			"height": 110,
+			"color": "6"
+		},
+		{
+			"id": "HlUUGj3dOZ68t4gIjerXh",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/learn-the-basics@HlUUGj3dOZ68t4gIjerXh.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 156,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "bY6b1GV2XQQ52NOx8gWFj",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/what-is-version-control@bY6b1GV2XQQ52NOx8gWFj.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 0,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "dhIx1GnynvbSUriqYLUt0",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/why-use-version-control@dhIx1GnynvbSUriqYLUt0.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 104,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "_jSTrYN9G8EsGHkbusKPU",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/git-vs-other-vcs@_jSTrYN9G8EsGHkbusKPU.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 208,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "v7hCNbgPByi3YiLSs46BK",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/installing-git-locally@v7hCNbgPByi3YiLSs46BK.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 312,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etapa-02",
+			"type": "text",
+			"text": "## 2. What is a Repository",
+			"x": 0,
+			"y": 632,
+			"width": 300,
+			"height": 110,
+			"color": "6"
+		},
+		{
+			"id": "PtU5Qwfzn3N1i3oRlCGoR",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/what-is-a-repository@PtU5Qwfzn3N1i3oRlCGoR.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 996,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etiqueta-006",
+			"type": "text",
+			"text": "**Repository Initialization**",
+			"x": 870,
+			"y": 748,
+			"width": 260,
+			"height": 56
+		},
+		{
+			"id": "1iOkbO5juk2LO-WZHx_W6",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/git-init@1iOkbO5juk2LO-WZHx_W6.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 632,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "NMCWgzhhfUvFOMO5GbF_u",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/git-config@NMCWgzhhfUvFOMO5GbF_u.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 736,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "tVvxC5JQgUb_B8kOqYpD8",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/local-vs-global-config@tVvxC5JQgUb_B8kOqYpD8.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 840,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etiqueta-011",
+			"type": "text",
+			"text": "**Intro and Git Commands**",
+			"x": 870,
+			"y": 1060,
+			"width": 260,
+			"height": 56
+		},
+		{
+			"id": "Sv36oxTZwlUv-i1K28NeP",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/working-directory@Sv36oxTZwlUv-i1K28NeP.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 944,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "h71Tx3nkfUrnhaqcHlDkQ",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/staging-area@h71Tx3nkfUrnhaqcHlDkQ.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 1048,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "2_z3R7seCvQVj-Na4H1SV",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/committing-changes@2_z3R7seCvQVj-Na4H1SV.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 1152,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "oz2oRAhaEQb0Fm3aRJQG8",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/gitignore@oz2oRAhaEQb0Fm3aRJQG8.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 1256,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "IfUm5D_zNaUKMd4HX4Fi4",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/viewing-commit-history@IfUm5D_zNaUKMd4HX4Fi4.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 1360,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etapa-03",
+			"type": "text",
+			"text": "## 3. Branching Basics",
+			"x": 0,
+			"y": 1680,
+			"width": 300,
+			"height": 110,
+			"color": "6"
+		},
+		{
+			"id": "bXfCUG3h1TIFPgD4WUDph",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/branching-basics@bXfCUG3h1TIFPgD4WUDph.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 1888,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "OegitQ5Ngjvd3ZfMpfrkM",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/creating-branch@OegitQ5Ngjvd3ZfMpfrkM.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 1680,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "_dPOVUbxApx0pfKPH8fgr",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/renaming-branch@_dPOVUbxApx0pfKPH8fgr.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 1784,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "1uDenoQ6zu7CT69FR2iQB",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/deleting-branch@1uDenoQ6zu7CT69FR2iQB.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 1888,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "PtRo-wGiNAagZ6CykfvMr",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/checkout-branch@PtRo-wGiNAagZ6CykfvMr.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 1992,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "sNuy6NMjLOEkJlqdEjFPq",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/merging-basics@sNuy6NMjLOEkJlqdEjFPq.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 2096,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etapa-04",
+			"type": "text",
+			"text": "## 4. Basic Collaboration",
+			"x": 0,
+			"y": 2416,
+			"width": 300,
+			"height": 110,
+			"color": "6"
+		},
+		{
+			"id": "NeSvgS2yA5x8qbcJHrV__",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/github-essentials@NeSvgS2yA5x8qbcJHrV__.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 2572,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "i7fIIHcBEk473te8bniJ5",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/creating-account@i7fIIHcBEk473te8bniJ5.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 2416,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "qZFtRABvlBbVvsy6T00J2",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/github-interface@qZFtRABvlBbVvsy6T00J2.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 2520,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "GS3f1FKFVKT0-GJQrgCm8",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/setting-up-profile@GS3f1FKFVKT0-GJQrgCm8.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 2624,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "KbVvFVQ4k77R2_ddsc7WT",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/profile-readme@KbVvFVQ4k77R2_ddsc7WT.md",
+			"color": "#FFE599",
+			"x": 1280,
+			"y": 2624,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "c_FO6xMixrrMo6iisfsvl",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/creating-repositories@c_FO6xMixrrMo6iisfsvl.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 2728,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "HEqBbw_A4ZbJI5zEy8ViN",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/private-vs-public@HEqBbw_A4ZbJI5zEy8ViN.md",
+			"color": "#FFE599",
+			"x": 1280,
+			"y": 2728,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "aWx9WHUrgofcTr8B-fQYe",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/git-remotes@aWx9WHUrgofcTr8B-fQYe.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 3012,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "1Koej79yTv-OAswVZwgGq",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/cloning-repositories@1Koej79yTv-OAswVZwgGq.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 2856,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "sBQOInoFBU9XfkPZ-JlyT",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/managing-remotes@sBQOInoFBU9XfkPZ-JlyT.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 2960,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "ZVMCh9om37ee1qsecFa-N",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/pushing--pulling-changes@ZVMCh9om37ee1qsecFa-N.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 3064,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "Gybnekbd1rJKTOf4hJ4Sh",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/fetch-without-merge@Gybnekbd1rJKTOf4hJ4Sh.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 3168,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "0rHDUbAdXqH9zQW2VfJ8v",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/merge-strategies@0rHDUbAdXqH9zQW2VfJ8v.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 3504,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "agtPWS8j6i6wQPk10cy8E",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/fast-forward-vs-non-ff@agtPWS8j6i6wQPk10cy8E.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 3296,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "99FVJ3Zs8n6lr8L95mG6g",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/rebase@99FVJ3Zs8n6lr8L95mG6g.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 3400,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "Z-srOhYFGVEKDexlJ6cjt",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/squash@Z-srOhYFGVEKDexlJ6cjt.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 3504,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "9Dt4Gyiiq5jteWSKxsRMK",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/handling-conflicts@9Dt4Gyiiq5jteWSKxsRMK.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 3608,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "eFf2fesrs-1aVM5tH3ORQ",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/cherry-picking-commits@eFf2fesrs-1aVM5tH3ORQ.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 3712,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etapa-05",
+			"type": "text",
+			"text": "## 5. Collaboration on GitHub",
+			"x": 0,
+			"y": 4032,
+			"width": 300,
+			"height": 110,
+			"color": "6"
+		},
+		{
+			"id": "d_GNnB6PBINz1jxGNWAE-",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/collaboration-on-github@d_GNnB6PBINz1jxGNWAE-.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 4448,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "l1Wf7Pe_ah8ycCgslfSK4",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/forking-vs-cloning@l1Wf7Pe_ah8ycCgslfSK4.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 4032,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "crdllx5cH_seIpgVPvHg_",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/issues@crdllx5cH_seIpgVPvHg_.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 4136,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "x6eILrLCQrVpz4j8uOuy6",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/pull-requests@x6eILrLCQrVpz4j8uOuy6.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 4292,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etiqueta-045",
+			"type": "text",
+			"text": "**Creating PR**",
+			"x": 1280,
+			"y": 4304,
+			"width": 260,
+			"height": 56
+		},
+		{
+			"id": "8lXXVFkgK6n5IHaYkYe3l",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/pr-from-a-fork@8lXXVFkgK6n5IHaYkYe3l.md",
+			"color": "#FFE599",
+			"x": 1630,
+			"y": 4240,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "r-u1vTpUyuvsB0revOU0C",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/collaborators@r-u1vTpUyuvsB0revOU0C.md",
+			"color": "#FFE599",
+			"x": 1630,
+			"y": 4344,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "y4DkB5NvTh41IeT0G2gr-",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/labelling-issues--prs@y4DkB5NvTh41IeT0G2gr-.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 4448,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etiqueta-051",
+			"type": "text",
+			"text": "**Commenting**",
+			"x": 870,
+			"y": 4668,
+			"width": 260,
+			"height": 56
+		},
+		{
+			"id": "dQS1V0zZxeKhHhUo3STBK",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/saved-replies@dQS1V0zZxeKhHhUo3STBK.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 4552,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "oWMaOWU06juoIuzXNe-wt",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/mentions@oWMaOWU06juoIuzXNe-wt.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 4656,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "XstmIysIi_lWo6RzszLBt",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/reactions@XstmIysIi_lWo6RzszLBt.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 4760,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "snWQHCQECZyUXHdn6ppIk",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/github-discussions@snWQHCQECZyUXHdn6ppIk.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 4864,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etapa-06",
+			"type": "text",
+			"text": "## 6. Best Practices and Documentation",
+			"x": 0,
+			"y": 5184,
+			"width": 300,
+			"height": 110,
+			"color": "6"
+		},
+		{
+			"id": "etiqueta-058",
+			"type": "text",
+			"text": "**Best Practices**",
+			"x": 460,
+			"y": 5456,
+			"width": 260,
+			"height": 56
+		},
+		{
+			"id": "7lRUYWNSpHvJ-QyIE8RMa",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/commit-messages@7lRUYWNSpHvJ-QyIE8RMa.md",
+			"color": "#FFE599",
+			"x": 810,
+			"y": 5184,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "ks1Pip-RM-UWD6zuF2j4n",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/branch-naming@ks1Pip-RM-UWD6zuF2j4n.md",
+			"color": "#FFE599",
+			"x": 810,
+			"y": 5288,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "GwDNk2HBjASr_NWIL4G3-",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/pr-guidelines@GwDNk2HBjASr_NWIL4G3-.md",
+			"color": "#FFE599",
+			"x": 810,
+			"y": 5392,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "xLB2fhsOm0Vu3xg_PusJB",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/code-reviews@xLB2fhsOm0Vu3xg_PusJB.md",
+			"color": "#FFE599",
+			"x": 810,
+			"y": 5496,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "pJ-najh7dXhhYA_0bDiR5",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/contribution-guidelines@pJ-najh7dXhhYA_0bDiR5.md",
+			"color": "#FFE599",
+			"x": 810,
+			"y": 5600,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "i3AbARgzQtxtlB-1AS8zv",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/clean-git-history@i3AbARgzQtxtlB-1AS8zv.md",
+			"color": "#FFE599",
+			"x": 810,
+			"y": 5704,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "D2WIExwfSnkAPIa5O-Hp5",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/documentation@D2WIExwfSnkAPIa5O-Hp5.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 5988,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "1Ulxl4VUvRSfyCPpi-iv8",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/markdown@1Ulxl4VUvRSfyCPpi-iv8.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 5832,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "WIVr7JxO1AJTNObW8mtY3",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/project-readme@WIVr7JxO1AJTNObW8mtY3.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 5936,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "lONqOqD-4slxa9B5i9ADX",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/github-wikis@lONqOqD-4slxa9B5i9ADX.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 6040,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "Ddkss13_qDJTquDHbVTVs",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/citation-files@Ddkss13_qDJTquDHbVTVs.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 6144,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etapa-07",
+			"type": "text",
+			"text": "## 7. Working in a Team",
+			"x": 0,
+			"y": 6464,
+			"width": 300,
+			"height": 110,
+			"color": "6"
+		},
+		{
+			"id": "yMx3LdadPz4g25CL3N8da",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/working-in-a-team@yMx3LdadPz4g25CL3N8da.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 6568,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "_ft-uvXt6s_xrcMT3fbSF",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/collaborators--members@_ft-uvXt6s_xrcMT3fbSF.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 6464,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "RMrxQLhrINO5g4Mhxh5qS",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/github-organizations@RMrxQLhrINO5g4Mhxh5qS.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 6568,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "wydgCxR5VnieBpRolXt8i",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/teams-within-organization@wydgCxR5VnieBpRolXt8i.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 6672,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "DzFJDdqnSy5GeGHWOpcVo",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/github-projects@DzFJDdqnSy5GeGHWOpcVo.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 6956,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "q0zy_hXav5iXw8LpGVJVd",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/project-planning@q0zy_hXav5iXw8LpGVJVd.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 6800,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "RFJgfuxoVxt22QlwLI5mW",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/kanban-boards@RFJgfuxoVxt22QlwLI5mW.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 6904,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "sxvT2hGko2PDRBoBrCGWD",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/roadmaps@sxvT2hGko2PDRBoBrCGWD.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 7008,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "TNBz5755PhI6iKxTQTqcS",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/automations@TNBz5755PhI6iKxTQTqcS.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 7112,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etapa-08",
+			"type": "text",
+			"text": "## 8. Intermediate Git: History, Undo and Diffs",
+			"x": 0,
+			"y": 7432,
+			"width": 300,
+			"height": 110,
+			"color": "6"
+		},
+		{
+			"id": "X9K3PBpGsMoXkJsKdJPI7",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/git-stash-basics@X9K3PBpGsMoXkJsKdJPI7.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 7432,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "zen3RRdK9_nPAYgicRoHk",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/history@zen3RRdK9_nPAYgicRoHk.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 7716,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "lXC07j6dOa3rQixY1P-Ob",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/linear-vs-non-linear@lXC07j6dOa3rQixY1P-Ob.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 7560,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "V8nLIvddyOKTzEjOJX5GW",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/head@V8nLIvddyOKTzEjOJX5GW.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 7664,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "0cLf7FiI9CX--UX45sm2f",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/detached-head@0cLf7FiI9CX--UX45sm2f.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 7768,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "qFEonbCMLri8iA0yONwuf",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/git-log-options@qFEonbCMLri8iA0yONwuf.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 7872,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "0Yi4cryT2v2SGBjouOas3",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/undoing-changes@0Yi4cryT2v2SGBjouOas3.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 8156,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "dLr55Om7IOvI53c1DgTKc",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/git-revert@dLr55Om7IOvI53c1DgTKc.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 8000,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "igrR7LguU1jemg_mf_AD6",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/git-reset@igrR7LguU1jemg_mf_AD6.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 8208,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "Uc7FyfAKpDFRGRNHwztFo",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/--soft@Uc7FyfAKpDFRGRNHwztFo.md",
+			"color": "#FFE599",
+			"x": 1280,
+			"y": 8104,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "qis7Z5VRxMcOmbesQlegZ",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/--mixed@qis7Z5VRxMcOmbesQlegZ.md",
+			"color": "#FFE599",
+			"x": 1280,
+			"y": 8208,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "V_joZNpQsS9G9PI-o-GmC",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/--hard@V_joZNpQsS9G9PI-o-GmC.md",
+			"color": "#FFE599",
+			"x": 1280,
+			"y": 8312,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "-0zQvCHG8jS_ghSjmTeIx",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/viewing-diffs@-0zQvCHG8jS_ghSjmTeIx.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 8596,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "Rwpeltygwzcf6hnuZNURE",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/between-commits@Rwpeltygwzcf6hnuZNURE.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 8440,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "O-zoAWkDvyn7B8_TmY257",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/between-branches@O-zoAWkDvyn7B8_TmY257.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 8544,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "mzjtCdpke1ayHcEuS-YUS",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/staged-changes@mzjtCdpke1ayHcEuS-YUS.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 8648,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "uxqJzQFRcALqatNRIWR0w",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/unstaged-changes@uxqJzQFRcALqatNRIWR0w.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 8752,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etapa-09",
+			"type": "text",
+			"text": "## 9. Intermediate Git: Rewriting, Tags and Hooks",
+			"x": 0,
+			"y": 9072,
+			"width": 300,
+			"height": 110,
+			"color": "6"
+		},
+		{
+			"id": "sOoC-XxEoIvwKct00oKlX",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/rewriting-history@sOoC-XxEoIvwKct00oKlX.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 9228,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "NjPnEXLf1Lt9qzgxccogv",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/git-commit---amend@NjPnEXLf1Lt9qzgxccogv.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 9072,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "HMEfUFNu_Wp_Pac7VWHr-",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/git-rebase@HMEfUFNu_Wp_Pac7VWHr-.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 9176,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "BKVA6Q7DXemAYjyQOA0nh",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/git-filter-branch@BKVA6Q7DXemAYjyQOA0nh.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 9280,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "OQOmxg9mCfcjt80hpvXkA",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/git-push---force@OQOmxg9mCfcjt80hpvXkA.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 9384,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "iFJBF-EEnLjQVsFSXjo_i",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/tagging@iFJBF-EEnLjQVsFSXjo_i.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 9668,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "NeU38WPbEphJuJ_AMkH82",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/managing-tags@NeU38WPbEphJuJ_AMkH82.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 9512,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "E3HAGNM-kXLL4Oci5JzpQ",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/pushing-tags@E3HAGNM-kXLL4Oci5JzpQ.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 9616,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "62E1tDMXB6K74OEN0WsS0",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/checkout-tags@62E1tDMXB6K74OEN0WsS0.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 9720,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "YmnTrjJtqHPXbEVrP8vd7",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/github-releases@YmnTrjJtqHPXbEVrP8vd7.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 9824,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "pqBV7BMAs0z6qpfZeW2XP",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/git-hooks@pqBV7BMAs0z6qpfZeW2XP.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 10264,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "v7uabKuMQPOD_hBIaHOVT",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/what-and-why@v7uabKuMQPOD_hBIaHOVT.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 9952,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "zsU6R2zvJKnYNU2ac4o4p",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/client-vs-server-hooks@zsU6R2zvJKnYNU2ac4o4p.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 10056,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etiqueta-109",
+			"type": "text",
+			"text": "**Common Hooks**",
+			"x": 870,
+			"y": 10380,
+			"width": 260,
+			"height": 56
+		},
+		{
+			"id": "jzYjHx-gIKSP8dQUTqWVw",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/commit-msg@jzYjHx-gIKSP8dQUTqWVw.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 10160,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "SANEQI2rgOtsMQyn4qUCq",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/post-checkout@SANEQI2rgOtsMQyn4qUCq.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 10264,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "buxb5TpzQ-xxn0vqtGdS3",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/post-update@buxb5TpzQ-xxn0vqtGdS3.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 10368,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "HhpAIzYMlMiQ9msrYZyDB",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/pre-commit@HhpAIzYMlMiQ9msrYZyDB.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 10472,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "j5kWEUKwBFg5EMm8-61K9",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/pre-push@j5kWEUKwBFg5EMm8-61K9.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 10576,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "fjAFNjNNbPOzme9Uk_fDV",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/submodules@fjAFNjNNbPOzme9Uk_fDV.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 10756,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "d0-u_-_vtPK8tnUpnj_NB",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/what-and-why-use@d0-u_-_vtPK8tnUpnj_NB.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 10704,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "x4bnsPVTiX2xOCSyrgWpF",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/adding--updating@x4bnsPVTiX2xOCSyrgWpF.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 10808,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "sFf1PdFfmEdQxsEntfeFq",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/git-patch@sFf1PdFfmEdQxsEntfeFq.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 10936,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etapa-10",
+			"type": "text",
+			"text": "## 10. GitHub Workflow",
+			"x": 0,
+			"y": 11256,
+			"width": 300,
+			"height": 110,
+			"color": "6"
+		},
+		{
+			"id": "h9cf_dh_pwjialOXOlNW-",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/github-cli@h9cf_dh_pwjialOXOlNW-.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 11464,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "vHfpoVbOW0DHNtiy0VN4X",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/installation-and-setup@vHfpoVbOW0DHNtiy0VN4X.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 11256,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "lw4zHuhtxIO4kDvbyiVfq",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/repository-management@lw4zHuhtxIO4kDvbyiVfq.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 11360,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "kGnZifvXbHBf5zXIsfAQw",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/issue-management@kGnZifvXbHBf5zXIsfAQw.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 11464,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "s3MzDYFPMASqiS8UnvWzW",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/pull-requests@s3MzDYFPMASqiS8UnvWzW.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 11568,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "Y0EWgPsS4kZxH3y53jNxY",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/use-in-automation@Y0EWgPsS4kZxH3y53jNxY.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 11672,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "AmetdCURXXob5TUsikAab",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/github-actions@AmetdCURXXob5TUsikAab.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 12424,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "Ni3HKVLanFvSrJ3u8i5I1",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/what-are-these@Ni3HKVLanFvSrJ3u8i5I1.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 11800,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "PUnYNBrAZWoZiopjtNgnA",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/usecases@PUnYNBrAZWoZiopjtNgnA.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 11904,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "p6rq3lQ9YRrTqwcc31O23",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/yaml-syntax@p6rq3lQ9YRrTqwcc31O23.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 12008,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "55uHPFNwYPVZx8Cy3c985",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/workflow-triggers@55uHPFNwYPVZx8Cy3c985.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 12112,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "sin-nota-131",
+			"type": "text",
+			"color": "#FFE599",
+			"text": "**Workflow Expressions**\n\n*Nodo del roadmap sin nota en raw/*",
+			"x": 870,
+			"y": 12216,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "uS1H9KoKGNONvETCuFBbz",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/scheduled-worfklows@uS1H9KoKGNONvETCuFBbz.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 12320,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "6QwlY3dEvjfAOPALcWKXQ",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/workflow-runners@6QwlY3dEvjfAOPALcWKXQ.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 12424,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "BnPiTu1Jw2kIW560a2A5T",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/workflow-context@BnPiTu1Jw2kIW560a2A5T.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 12528,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "aflP7oWsQzAr4YPo2LLiQ",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/secrets-and-env-vars@aflP7oWsQzAr4YPo2LLiQ.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 12632,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "HMNhzzV6ApTKj4I_FOmUB",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/caching-dependencies@HMNhzzV6ApTKj4I_FOmUB.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 12736,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "alysXC4b1hGi9ZdQ5-40y",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/storing-artifacts@alysXC4b1hGi9ZdQ5-40y.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 12840,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "jc4R1zhd1YeCEbVuxwJWy",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/workflow-status@jc4R1zhd1YeCEbVuxwJWy.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 12944,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "SsogoCgJIbeTD6tk8UhTe",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/marketplace-actions@SsogoCgJIbeTD6tk8UhTe.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 13048,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etapa-11",
+			"type": "text",
+			"text": "## 11. Advanced Git Topics",
+			"x": 0,
+			"y": 13368,
+			"width": 300,
+			"height": 110,
+			"color": "6"
+		},
+		{
+			"id": "etiqueta-142",
+			"type": "text",
+			"text": "**Advanced Git Topics**",
+			"x": 460,
+			"y": 13588,
+			"width": 260,
+			"height": 56
+		},
+		{
+			"id": "hru0sL1-D4bJSQI1efEyU",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/git-reflog@hru0sL1-D4bJSQI1efEyU.md",
+			"color": "#FFE599",
+			"x": 810,
+			"y": 13368,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "ExXuwTQSI_lg4SRGW3Iu1",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/git-bisect@ExXuwTQSI_lg4SRGW3Iu1.md",
+			"color": "#FFE599",
+			"x": 810,
+			"y": 13472,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "4dxVN81rXWn6VZqK99yq0",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/git-worktree@4dxVN81rXWn6VZqK99yq0.md",
+			"color": "#FFE599",
+			"x": 810,
+			"y": 13576,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "CGj_UX5JMOOCKinedsNRc",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/git-attributes@CGj_UX5JMOOCKinedsNRc.md",
+			"color": "#FFE599",
+			"x": 810,
+			"y": 13680,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "zdunaucVe8J1tKf_z-NQo",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/git-lfs@zdunaucVe8J1tKf_z-NQo.md",
+			"color": "#FFE599",
+			"x": 810,
+			"y": 13784,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etapa-12",
+			"type": "text",
+			"text": "## 12. GitHub Developer Tools",
+			"x": 0,
+			"y": 14104,
+			"width": 300,
+			"height": 110,
+			"color": "6"
+		},
+		{
+			"id": "NV2HAXLEN7tskfgyFrbaf",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/github-api@NV2HAXLEN7tskfgyFrbaf.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 14156,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "lSCnKhmRr6xrKVYxO8idD",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/rest-api@lSCnKhmRr6xrKVYxO8idD.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 14104,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "KlXPt-K6br8PtpLgELaCj",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/graphql-api@KlXPt-K6br8PtpLgELaCj.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 14208,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "5Oax1p7zIZ9HD2hmENPof",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/creating-apps@5Oax1p7zIZ9HD2hmENPof.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 14388,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "560GJXFTt7DPdJjKtSDOo",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/github-apps@560GJXFTt7DPdJjKtSDOo.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 14336,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "qrdOARfqGPF9xhF6snbAn",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/oauth-apps@qrdOARfqGPF9xhF6snbAn.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 14440,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "MoG7D9kqPuA6o52-z_WDN",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/webhooks@MoG7D9kqPuA6o52-z_WDN.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 14568,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etapa-13",
+			"type": "text",
+			"text": "## 13. More GitHub Features",
+			"x": 0,
+			"y": 14888,
+			"width": 300,
+			"height": 110,
+			"color": "6"
+		},
+		{
+			"id": "bnai6R6pOq_L5CPdbVwMW",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/github-pages@bnai6R6pOq_L5CPdbVwMW.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 14992,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "ZHplGidvhxEIC3HN8KqRa",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/deploying-static-websites@ZHplGidvhxEIC3HN8KqRa.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 14888,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "VdoxEWaU56-QCbHFRw649",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/custom-domains@VdoxEWaU56-QCbHFRw649.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 14992,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "iwfNYDlAgbA_rpWYcoHCC",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/static-site-generators@iwfNYDlAgbA_rpWYcoHCC.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 15096,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "M2_hBvXou7cCNqsMnexCt",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/github-gists@M2_hBvXou7cCNqsMnexCt.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 15224,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "rqPCHh25xX_ROMr-ULpaw",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/github-packages@rqPCHh25xX_ROMr-ULpaw.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 15352,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "NdfwgwMOewiyEAFyC2l7U",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/github-codespaces@NdfwgwMOewiyEAFyC2l7U.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 15480,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "f2PG4t6iVtfIH8BVe5H7f",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/github-security@f2PG4t6iVtfIH8BVe5H7f.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 15608,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "vhdGUhMAyre_Xya6IxZ-t",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/github-sponsors@vhdGUhMAyre_Xya6IxZ-t.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 15736,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "iWn3zDMOfLLjSp6f1jQoE",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/github-copilot@iWn3zDMOfLLjSp6f1jQoE.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 15864,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "4slyjdk2Eeg5VYY6gCDG6",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/github-models@4slyjdk2Eeg5VYY6gCDG6.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 15992,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "R20LXLLEzNn-SpyFDMRXj",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/github-marketplace@R20LXLLEzNn-SpyFDMRXj.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 16120,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "pFyMiyNQ16-kP7jKaKKEU",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/github-education@pFyMiyNQ16-kP7jKaKKEU.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 16352,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "XRSVRl6iHncMmgSXoB7Lq",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/student-developer-pack@XRSVRl6iHncMmgSXoB7Lq.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 16248,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "Pg6G4fzYb_RUhANeRKlRX",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/github-classroom@Pg6G4fzYb_RUhANeRKlRX.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 16352,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "B1KiSOt2b8t8FYD7Jxw2A",
+			"type": "file",
+			"file": "raw/roadmap-sh/git-github/campus-program@B1KiSOt2b8t8FYD7Jxw2A.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 16456,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "siguientes",
+			"type": "text",
+			"x": 0,
+			"y": 16776,
+			"width": 420,
+			"height": 200,
+			"color": "#4136D6",
+			"text": "**Continue learning with following roadmaps**\n\n- [Frontend](https://roadmap.sh/frontend)\n- [Backend](https://roadmap.sh/backend)\n- [DevOps](https://roadmap.sh/devops)\n- [Full-stack](https://roadmap.sh/full-stack)"
+		}
+	],
+	"edges": [
+		{
+			"id": "e-titulo-procedencia",
+			"fromNode": "titulo",
+			"fromSide": "right",
+			"toNode": "procedencia",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-procedencia-leyenda",
+			"fromNode": "procedencia",
+			"fromSide": "right",
+			"toNode": "leyenda",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-leyenda-principiante",
+			"fromNode": "leyenda",
+			"fromSide": "right",
+			"toNode": "principiante",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-001",
+			"fromNode": "HlUUGj3dOZ68t4gIjerXh",
+			"fromSide": "right",
+			"toNode": "bY6b1GV2XQQ52NOx8gWFj",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-002",
+			"fromNode": "HlUUGj3dOZ68t4gIjerXh",
+			"fromSide": "right",
+			"toNode": "dhIx1GnynvbSUriqYLUt0",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-003",
+			"fromNode": "HlUUGj3dOZ68t4gIjerXh",
+			"fromSide": "right",
+			"toNode": "_jSTrYN9G8EsGHkbusKPU",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-004",
+			"fromNode": "HlUUGj3dOZ68t4gIjerXh",
+			"fromSide": "right",
+			"toNode": "v7hCNbgPByi3YiLSs46BK",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-005",
+			"fromNode": "etapa-01",
+			"fromSide": "right",
+			"toNode": "HlUUGj3dOZ68t4gIjerXh",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "ruta-01",
+			"fromNode": "titulo",
+			"fromSide": "bottom",
+			"toNode": "etapa-01",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "e-007",
+			"fromNode": "etiqueta-006",
+			"fromSide": "right",
+			"toNode": "1iOkbO5juk2LO-WZHx_W6",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-008",
+			"fromNode": "etiqueta-006",
+			"fromSide": "right",
+			"toNode": "NMCWgzhhfUvFOMO5GbF_u",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-009",
+			"fromNode": "etiqueta-006",
+			"fromSide": "right",
+			"toNode": "tVvxC5JQgUb_B8kOqYpD8",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-010",
+			"fromNode": "PtU5Qwfzn3N1i3oRlCGoR",
+			"fromSide": "right",
+			"toNode": "etiqueta-006",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-012",
+			"fromNode": "etiqueta-011",
+			"fromSide": "right",
+			"toNode": "Sv36oxTZwlUv-i1K28NeP",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-013",
+			"fromNode": "etiqueta-011",
+			"fromSide": "right",
+			"toNode": "h71Tx3nkfUrnhaqcHlDkQ",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-014",
+			"fromNode": "etiqueta-011",
+			"fromSide": "right",
+			"toNode": "2_z3R7seCvQVj-Na4H1SV",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-015",
+			"fromNode": "PtU5Qwfzn3N1i3oRlCGoR",
+			"fromSide": "right",
+			"toNode": "etiqueta-011",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-016",
+			"fromNode": "PtU5Qwfzn3N1i3oRlCGoR",
+			"fromSide": "right",
+			"toNode": "oz2oRAhaEQb0Fm3aRJQG8",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-017",
+			"fromNode": "PtU5Qwfzn3N1i3oRlCGoR",
+			"fromSide": "right",
+			"toNode": "IfUm5D_zNaUKMd4HX4Fi4",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-018",
+			"fromNode": "etapa-02",
+			"fromSide": "right",
+			"toNode": "PtU5Qwfzn3N1i3oRlCGoR",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "ruta-02",
+			"fromNode": "etapa-01",
+			"fromSide": "bottom",
+			"toNode": "etapa-02",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "e-019",
+			"fromNode": "bXfCUG3h1TIFPgD4WUDph",
+			"fromSide": "right",
+			"toNode": "OegitQ5Ngjvd3ZfMpfrkM",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-020",
+			"fromNode": "bXfCUG3h1TIFPgD4WUDph",
+			"fromSide": "right",
+			"toNode": "_dPOVUbxApx0pfKPH8fgr",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-021",
+			"fromNode": "bXfCUG3h1TIFPgD4WUDph",
+			"fromSide": "right",
+			"toNode": "1uDenoQ6zu7CT69FR2iQB",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-022",
+			"fromNode": "bXfCUG3h1TIFPgD4WUDph",
+			"fromSide": "right",
+			"toNode": "PtRo-wGiNAagZ6CykfvMr",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-023",
+			"fromNode": "bXfCUG3h1TIFPgD4WUDph",
+			"fromSide": "right",
+			"toNode": "sNuy6NMjLOEkJlqdEjFPq",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-024",
+			"fromNode": "etapa-03",
+			"fromSide": "right",
+			"toNode": "bXfCUG3h1TIFPgD4WUDph",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "ruta-03",
+			"fromNode": "etapa-02",
+			"fromSide": "bottom",
+			"toNode": "etapa-03",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "e-025",
+			"fromNode": "NeSvgS2yA5x8qbcJHrV__",
+			"fromSide": "right",
+			"toNode": "i7fIIHcBEk473te8bniJ5",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-026",
+			"fromNode": "NeSvgS2yA5x8qbcJHrV__",
+			"fromSide": "right",
+			"toNode": "qZFtRABvlBbVvsy6T00J2",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-027",
+			"fromNode": "GS3f1FKFVKT0-GJQrgCm8",
+			"fromSide": "right",
+			"toNode": "KbVvFVQ4k77R2_ddsc7WT",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-028",
+			"fromNode": "NeSvgS2yA5x8qbcJHrV__",
+			"fromSide": "right",
+			"toNode": "GS3f1FKFVKT0-GJQrgCm8",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-029",
+			"fromNode": "c_FO6xMixrrMo6iisfsvl",
+			"fromSide": "right",
+			"toNode": "HEqBbw_A4ZbJI5zEy8ViN",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-030",
+			"fromNode": "NeSvgS2yA5x8qbcJHrV__",
+			"fromSide": "right",
+			"toNode": "c_FO6xMixrrMo6iisfsvl",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-031",
+			"fromNode": "etapa-04",
+			"fromSide": "right",
+			"toNode": "NeSvgS2yA5x8qbcJHrV__",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-032",
+			"fromNode": "aWx9WHUrgofcTr8B-fQYe",
+			"fromSide": "right",
+			"toNode": "1Koej79yTv-OAswVZwgGq",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-033",
+			"fromNode": "aWx9WHUrgofcTr8B-fQYe",
+			"fromSide": "right",
+			"toNode": "sBQOInoFBU9XfkPZ-JlyT",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-034",
+			"fromNode": "aWx9WHUrgofcTr8B-fQYe",
+			"fromSide": "right",
+			"toNode": "ZVMCh9om37ee1qsecFa-N",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-035",
+			"fromNode": "aWx9WHUrgofcTr8B-fQYe",
+			"fromSide": "right",
+			"toNode": "Gybnekbd1rJKTOf4hJ4Sh",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-036",
+			"fromNode": "etapa-04",
+			"fromSide": "right",
+			"toNode": "aWx9WHUrgofcTr8B-fQYe",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-037",
+			"fromNode": "0rHDUbAdXqH9zQW2VfJ8v",
+			"fromSide": "right",
+			"toNode": "agtPWS8j6i6wQPk10cy8E",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-038",
+			"fromNode": "0rHDUbAdXqH9zQW2VfJ8v",
+			"fromSide": "right",
+			"toNode": "99FVJ3Zs8n6lr8L95mG6g",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-039",
+			"fromNode": "0rHDUbAdXqH9zQW2VfJ8v",
+			"fromSide": "right",
+			"toNode": "Z-srOhYFGVEKDexlJ6cjt",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-040",
+			"fromNode": "0rHDUbAdXqH9zQW2VfJ8v",
+			"fromSide": "right",
+			"toNode": "9Dt4Gyiiq5jteWSKxsRMK",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-041",
+			"fromNode": "0rHDUbAdXqH9zQW2VfJ8v",
+			"fromSide": "right",
+			"toNode": "eFf2fesrs-1aVM5tH3ORQ",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-042",
+			"fromNode": "etapa-04",
+			"fromSide": "right",
+			"toNode": "0rHDUbAdXqH9zQW2VfJ8v",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "ruta-04",
+			"fromNode": "etapa-03",
+			"fromSide": "bottom",
+			"toNode": "etapa-04",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "e-043",
+			"fromNode": "d_GNnB6PBINz1jxGNWAE-",
+			"fromSide": "right",
+			"toNode": "l1Wf7Pe_ah8ycCgslfSK4",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-044",
+			"fromNode": "d_GNnB6PBINz1jxGNWAE-",
+			"fromSide": "right",
+			"toNode": "crdllx5cH_seIpgVPvHg_",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-046",
+			"fromNode": "etiqueta-045",
+			"fromSide": "right",
+			"toNode": "8lXXVFkgK6n5IHaYkYe3l",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-047",
+			"fromNode": "etiqueta-045",
+			"fromSide": "right",
+			"toNode": "r-u1vTpUyuvsB0revOU0C",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-048",
+			"fromNode": "x6eILrLCQrVpz4j8uOuy6",
+			"fromSide": "right",
+			"toNode": "etiqueta-045",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-049",
+			"fromNode": "d_GNnB6PBINz1jxGNWAE-",
+			"fromSide": "right",
+			"toNode": "x6eILrLCQrVpz4j8uOuy6",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-050",
+			"fromNode": "d_GNnB6PBINz1jxGNWAE-",
+			"fromSide": "right",
+			"toNode": "y4DkB5NvTh41IeT0G2gr-",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-052",
+			"fromNode": "etiqueta-051",
+			"fromSide": "right",
+			"toNode": "dQS1V0zZxeKhHhUo3STBK",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-053",
+			"fromNode": "etiqueta-051",
+			"fromSide": "right",
+			"toNode": "oWMaOWU06juoIuzXNe-wt",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-054",
+			"fromNode": "etiqueta-051",
+			"fromSide": "right",
+			"toNode": "XstmIysIi_lWo6RzszLBt",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-055",
+			"fromNode": "d_GNnB6PBINz1jxGNWAE-",
+			"fromSide": "right",
+			"toNode": "etiqueta-051",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-056",
+			"fromNode": "d_GNnB6PBINz1jxGNWAE-",
+			"fromSide": "right",
+			"toNode": "snWQHCQECZyUXHdn6ppIk",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-057",
+			"fromNode": "etapa-05",
+			"fromSide": "right",
+			"toNode": "d_GNnB6PBINz1jxGNWAE-",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "ruta-05",
+			"fromNode": "etapa-04",
+			"fromSide": "bottom",
+			"toNode": "etapa-05",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "e-059",
+			"fromNode": "etiqueta-058",
+			"fromSide": "right",
+			"toNode": "7lRUYWNSpHvJ-QyIE8RMa",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-060",
+			"fromNode": "etiqueta-058",
+			"fromSide": "right",
+			"toNode": "ks1Pip-RM-UWD6zuF2j4n",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-061",
+			"fromNode": "etiqueta-058",
+			"fromSide": "right",
+			"toNode": "GwDNk2HBjASr_NWIL4G3-",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-062",
+			"fromNode": "etiqueta-058",
+			"fromSide": "right",
+			"toNode": "xLB2fhsOm0Vu3xg_PusJB",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-063",
+			"fromNode": "etiqueta-058",
+			"fromSide": "right",
+			"toNode": "pJ-najh7dXhhYA_0bDiR5",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-064",
+			"fromNode": "etiqueta-058",
+			"fromSide": "right",
+			"toNode": "i3AbARgzQtxtlB-1AS8zv",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-065",
+			"fromNode": "etapa-06",
+			"fromSide": "right",
+			"toNode": "etiqueta-058",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-066",
+			"fromNode": "D2WIExwfSnkAPIa5O-Hp5",
+			"fromSide": "right",
+			"toNode": "1Ulxl4VUvRSfyCPpi-iv8",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-067",
+			"fromNode": "D2WIExwfSnkAPIa5O-Hp5",
+			"fromSide": "right",
+			"toNode": "WIVr7JxO1AJTNObW8mtY3",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-068",
+			"fromNode": "D2WIExwfSnkAPIa5O-Hp5",
+			"fromSide": "right",
+			"toNode": "lONqOqD-4slxa9B5i9ADX",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-069",
+			"fromNode": "D2WIExwfSnkAPIa5O-Hp5",
+			"fromSide": "right",
+			"toNode": "Ddkss13_qDJTquDHbVTVs",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-070",
+			"fromNode": "etapa-06",
+			"fromSide": "right",
+			"toNode": "D2WIExwfSnkAPIa5O-Hp5",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "ruta-06",
+			"fromNode": "etapa-05",
+			"fromSide": "bottom",
+			"toNode": "etapa-06",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "e-071",
+			"fromNode": "yMx3LdadPz4g25CL3N8da",
+			"fromSide": "right",
+			"toNode": "_ft-uvXt6s_xrcMT3fbSF",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-072",
+			"fromNode": "yMx3LdadPz4g25CL3N8da",
+			"fromSide": "right",
+			"toNode": "RMrxQLhrINO5g4Mhxh5qS",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-073",
+			"fromNode": "yMx3LdadPz4g25CL3N8da",
+			"fromSide": "right",
+			"toNode": "wydgCxR5VnieBpRolXt8i",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-074",
+			"fromNode": "etapa-07",
+			"fromSide": "right",
+			"toNode": "yMx3LdadPz4g25CL3N8da",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-075",
+			"fromNode": "DzFJDdqnSy5GeGHWOpcVo",
+			"fromSide": "right",
+			"toNode": "q0zy_hXav5iXw8LpGVJVd",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-076",
+			"fromNode": "DzFJDdqnSy5GeGHWOpcVo",
+			"fromSide": "right",
+			"toNode": "RFJgfuxoVxt22QlwLI5mW",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-077",
+			"fromNode": "DzFJDdqnSy5GeGHWOpcVo",
+			"fromSide": "right",
+			"toNode": "sxvT2hGko2PDRBoBrCGWD",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-078",
+			"fromNode": "DzFJDdqnSy5GeGHWOpcVo",
+			"fromSide": "right",
+			"toNode": "TNBz5755PhI6iKxTQTqcS",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-079",
+			"fromNode": "etapa-07",
+			"fromSide": "right",
+			"toNode": "DzFJDdqnSy5GeGHWOpcVo",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "ruta-07",
+			"fromNode": "etapa-06",
+			"fromSide": "bottom",
+			"toNode": "etapa-07",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "e-080",
+			"fromNode": "etapa-08",
+			"fromSide": "right",
+			"toNode": "X9K3PBpGsMoXkJsKdJPI7",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-081",
+			"fromNode": "zen3RRdK9_nPAYgicRoHk",
+			"fromSide": "right",
+			"toNode": "lXC07j6dOa3rQixY1P-Ob",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-082",
+			"fromNode": "zen3RRdK9_nPAYgicRoHk",
+			"fromSide": "right",
+			"toNode": "V8nLIvddyOKTzEjOJX5GW",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-083",
+			"fromNode": "zen3RRdK9_nPAYgicRoHk",
+			"fromSide": "right",
+			"toNode": "0cLf7FiI9CX--UX45sm2f",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-084",
+			"fromNode": "zen3RRdK9_nPAYgicRoHk",
+			"fromSide": "right",
+			"toNode": "qFEonbCMLri8iA0yONwuf",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-085",
+			"fromNode": "etapa-08",
+			"fromSide": "right",
+			"toNode": "zen3RRdK9_nPAYgicRoHk",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-086",
+			"fromNode": "0Yi4cryT2v2SGBjouOas3",
+			"fromSide": "right",
+			"toNode": "dLr55Om7IOvI53c1DgTKc",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-087",
+			"fromNode": "igrR7LguU1jemg_mf_AD6",
+			"fromSide": "right",
+			"toNode": "Uc7FyfAKpDFRGRNHwztFo",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-088",
+			"fromNode": "igrR7LguU1jemg_mf_AD6",
+			"fromSide": "right",
+			"toNode": "qis7Z5VRxMcOmbesQlegZ",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-089",
+			"fromNode": "igrR7LguU1jemg_mf_AD6",
+			"fromSide": "right",
+			"toNode": "V_joZNpQsS9G9PI-o-GmC",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-090",
+			"fromNode": "0Yi4cryT2v2SGBjouOas3",
+			"fromSide": "right",
+			"toNode": "igrR7LguU1jemg_mf_AD6",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-091",
+			"fromNode": "etapa-08",
+			"fromSide": "right",
+			"toNode": "0Yi4cryT2v2SGBjouOas3",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-092",
+			"fromNode": "-0zQvCHG8jS_ghSjmTeIx",
+			"fromSide": "right",
+			"toNode": "Rwpeltygwzcf6hnuZNURE",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-093",
+			"fromNode": "-0zQvCHG8jS_ghSjmTeIx",
+			"fromSide": "right",
+			"toNode": "O-zoAWkDvyn7B8_TmY257",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-094",
+			"fromNode": "-0zQvCHG8jS_ghSjmTeIx",
+			"fromSide": "right",
+			"toNode": "mzjtCdpke1ayHcEuS-YUS",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-095",
+			"fromNode": "-0zQvCHG8jS_ghSjmTeIx",
+			"fromSide": "right",
+			"toNode": "uxqJzQFRcALqatNRIWR0w",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-096",
+			"fromNode": "etapa-08",
+			"fromSide": "right",
+			"toNode": "-0zQvCHG8jS_ghSjmTeIx",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "ruta-08",
+			"fromNode": "etapa-07",
+			"fromSide": "bottom",
+			"toNode": "etapa-08",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "e-097",
+			"fromNode": "sOoC-XxEoIvwKct00oKlX",
+			"fromSide": "right",
+			"toNode": "NjPnEXLf1Lt9qzgxccogv",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-098",
+			"fromNode": "sOoC-XxEoIvwKct00oKlX",
+			"fromSide": "right",
+			"toNode": "HMEfUFNu_Wp_Pac7VWHr-",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-099",
+			"fromNode": "sOoC-XxEoIvwKct00oKlX",
+			"fromSide": "right",
+			"toNode": "BKVA6Q7DXemAYjyQOA0nh",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-100",
+			"fromNode": "sOoC-XxEoIvwKct00oKlX",
+			"fromSide": "right",
+			"toNode": "OQOmxg9mCfcjt80hpvXkA",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-101",
+			"fromNode": "etapa-09",
+			"fromSide": "right",
+			"toNode": "sOoC-XxEoIvwKct00oKlX",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-102",
+			"fromNode": "iFJBF-EEnLjQVsFSXjo_i",
+			"fromSide": "right",
+			"toNode": "NeU38WPbEphJuJ_AMkH82",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-103",
+			"fromNode": "iFJBF-EEnLjQVsFSXjo_i",
+			"fromSide": "right",
+			"toNode": "E3HAGNM-kXLL4Oci5JzpQ",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-104",
+			"fromNode": "iFJBF-EEnLjQVsFSXjo_i",
+			"fromSide": "right",
+			"toNode": "62E1tDMXB6K74OEN0WsS0",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-105",
+			"fromNode": "iFJBF-EEnLjQVsFSXjo_i",
+			"fromSide": "right",
+			"toNode": "YmnTrjJtqHPXbEVrP8vd7",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-106",
+			"fromNode": "etapa-09",
+			"fromSide": "right",
+			"toNode": "iFJBF-EEnLjQVsFSXjo_i",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-107",
+			"fromNode": "pqBV7BMAs0z6qpfZeW2XP",
+			"fromSide": "right",
+			"toNode": "v7uabKuMQPOD_hBIaHOVT",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-108",
+			"fromNode": "pqBV7BMAs0z6qpfZeW2XP",
+			"fromSide": "right",
+			"toNode": "zsU6R2zvJKnYNU2ac4o4p",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-110",
+			"fromNode": "etiqueta-109",
+			"fromSide": "right",
+			"toNode": "jzYjHx-gIKSP8dQUTqWVw",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-111",
+			"fromNode": "etiqueta-109",
+			"fromSide": "right",
+			"toNode": "SANEQI2rgOtsMQyn4qUCq",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-112",
+			"fromNode": "etiqueta-109",
+			"fromSide": "right",
+			"toNode": "buxb5TpzQ-xxn0vqtGdS3",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-113",
+			"fromNode": "etiqueta-109",
+			"fromSide": "right",
+			"toNode": "HhpAIzYMlMiQ9msrYZyDB",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-114",
+			"fromNode": "etiqueta-109",
+			"fromSide": "right",
+			"toNode": "j5kWEUKwBFg5EMm8-61K9",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-115",
+			"fromNode": "pqBV7BMAs0z6qpfZeW2XP",
+			"fromSide": "right",
+			"toNode": "etiqueta-109",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-116",
+			"fromNode": "etapa-09",
+			"fromSide": "right",
+			"toNode": "pqBV7BMAs0z6qpfZeW2XP",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-117",
+			"fromNode": "fjAFNjNNbPOzme9Uk_fDV",
+			"fromSide": "right",
+			"toNode": "d0-u_-_vtPK8tnUpnj_NB",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-118",
+			"fromNode": "fjAFNjNNbPOzme9Uk_fDV",
+			"fromSide": "right",
+			"toNode": "x4bnsPVTiX2xOCSyrgWpF",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-119",
+			"fromNode": "etapa-09",
+			"fromSide": "right",
+			"toNode": "fjAFNjNNbPOzme9Uk_fDV",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-120",
+			"fromNode": "etapa-09",
+			"fromSide": "right",
+			"toNode": "sFf1PdFfmEdQxsEntfeFq",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "ruta-09",
+			"fromNode": "etapa-08",
+			"fromSide": "bottom",
+			"toNode": "etapa-09",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "e-121",
+			"fromNode": "h9cf_dh_pwjialOXOlNW-",
+			"fromSide": "right",
+			"toNode": "vHfpoVbOW0DHNtiy0VN4X",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-122",
+			"fromNode": "h9cf_dh_pwjialOXOlNW-",
+			"fromSide": "right",
+			"toNode": "lw4zHuhtxIO4kDvbyiVfq",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-123",
+			"fromNode": "h9cf_dh_pwjialOXOlNW-",
+			"fromSide": "right",
+			"toNode": "kGnZifvXbHBf5zXIsfAQw",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-124",
+			"fromNode": "h9cf_dh_pwjialOXOlNW-",
+			"fromSide": "right",
+			"toNode": "s3MzDYFPMASqiS8UnvWzW",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-125",
+			"fromNode": "h9cf_dh_pwjialOXOlNW-",
+			"fromSide": "right",
+			"toNode": "Y0EWgPsS4kZxH3y53jNxY",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-126",
+			"fromNode": "etapa-10",
+			"fromSide": "right",
+			"toNode": "h9cf_dh_pwjialOXOlNW-",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-127",
+			"fromNode": "AmetdCURXXob5TUsikAab",
+			"fromSide": "right",
+			"toNode": "Ni3HKVLanFvSrJ3u8i5I1",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-128",
+			"fromNode": "AmetdCURXXob5TUsikAab",
+			"fromSide": "right",
+			"toNode": "PUnYNBrAZWoZiopjtNgnA",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-129",
+			"fromNode": "AmetdCURXXob5TUsikAab",
+			"fromSide": "right",
+			"toNode": "p6rq3lQ9YRrTqwcc31O23",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-130",
+			"fromNode": "AmetdCURXXob5TUsikAab",
+			"fromSide": "right",
+			"toNode": "55uHPFNwYPVZx8Cy3c985",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-132",
+			"fromNode": "AmetdCURXXob5TUsikAab",
+			"fromSide": "right",
+			"toNode": "sin-nota-131",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-133",
+			"fromNode": "AmetdCURXXob5TUsikAab",
+			"fromSide": "right",
+			"toNode": "uS1H9KoKGNONvETCuFBbz",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-134",
+			"fromNode": "AmetdCURXXob5TUsikAab",
+			"fromSide": "right",
+			"toNode": "6QwlY3dEvjfAOPALcWKXQ",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-135",
+			"fromNode": "AmetdCURXXob5TUsikAab",
+			"fromSide": "right",
+			"toNode": "BnPiTu1Jw2kIW560a2A5T",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-136",
+			"fromNode": "AmetdCURXXob5TUsikAab",
+			"fromSide": "right",
+			"toNode": "aflP7oWsQzAr4YPo2LLiQ",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-137",
+			"fromNode": "AmetdCURXXob5TUsikAab",
+			"fromSide": "right",
+			"toNode": "HMNhzzV6ApTKj4I_FOmUB",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-138",
+			"fromNode": "AmetdCURXXob5TUsikAab",
+			"fromSide": "right",
+			"toNode": "alysXC4b1hGi9ZdQ5-40y",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-139",
+			"fromNode": "AmetdCURXXob5TUsikAab",
+			"fromSide": "right",
+			"toNode": "jc4R1zhd1YeCEbVuxwJWy",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-140",
+			"fromNode": "AmetdCURXXob5TUsikAab",
+			"fromSide": "right",
+			"toNode": "SsogoCgJIbeTD6tk8UhTe",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-141",
+			"fromNode": "etapa-10",
+			"fromSide": "right",
+			"toNode": "AmetdCURXXob5TUsikAab",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "ruta-10",
+			"fromNode": "etapa-09",
+			"fromSide": "bottom",
+			"toNode": "etapa-10",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "e-143",
+			"fromNode": "etiqueta-142",
+			"fromSide": "right",
+			"toNode": "hru0sL1-D4bJSQI1efEyU",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-144",
+			"fromNode": "etiqueta-142",
+			"fromSide": "right",
+			"toNode": "ExXuwTQSI_lg4SRGW3Iu1",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-145",
+			"fromNode": "etiqueta-142",
+			"fromSide": "right",
+			"toNode": "4dxVN81rXWn6VZqK99yq0",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-146",
+			"fromNode": "etiqueta-142",
+			"fromSide": "right",
+			"toNode": "CGj_UX5JMOOCKinedsNRc",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-147",
+			"fromNode": "etiqueta-142",
+			"fromSide": "right",
+			"toNode": "zdunaucVe8J1tKf_z-NQo",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-148",
+			"fromNode": "etapa-11",
+			"fromSide": "right",
+			"toNode": "etiqueta-142",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "ruta-11",
+			"fromNode": "etapa-10",
+			"fromSide": "bottom",
+			"toNode": "etapa-11",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "e-149",
+			"fromNode": "NV2HAXLEN7tskfgyFrbaf",
+			"fromSide": "right",
+			"toNode": "lSCnKhmRr6xrKVYxO8idD",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-150",
+			"fromNode": "NV2HAXLEN7tskfgyFrbaf",
+			"fromSide": "right",
+			"toNode": "KlXPt-K6br8PtpLgELaCj",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-151",
+			"fromNode": "etapa-12",
+			"fromSide": "right",
+			"toNode": "NV2HAXLEN7tskfgyFrbaf",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-152",
+			"fromNode": "5Oax1p7zIZ9HD2hmENPof",
+			"fromSide": "right",
+			"toNode": "560GJXFTt7DPdJjKtSDOo",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-153",
+			"fromNode": "5Oax1p7zIZ9HD2hmENPof",
+			"fromSide": "right",
+			"toNode": "qrdOARfqGPF9xhF6snbAn",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-154",
+			"fromNode": "etapa-12",
+			"fromSide": "right",
+			"toNode": "5Oax1p7zIZ9HD2hmENPof",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-155",
+			"fromNode": "etapa-12",
+			"fromSide": "right",
+			"toNode": "MoG7D9kqPuA6o52-z_WDN",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "ruta-12",
+			"fromNode": "etapa-11",
+			"fromSide": "bottom",
+			"toNode": "etapa-12",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "e-156",
+			"fromNode": "bnai6R6pOq_L5CPdbVwMW",
+			"fromSide": "right",
+			"toNode": "ZHplGidvhxEIC3HN8KqRa",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-157",
+			"fromNode": "bnai6R6pOq_L5CPdbVwMW",
+			"fromSide": "right",
+			"toNode": "VdoxEWaU56-QCbHFRw649",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-158",
+			"fromNode": "bnai6R6pOq_L5CPdbVwMW",
+			"fromSide": "right",
+			"toNode": "iwfNYDlAgbA_rpWYcoHCC",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-159",
+			"fromNode": "etapa-13",
+			"fromSide": "right",
+			"toNode": "bnai6R6pOq_L5CPdbVwMW",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-160",
+			"fromNode": "etapa-13",
+			"fromSide": "right",
+			"toNode": "M2_hBvXou7cCNqsMnexCt",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-161",
+			"fromNode": "etapa-13",
+			"fromSide": "right",
+			"toNode": "rqPCHh25xX_ROMr-ULpaw",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-162",
+			"fromNode": "etapa-13",
+			"fromSide": "right",
+			"toNode": "NdfwgwMOewiyEAFyC2l7U",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-163",
+			"fromNode": "etapa-13",
+			"fromSide": "right",
+			"toNode": "f2PG4t6iVtfIH8BVe5H7f",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-164",
+			"fromNode": "etapa-13",
+			"fromSide": "right",
+			"toNode": "vhdGUhMAyre_Xya6IxZ-t",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-165",
+			"fromNode": "etapa-13",
+			"fromSide": "right",
+			"toNode": "iWn3zDMOfLLjSp6f1jQoE",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-166",
+			"fromNode": "etapa-13",
+			"fromSide": "right",
+			"toNode": "4slyjdk2Eeg5VYY6gCDG6",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-167",
+			"fromNode": "etapa-13",
+			"fromSide": "right",
+			"toNode": "R20LXLLEzNn-SpyFDMRXj",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-168",
+			"fromNode": "pFyMiyNQ16-kP7jKaKKEU",
+			"fromSide": "right",
+			"toNode": "XRSVRl6iHncMmgSXoB7Lq",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-169",
+			"fromNode": "pFyMiyNQ16-kP7jKaKKEU",
+			"fromSide": "right",
+			"toNode": "Pg6G4fzYb_RUhANeRKlRX",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-170",
+			"fromNode": "pFyMiyNQ16-kP7jKaKKEU",
+			"fromSide": "right",
+			"toNode": "B1KiSOt2b8t8FYD7Jxw2A",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-171",
+			"fromNode": "etapa-13",
+			"fromSide": "right",
+			"toNode": "pFyMiyNQ16-kP7jKaKKEU",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "ruta-13",
+			"fromNode": "etapa-12",
+			"fromSide": "bottom",
+			"toNode": "etapa-13",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "ruta-fin",
+			"fromNode": "etapa-13",
+			"fromSide": "bottom",
+			"toNode": "siguientes",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "rel-172",
+			"fromNode": "x6eILrLCQrVpz4j8uOuy6",
+			"fromSide": "right",
+			"toNode": "s3MzDYFPMASqiS8UnvWzW",
+			"toSide": "right",
+			"toEnd": "arrow",
+			"color": "2",
+			"label": "mismo tema"
+		},
+		{
+			"id": "rel-173",
+			"fromNode": "99FVJ3Zs8n6lr8L95mG6g",
+			"fromSide": "right",
+			"toNode": "HMEfUFNu_Wp_Pac7VWHr-",
+			"toSide": "right",
+			"toEnd": "arrow",
+			"color": "2",
+			"label": "mismo tema"
+		},
+		{
+			"id": "rel-174",
+			"fromNode": "r-u1vTpUyuvsB0revOU0C",
+			"fromSide": "right",
+			"toNode": "_ft-uvXt6s_xrcMT3fbSF",
+			"toSide": "right",
+			"toEnd": "arrow",
+			"color": "2",
+			"label": "mismo tema"
+		},
+		{
+			"id": "extra-175",
+			"toEnd": "arrow",
+			"fromNode": "crdllx5cH_seIpgVPvHg_",
+			"fromSide": "right",
+			"toNode": "kGnZifvXbHBf5zXIsfAQw",
+			"toSide": "right",
+			"color": "2",
+			"label": "relacionado"
+		},
+		{
+			"id": "extra-176",
+			"toEnd": "arrow",
+			"fromNode": "1Koej79yTv-OAswVZwgGq",
+			"fromSide": "right",
+			"toNode": "l1Wf7Pe_ah8ycCgslfSK4",
+			"toSide": "right",
+			"color": "2",
+			"label": "relacionado"
+		},
+		{
+			"id": "extra-177",
+			"toEnd": "arrow",
+			"fromNode": "sNuy6NMjLOEkJlqdEjFPq",
+			"fromSide": "right",
+			"toNode": "0rHDUbAdXqH9zQW2VfJ8v",
+			"toSide": "right",
+			"color": "2",
+			"label": "relacionado"
+		}
+	]
+}

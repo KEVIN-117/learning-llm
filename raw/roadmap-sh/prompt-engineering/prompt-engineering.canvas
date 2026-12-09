@@ -1,0 +1,2648 @@
+{
+	"nodes": [
+		{
+			"id": "grupo-01",
+			"type": "group",
+			"label": "1. Introduction",
+			"x": 420,
+			"y": -40,
+			"width": 1160,
+			"height": 1328
+		},
+		{
+			"id": "grupo-02",
+			"type": "group",
+			"label": "2. LLM Basics",
+			"x": 420,
+			"y": 1448,
+			"width": 1160,
+			"height": 600
+		},
+		{
+			"id": "grupo-03",
+			"type": "group",
+			"label": "3. Prompt Eng. Basics",
+			"x": 420,
+			"y": 2208,
+			"width": 1160,
+			"height": 1064
+		},
+		{
+			"id": "grupo-04",
+			"type": "group",
+			"label": "4. Reasoning and Controlling Outputs",
+			"x": 420,
+			"y": 3432,
+			"width": 1160,
+			"height": 2080
+		},
+		{
+			"id": "grupo-05",
+			"type": "group",
+			"label": "5. Tools, Agents and Multimodal Inputs",
+			"x": 420,
+			"y": 5672,
+			"width": 810,
+			"height": 912
+		},
+		{
+			"id": "grupo-06",
+			"type": "group",
+			"label": "6. Context Eng. Basics",
+			"x": 420,
+			"y": 6744,
+			"width": 1160,
+			"height": 1640
+		},
+		{
+			"id": "grupo-07",
+			"type": "group",
+			"label": "7. Evaluation & Iteration",
+			"x": 420,
+			"y": 8544,
+			"width": 810,
+			"height": 856
+		},
+		{
+			"id": "grupo-08",
+			"type": "group",
+			"label": "8. Security & Safety",
+			"x": 420,
+			"y": 9560,
+			"width": 750,
+			"height": 704
+		},
+		{
+			"id": "titulo",
+			"type": "text",
+			"text": "# Prompt & Context Engineering\n\nStep by step guide to learning Prompt and Context Engineering.",
+			"x": 0,
+			"y": -460,
+			"width": 300,
+			"height": 260,
+			"color": "1"
+		},
+		{
+			"id": "procedencia",
+			"type": "file",
+			"file": "raw/roadmap-sh/prompt-engineering/_procedencia.md",
+			"width": 420,
+			"x": 380,
+			"y": -460,
+			"height": 260
+		},
+		{
+			"id": "leyenda",
+			"type": "text",
+			"width": 500,
+			"text": "### Leyenda\n\n- Amarillo intenso: *topic* · amarillo claro: *subtopic* (cada tarjeta es su nota)\n- Negrita sin color: agrupador de roadmap.sh (sin nota propia)\n- *Notas en raw/ sin nodo en el roadmap actual*: notas de la carpeta cuyo id ya no está en roadmap.sh, o segunda nota con el mismo id y otro texto\n- Morado: enlace · flechas grises: ruta de etapas\n- Naranja *relacionado*: añadido, no está en roadmap.sh",
+			"x": 840,
+			"y": -460,
+			"height": 260
+		},
+		{
+			"id": "curso",
+			"type": "text",
+			"width": 340,
+			"color": "#4136D6",
+			"text": "Also check our course about LLMs\n\n↗ [How LLMs Work Course](https://roadmap.sh/courses/how-llms-work)",
+			"x": 1380,
+			"y": -460,
+			"height": 260
+		},
+		{
+			"id": "relacionados",
+			"type": "text",
+			"width": 340,
+			"color": "#4136D6",
+			"text": "**Related Roadmaps**\n\n- [AI Engineer](https://roadmap.sh/ai-engineer)\n- [Claude Code](https://roadmap.sh/claude-code)\n- [Codex](https://roadmap.sh/codex)\n- [Grok Build](https://roadmap.sh/grok-build)\n- [Vibe Coding](https://roadmap.sh/vibe-coding)",
+			"x": 1760,
+			"y": -460,
+			"height": 260
+		},
+		{
+			"id": "etapa-01",
+			"type": "text",
+			"text": "## 1. Introduction",
+			"x": 0,
+			"y": 0,
+			"width": 300,
+			"height": 110,
+			"color": "6"
+		},
+		{
+			"id": "jrH1qE6EnFXL4fTyYU8gR",
+			"type": "file",
+			"file": "raw/roadmap-sh/prompt-engineering/introduction@jrH1qE6EnFXL4fTyYU8gR.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 416,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "43drPbTwPqJQPyzwYUdBT",
+			"type": "file",
+			"file": "raw/roadmap-sh/prompt-engineering/prompt-vs-context-eng@43drPbTwPqJQPyzwYUdBT.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 0,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etiqueta-002",
+			"type": "text",
+			"text": "**Common Terminology**",
+			"x": 870,
+			"y": 480,
+			"width": 260,
+			"height": 56
+		},
+		{
+			"id": "pamV5Z8DRKk2ioZbg6QVK",
+			"type": "file",
+			"file": "raw/roadmap-sh/prompt-engineering/llm@pamV5Z8DRKk2ioZbg6QVK.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 104,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "NPcaSEteeEA5g22wQ7nL_",
+			"type": "file",
+			"file": "raw/roadmap-sh/prompt-engineering/tokens@NPcaSEteeEA5g22wQ7nL_.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 208,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "UT4bgGALwAX7bZK4H2XKU",
+			"type": "file",
+			"file": "raw/roadmap-sh/prompt-engineering/context-window@UT4bgGALwAX7bZK4H2XKU.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 312,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "Ke5GT163k_ek9SzbcbBGE",
+			"type": "file",
+			"file": "raw/roadmap-sh/prompt-engineering/fine-tuning-vs-prompt-eng@Ke5GT163k_ek9SzbcbBGE.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 416,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "kO9Q1hmjbJTehxtRNesaH",
+			"type": "file",
+			"file": "raw/roadmap-sh/prompt-engineering/rag@kO9Q1hmjbJTehxtRNesaH.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 520,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "QfrhAawSbr7_nR5ZuvRC_",
+			"type": "file",
+			"file": "raw/roadmap-sh/prompt-engineering/embeddings@QfrhAawSbr7_nR5ZuvRC_.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 624,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "qvDfW9Nr9ezH1q56Jn4rb",
+			"type": "file",
+			"file": "raw/roadmap-sh/prompt-engineering/agent@qvDfW9Nr9ezH1q56Jn4rb.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 728,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "SWDa3Su3VS815WQbvvNsa",
+			"type": "file",
+			"file": "raw/roadmap-sh/prompt-engineering/hallucination@SWDa3Su3VS815WQbvvNsa.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 832,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etiqueta-013",
+			"type": "text",
+			"text": "**Notas en raw/ sin nodo en el roadmap actual**",
+			"x": 460,
+			"y": 1076,
+			"width": 260,
+			"height": 56
+		},
+		{
+			"id": "kxBXSmd9AI3KLAg01QZ5J",
+			"type": "file",
+			"file": "raw/roadmap-sh/prompt-engineering/prompt-tuning@kxBXSmd9AI3KLAg01QZ5J.md",
+			"color": "#FFE599",
+			"x": 810,
+			"y": 960,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "gxydtFKmnXNY9I5kpTwjP",
+			"type": "file",
+			"file": "raw/roadmap-sh/prompt-engineering/rag@gxydtFKmnXNY9I5kpTwjP.md",
+			"color": "#FFE599",
+			"x": 810,
+			"y": 1064,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "Hwvyt7mXkmXPIG_kckqbw",
+			"type": "file",
+			"file": "raw/roadmap-sh/prompt-engineering/long-context-vs-rag@Hwvyt7mXkmXPIG_kckqbw.md",
+			"color": "#FFE599",
+			"x": 810,
+			"y": 1168,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etapa-02",
+			"type": "text",
+			"text": "## 2. LLM Basics",
+			"x": 0,
+			"y": 1488,
+			"width": 300,
+			"height": 110,
+			"color": "6"
+		},
+		{
+			"id": "wyNKFHlYB84v3QuvkELqA",
+			"type": "file",
+			"file": "raw/roadmap-sh/prompt-engineering/llm-basics@wyNKFHlYB84v3QuvkELqA.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 1644,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etiqueta-018",
+			"type": "text",
+			"text": "**Model Types**",
+			"x": 870,
+			"y": 1656,
+			"width": 260,
+			"height": 56
+		},
+		{
+			"id": "ulyo24uegHUBmlS-gaX8U",
+			"type": "file",
+			"file": "raw/roadmap-sh/prompt-engineering/reasoning-models@ulyo24uegHUBmlS-gaX8U.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 1488,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "zaBcby5-_7BAgO40smZgZ",
+			"type": "file",
+			"file": "raw/roadmap-sh/prompt-engineering/open-vs-closed-models@zaBcby5-_7BAgO40smZgZ.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 1592,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "lPg8HxiQtLqBTYOqVsE7P",
+			"type": "file",
+			"file": "raw/roadmap-sh/prompt-engineering/model-size--cost@lPg8HxiQtLqBTYOqVsE7P.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 1696,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "1qKsFYPIINa0BR91tzWCy",
+			"type": "file",
+			"file": "raw/roadmap-sh/prompt-engineering/model-differences@1qKsFYPIINa0BR91tzWCy.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 1800,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etiqueta-025",
+			"type": "text",
+			"text": "**Notas en raw/ sin nodo en el roadmap actual**",
+			"x": 460,
+			"y": 1940,
+			"width": 260,
+			"height": 56
+		},
+		{
+			"id": "yfsjW1eze8mWT0iHxv078",
+			"type": "file",
+			"file": "raw/roadmap-sh/prompt-engineering/model-weights--parameters@yfsjW1eze8mWT0iHxv078.md",
+			"color": "#FFE599",
+			"x": 810,
+			"y": 1928,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etapa-03",
+			"type": "text",
+			"text": "## 3. Prompt Eng. Basics",
+			"x": 0,
+			"y": 2248,
+			"width": 300,
+			"height": 110,
+			"color": "6"
+		},
+		{
+			"id": "i4ijY3T5gLgNz0XqRipXe",
+			"type": "file",
+			"file": "raw/roadmap-sh/prompt-engineering/what-is-a-prompt@i4ijY3T5gLgNz0XqRipXe.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 2300,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etiqueta-028",
+			"type": "text",
+			"text": "**Prompt Structure**",
+			"x": 870,
+			"y": 2312,
+			"width": 260,
+			"height": 56
+		},
+		{
+			"id": "orouYqmSjMdf19hMX8oLj",
+			"type": "file",
+			"file": "raw/roadmap-sh/prompt-engineering/delimiters--xml-tags@orouYqmSjMdf19hMX8oLj.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 2248,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "RwNcPMQMLrkFLMGCS_99d",
+			"type": "file",
+			"file": "raw/roadmap-sh/prompt-engineering/prompt-templates@RwNcPMQMLrkFLMGCS_99d.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 2352,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "j4fhOFhzKXRfvidO82Ilz",
+			"type": "file",
+			"file": "raw/roadmap-sh/prompt-engineering/how-to-write-prompts@j4fhOFhzKXRfvidO82Ilz.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 2480,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "Atth7Pciz-SsI5vRRE0Ne",
+			"type": "file",
+			"file": "raw/roadmap-sh/prompt-engineering/prompting-approaches@Atth7Pciz-SsI5vRRE0Ne.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 2712,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "GRerL9UXN73TwpCW2eTIE",
+			"type": "file",
+			"file": "raw/roadmap-sh/prompt-engineering/zero-shot@GRerL9UXN73TwpCW2eTIE.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 2608,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "Iufv_LsgUNls-Alx_Btlh",
+			"type": "file",
+			"file": "raw/roadmap-sh/prompt-engineering/one-shot--few-shot@Iufv_LsgUNls-Alx_Btlh.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 2712,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "fWo39-hehRgwmx7CF36mM",
+			"type": "file",
+			"file": "raw/roadmap-sh/prompt-engineering/system-prompting@fWo39-hehRgwmx7CF36mM.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 2816,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etiqueta-038",
+			"type": "text",
+			"text": "**Notas en raw/ sin nodo en el roadmap actual**",
+			"x": 460,
+			"y": 3060,
+			"width": 260,
+			"height": 56
+		},
+		{
+			"id": "alt-prompt-structure@j4fhOFhzKXRfvidO82Ilz",
+			"type": "file",
+			"file": "raw/roadmap-sh/prompt-engineering/prompt-structure@j4fhOFhzKXRfvidO82Ilz.md",
+			"color": "#FFE599",
+			"x": 810,
+			"y": 2944,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "XHWKGaSRBYT4MsCHwV-iR",
+			"type": "file",
+			"file": "raw/roadmap-sh/prompt-engineering/role-prompting@XHWKGaSRBYT4MsCHwV-iR.md",
+			"color": "#FFE599",
+			"x": 810,
+			"y": 3048,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "5TNK1KcSzh9GTKiEJnM-y",
+			"type": "file",
+			"file": "raw/roadmap-sh/prompt-engineering/contextual-prompting@5TNK1KcSzh9GTKiEJnM-y.md",
+			"color": "#FFE599",
+			"x": 810,
+			"y": 3152,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etapa-04",
+			"type": "text",
+			"text": "## 4. Reasoning and Controlling Outputs",
+			"x": 0,
+			"y": 3472,
+			"width": 300,
+			"height": 110,
+			"color": "6"
+		},
+		{
+			"id": "3P6DKK1sDzVWzDIuJ8J-A",
+			"type": "file",
+			"file": "raw/roadmap-sh/prompt-engineering/reasoning-techniques@3P6DKK1sDzVWzDIuJ8J-A.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 3576,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etiqueta-043",
+			"type": "text",
+			"text": "**Step-by-Step Reasoning**",
+			"x": 870,
+			"y": 3536,
+			"width": 260,
+			"height": 56
+		},
+		{
+			"id": "weRaJxEplhKDyFWSMeoyI",
+			"type": "file",
+			"file": "raw/roadmap-sh/prompt-engineering/chain-of-thought-cot@weRaJxEplhKDyFWSMeoyI.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 3472,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "ob9D0W9B9145Da64nbi1M",
+			"type": "file",
+			"file": "raw/roadmap-sh/prompt-engineering/tree-of-thoughts-tot@ob9D0W9B9145Da64nbi1M.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 3576,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etiqueta-047",
+			"type": "text",
+			"text": "**Improving Reliability**",
+			"x": 870,
+			"y": 3692,
+			"width": 260,
+			"height": 56
+		},
+		{
+			"id": "Ja2L_GlyVd8L0zSBsPRxm",
+			"type": "file",
+			"file": "raw/roadmap-sh/prompt-engineering/self-consistency--evaluation@Ja2L_GlyVd8L0zSBsPRxm.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 3680,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "XgbtTFWGP-OBjfv-tqbNV",
+			"type": "file",
+			"file": "raw/roadmap-sh/prompt-engineering/controlling-outputs@XgbtTFWGP-OBjfv-tqbNV.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 3912,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "j-PWO-ZmF9Oi9A5bwMRto",
+			"type": "file",
+			"file": "raw/roadmap-sh/prompt-engineering/structured-outputs@j-PWO-ZmF9Oi9A5bwMRto.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 3808,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "wSf7Zr8ZYBuKWX0GQX6J3",
+			"type": "file",
+			"file": "raw/roadmap-sh/prompt-engineering/output-limits@wSf7Zr8ZYBuKWX0GQX6J3.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 3912,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "JgigM7HvmNOuKnp60v1Ce",
+			"type": "file",
+			"file": "raw/roadmap-sh/prompt-engineering/api-parameters@JgigM7HvmNOuKnp60v1Ce.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 4016,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etiqueta-055",
+			"type": "text",
+			"text": "**Notas en raw/ sin nodo en el roadmap actual**",
+			"x": 460,
+			"y": 4780,
+			"width": 260,
+			"height": 56
+		},
+		{
+			"id": "alt-self-evaluation@Ja2L_GlyVd8L0zSBsPRxm",
+			"type": "file",
+			"file": "raw/roadmap-sh/prompt-engineering/self-evaluation@Ja2L_GlyVd8L0zSBsPRxm.md",
+			"color": "#FFE599",
+			"x": 810,
+			"y": 4144,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "1EzqCoplXPiHjp9Z-vqn-",
+			"type": "file",
+			"file": "raw/roadmap-sh/prompt-engineering/self-consistency@1EzqCoplXPiHjp9Z-vqn-.md",
+			"color": "#FFE599",
+			"x": 810,
+			"y": 4248,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "HOqWHqAkxLX8f2ImSmZE7",
+			"type": "file",
+			"file": "raw/roadmap-sh/prompt-engineering/prompt-ensembling@HOqWHqAkxLX8f2ImSmZE7.md",
+			"color": "#FFE599",
+			"x": 810,
+			"y": 4352,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "P5nDyQbME53DOEfSkcY6I",
+			"type": "file",
+			"file": "raw/roadmap-sh/prompt-engineering/calibrating-llms@P5nDyQbME53DOEfSkcY6I.md",
+			"color": "#FFE599",
+			"x": 810,
+			"y": 4456,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "m5mPdgQ4wqMj3Tiea0hQD",
+			"type": "file",
+			"file": "raw/roadmap-sh/prompt-engineering/react-prompting@m5mPdgQ4wqMj3Tiea0hQD.md",
+			"color": "#FFE599",
+			"x": 810,
+			"y": 4560,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "alt-sampling-parameters@JgigM7HvmNOuKnp60v1Ce",
+			"type": "file",
+			"file": "raw/roadmap-sh/prompt-engineering/sampling-parameters@JgigM7HvmNOuKnp60v1Ce.md",
+			"color": "#FFE599",
+			"x": 810,
+			"y": 4664,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "iMwg-I76-Tg5dhu8DGO6U",
+			"type": "file",
+			"file": "raw/roadmap-sh/prompt-engineering/temperature@iMwg-I76-Tg5dhu8DGO6U.md",
+			"color": "#FFE599",
+			"x": 810,
+			"y": 4768,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "FF8ai1v5GDzxXLQhpwuPj",
+			"type": "file",
+			"file": "raw/roadmap-sh/prompt-engineering/top-k--top-p@FF8ai1v5GDzxXLQhpwuPj.md",
+			"color": "#FFE599",
+			"x": 810,
+			"y": 4872,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "vK9Gf8dGu2UvvJJhhuHG9",
+			"type": "file",
+			"file": "raw/roadmap-sh/prompt-engineering/max-tokens@vK9Gf8dGu2UvvJJhhuHG9.md",
+			"color": "#FFE599",
+			"x": 810,
+			"y": 4976,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "v3CylRlojeltcwnE76j8Q",
+			"type": "file",
+			"file": "raw/roadmap-sh/prompt-engineering/stop-sequences@v3CylRlojeltcwnE76j8Q.md",
+			"color": "#FFE599",
+			"x": 810,
+			"y": 5080,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "YIVNjkmTOY61VmL0md9Pj",
+			"type": "file",
+			"file": "raw/roadmap-sh/prompt-engineering/repetition-controls@YIVNjkmTOY61VmL0md9Pj.md",
+			"color": "#FFE599",
+			"x": 810,
+			"y": 5184,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "AJ9eomfgXsA1k-I55AnZ_",
+			"type": "file",
+			"file": "raw/roadmap-sh/prompt-engineering/json-schema@AJ9eomfgXsA1k-I55AnZ_.md",
+			"color": "#FFE599",
+			"x": 810,
+			"y": 5288,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "7Rzq-AoAPqC-TsAvRXzFk",
+			"type": "file",
+			"file": "raw/roadmap-sh/prompt-engineering/output-format@7Rzq-AoAPqC-TsAvRXzFk.md",
+			"color": "#FFE599",
+			"x": 810,
+			"y": 5392,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etapa-05",
+			"type": "text",
+			"text": "## 5. Tools, Agents and Multimodal Inputs",
+			"x": 0,
+			"y": 5712,
+			"width": 300,
+			"height": 110,
+			"color": "6"
+		},
+		{
+			"id": "CaWCWdixCK0dPh7oPKXBE",
+			"type": "file",
+			"file": "raw/roadmap-sh/prompt-engineering/tools--agents@CaWCWdixCK0dPh7oPKXBE.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 6024,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "XssTCh9XVb6-4lVwP8bv3",
+			"type": "file",
+			"file": "raw/roadmap-sh/prompt-engineering/tool-calling@XssTCh9XVb6-4lVwP8bv3.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 5712,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "JuF_mp8hrsTMcCOCoS-De",
+			"type": "file",
+			"file": "raw/roadmap-sh/prompt-engineering/mcp@JuF_mp8hrsTMcCOCoS-De.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 5816,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "FLPjKWbh-e2ESOCnhNScM",
+			"type": "file",
+			"file": "raw/roadmap-sh/prompt-engineering/writing-tool-descriptions@FLPjKWbh-e2ESOCnhNScM.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 5920,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "32aiaW-N2IcEmKXCPoFLz",
+			"type": "file",
+			"file": "raw/roadmap-sh/prompt-engineering/effort-levels@32aiaW-N2IcEmKXCPoFLz.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 6024,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "53MDdIEYxP1ywWZeMSnC3",
+			"type": "file",
+			"file": "raw/roadmap-sh/prompt-engineering/spec-driven-prompts@53MDdIEYxP1ywWZeMSnC3.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 6128,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "IjVFEJNvVbJXe1sDE02xU",
+			"type": "file",
+			"file": "raw/roadmap-sh/prompt-engineering/prompt-chaining@IjVFEJNvVbJXe1sDE02xU.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 6232,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "Yj4bxqQ-HucNOPlMH9KPq",
+			"type": "file",
+			"file": "raw/roadmap-sh/prompt-engineering/classification--routing@Yj4bxqQ-HucNOPlMH9KPq.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 6336,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "PY34PnANbR6_Ew1eKShlS",
+			"type": "file",
+			"file": "raw/roadmap-sh/prompt-engineering/multimodal-inputs@PY34PnANbR6_Ew1eKShlS.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 6464,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etapa-06",
+			"type": "text",
+			"text": "## 6. Context Eng. Basics",
+			"x": 0,
+			"y": 6784,
+			"width": 300,
+			"height": 110,
+			"color": "6"
+		},
+		{
+			"id": "srKb5CNDG6McypLddZ5iE",
+			"type": "file",
+			"file": "raw/roadmap-sh/prompt-engineering/anatomy-of-context@srKb5CNDG6McypLddZ5iE.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 6888,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "sM_G5g8BunOrxFmPKG7mt",
+			"type": "file",
+			"file": "raw/roadmap-sh/prompt-engineering/context-sources@sM_G5g8BunOrxFmPKG7mt.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 6784,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "KiOuPGze_Klr7zo3c7CGz",
+			"type": "file",
+			"file": "raw/roadmap-sh/prompt-engineering/context-failure-modes@KiOuPGze_Klr7zo3c7CGz.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 6888,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "7JcgLGiYHhfSzcHsq18po",
+			"type": "file",
+			"file": "raw/roadmap-sh/prompt-engineering/what-is-a-context-layer@7JcgLGiYHhfSzcHsq18po.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 6992,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "QhvVfuZ5NAhsXzvCYsPVF",
+			"type": "file",
+			"file": "raw/roadmap-sh/prompt-engineering/managing-context@QhvVfuZ5NAhsXzvCYsPVF.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 7692,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etiqueta-083",
+			"type": "text",
+			"text": "**Retrieval**",
+			"x": 870,
+			"y": 7236,
+			"width": 260,
+			"height": 56
+		},
+		{
+			"id": "eYWcI8twTNUC-JftUuu_w",
+			"type": "file",
+			"file": "raw/roadmap-sh/prompt-engineering/context-grounding@eYWcI8twTNUC-JftUuu_w.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 7120,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "U4HaDrN-e2dHqnRgArJLa",
+			"type": "file",
+			"file": "raw/roadmap-sh/prompt-engineering/agentic-search@U4HaDrN-e2dHqnRgArJLa.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 7224,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "VoJ6IV6itMRYZzty3HUYV",
+			"type": "file",
+			"file": "raw/roadmap-sh/prompt-engineering/just-in-time-retrieval@VoJ6IV6itMRYZzty3HUYV.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 7328,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etiqueta-088",
+			"type": "text",
+			"text": "**Memory**",
+			"x": 870,
+			"y": 7496,
+			"width": 260,
+			"height": 56
+		},
+		{
+			"id": "JW7lHBPhMFBDfE0pAMWwR",
+			"type": "file",
+			"file": "raw/roadmap-sh/prompt-engineering/memory--state@JW7lHBPhMFBDfE0pAMWwR.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 7432,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "CzIaUZoctQ9spUeSq4Msc",
+			"type": "file",
+			"file": "raw/roadmap-sh/prompt-engineering/claudemd--agentsmd@CzIaUZoctQ9spUeSq4Msc.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 7536,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etiqueta-092",
+			"type": "text",
+			"text": "**Keeping Context Lean**",
+			"x": 870,
+			"y": 7704,
+			"width": 260,
+			"height": 56
+		},
+		{
+			"id": "7zEX143oxzNsCvUbpXjv1",
+			"type": "file",
+			"file": "raw/roadmap-sh/prompt-engineering/context-compaction@7zEX143oxzNsCvUbpXjv1.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 7640,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "Lr302NK4QOmjHASYpCY-g",
+			"type": "file",
+			"file": "raw/roadmap-sh/prompt-engineering/context-rot@Lr302NK4QOmjHASYpCY-g.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 7744,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etiqueta-096",
+			"type": "text",
+			"text": "**Context Across Agents**",
+			"x": 870,
+			"y": 7964,
+			"width": 260,
+			"height": 56
+		},
+		{
+			"id": "mOHgcd7hQel313ENHq-OQ",
+			"type": "file",
+			"file": "raw/roadmap-sh/prompt-engineering/context-isolation@mOHgcd7hQel313ENHq-OQ.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 7848,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "A-Ags7SizSmJGd9JfIjP8",
+			"type": "file",
+			"file": "raw/roadmap-sh/prompt-engineering/briefing-subagents@A-Ags7SizSmJGd9JfIjP8.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 7952,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "CVqqiOz8h_OUto2_h2gPW",
+			"type": "file",
+			"file": "raw/roadmap-sh/prompt-engineering/multi-agent-context-sharing@CVqqiOz8h_OUto2_h2gPW.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 8056,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etiqueta-101",
+			"type": "text",
+			"text": "**Cost & Latency**",
+			"x": 870,
+			"y": 8224,
+			"width": 260,
+			"height": 56
+		},
+		{
+			"id": "bVmpQ6hDWJDPAc6-nY4z9",
+			"type": "file",
+			"file": "raw/roadmap-sh/prompt-engineering/prompt-caching@bVmpQ6hDWJDPAc6-nY4z9.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 8160,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "T2Uk0A5y1Bd4hPeNDH7yq",
+			"type": "file",
+			"file": "raw/roadmap-sh/prompt-engineering/context-budgeting@T2Uk0A5y1Bd4hPeNDH7yq.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 8264,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etapa-07",
+			"type": "text",
+			"text": "## 7. Evaluation & Iteration",
+			"x": 0,
+			"y": 8584,
+			"width": 300,
+			"height": 110,
+			"color": "6"
+		},
+		{
+			"id": "v9codWywL6tJp7-vrziGF",
+			"type": "file",
+			"file": "raw/roadmap-sh/prompt-engineering/prompt-evaluation@v9codWywL6tJp7-vrziGF.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 8688,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "qmdlkbTNajQz-9q5WWU2y",
+			"type": "file",
+			"file": "raw/roadmap-sh/prompt-engineering/building-eval-sets@qmdlkbTNajQz-9q5WWU2y.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 8584,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "KbudsXFeMu72RCblJ8SIe",
+			"type": "file",
+			"file": "raw/roadmap-sh/prompt-engineering/llm-as-judge@KbudsXFeMu72RCblJ8SIe.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 8688,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "9IzsN26VxrH0tEAfEHL5L",
+			"type": "file",
+			"file": "raw/roadmap-sh/prompt-engineering/regression-testing@9IzsN26VxrH0tEAfEHL5L.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 8792,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "FQnIGAAPTYfsKVD1yrxBK",
+			"type": "file",
+			"file": "raw/roadmap-sh/prompt-engineering/context-evaluation@FQnIGAAPTYfsKVD1yrxBK.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 8920,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "ZaWegXOqmhmRTvwN3q5Ev",
+			"type": "file",
+			"file": "raw/roadmap-sh/prompt-engineering/prompt-management@ZaWegXOqmhmRTvwN3q5Ev.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 9048,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "azppUBJJKGLyU1Ouk2C8P",
+			"type": "file",
+			"file": "raw/roadmap-sh/prompt-engineering/prompt-versioning@azppUBJJKGLyU1Ouk2C8P.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 9048,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etiqueta-113",
+			"type": "text",
+			"text": "**Notas en raw/ sin nodo en el roadmap actual**",
+			"x": 460,
+			"y": 9240,
+			"width": 260,
+			"height": 56
+		},
+		{
+			"id": "tvo31r6f1pkRrsZpShkJO",
+			"type": "file",
+			"file": "raw/roadmap-sh/prompt-engineering/improving-prompts@tvo31r6f1pkRrsZpShkJO.md",
+			"color": "#FFE599",
+			"x": 810,
+			"y": 9176,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "diHNCiuKHeMVgvJ4OMwVh",
+			"type": "file",
+			"file": "raw/roadmap-sh/prompt-engineering/automatic-prompt-engineering@diHNCiuKHeMVgvJ4OMwVh.md",
+			"color": "#FFE599",
+			"x": 810,
+			"y": 9280,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etapa-08",
+			"type": "text",
+			"text": "## 8. Security & Safety",
+			"x": 0,
+			"y": 9600,
+			"width": 300,
+			"height": 110,
+			"color": "6"
+		},
+		{
+			"id": "etiqueta-117",
+			"type": "text",
+			"text": "**Attacks**",
+			"x": 460,
+			"y": 9716,
+			"width": 260,
+			"height": 56
+		},
+		{
+			"id": "6W_ONYREbXHwPigoDx1cW",
+			"type": "file",
+			"file": "raw/roadmap-sh/prompt-engineering/prompt-injection@6W_ONYREbXHwPigoDx1cW.md",
+			"color": "#FFE599",
+			"x": 810,
+			"y": 9600,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "kFa70khOq17EH6wlT05lr",
+			"type": "file",
+			"file": "raw/roadmap-sh/prompt-engineering/indirect-prompt-injection@kFa70khOq17EH6wlT05lr.md",
+			"color": "#FFE599",
+			"x": 810,
+			"y": 9704,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "0806cTauwuPmaXOskKxW8",
+			"type": "file",
+			"file": "raw/roadmap-sh/prompt-engineering/jailbreaks@0806cTauwuPmaXOskKxW8.md",
+			"color": "#FFE599",
+			"x": 810,
+			"y": 9808,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etiqueta-122",
+			"type": "text",
+			"text": "**Defenses**",
+			"x": 460,
+			"y": 10052,
+			"width": 260,
+			"height": 56
+		},
+		{
+			"id": "DtR3CR0cRi2QUlmD7-g-a",
+			"type": "file",
+			"file": "raw/roadmap-sh/prompt-engineering/output-validation@DtR3CR0cRi2QUlmD7-g-a.md",
+			"color": "#FFE599",
+			"x": 810,
+			"y": 9936,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "H5QzYplny0UWmnTuKJriJ",
+			"type": "file",
+			"file": "raw/roadmap-sh/prompt-engineering/agent--tool-security@H5QzYplny0UWmnTuKJriJ.md",
+			"color": "#FFE599",
+			"x": 810,
+			"y": 10040,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "d90JDUqSvzTfkO7ILCtOy",
+			"type": "file",
+			"file": "raw/roadmap-sh/prompt-engineering/context-security@d90JDUqSvzTfkO7ILCtOy.md",
+			"color": "#FFE599",
+			"x": 810,
+			"y": 10144,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "siguientes",
+			"type": "text",
+			"x": 0,
+			"y": 10464,
+			"width": 420,
+			"height": 200,
+			"color": "#4136D6",
+			"text": "**Continue learning with following roadmaps**\n\n- [AI Engineer](https://roadmap.sh/ai-engineer)\n- [AI Agents](https://roadmap.sh/ai-agents)\n- [Inference Engineering](https://roadmap.sh/inference-engineering)"
+		}
+	],
+	"edges": [
+		{
+			"id": "e-titulo-procedencia",
+			"fromNode": "titulo",
+			"fromSide": "right",
+			"toNode": "procedencia",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-procedencia-leyenda",
+			"fromNode": "procedencia",
+			"fromSide": "right",
+			"toNode": "leyenda",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-leyenda-curso",
+			"fromNode": "leyenda",
+			"fromSide": "right",
+			"toNode": "curso",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-curso-relacionados",
+			"fromNode": "curso",
+			"fromSide": "right",
+			"toNode": "relacionados",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-001",
+			"fromNode": "jrH1qE6EnFXL4fTyYU8gR",
+			"fromSide": "right",
+			"toNode": "43drPbTwPqJQPyzwYUdBT",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-003",
+			"fromNode": "etiqueta-002",
+			"fromSide": "right",
+			"toNode": "pamV5Z8DRKk2ioZbg6QVK",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-004",
+			"fromNode": "etiqueta-002",
+			"fromSide": "right",
+			"toNode": "NPcaSEteeEA5g22wQ7nL_",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-005",
+			"fromNode": "etiqueta-002",
+			"fromSide": "right",
+			"toNode": "UT4bgGALwAX7bZK4H2XKU",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-006",
+			"fromNode": "etiqueta-002",
+			"fromSide": "right",
+			"toNode": "Ke5GT163k_ek9SzbcbBGE",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-007",
+			"fromNode": "etiqueta-002",
+			"fromSide": "right",
+			"toNode": "kO9Q1hmjbJTehxtRNesaH",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-008",
+			"fromNode": "etiqueta-002",
+			"fromSide": "right",
+			"toNode": "QfrhAawSbr7_nR5ZuvRC_",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-009",
+			"fromNode": "etiqueta-002",
+			"fromSide": "right",
+			"toNode": "qvDfW9Nr9ezH1q56Jn4rb",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-010",
+			"fromNode": "etiqueta-002",
+			"fromSide": "right",
+			"toNode": "SWDa3Su3VS815WQbvvNsa",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-011",
+			"fromNode": "jrH1qE6EnFXL4fTyYU8gR",
+			"fromSide": "right",
+			"toNode": "etiqueta-002",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-012",
+			"fromNode": "etapa-01",
+			"fromSide": "right",
+			"toNode": "jrH1qE6EnFXL4fTyYU8gR",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-014",
+			"fromNode": "etiqueta-013",
+			"fromSide": "right",
+			"toNode": "kxBXSmd9AI3KLAg01QZ5J",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-015",
+			"fromNode": "etiqueta-013",
+			"fromSide": "right",
+			"toNode": "gxydtFKmnXNY9I5kpTwjP",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-016",
+			"fromNode": "etiqueta-013",
+			"fromSide": "right",
+			"toNode": "Hwvyt7mXkmXPIG_kckqbw",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-017",
+			"fromNode": "etapa-01",
+			"fromSide": "right",
+			"toNode": "etiqueta-013",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "ruta-01",
+			"fromNode": "titulo",
+			"fromSide": "bottom",
+			"toNode": "etapa-01",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "e-019",
+			"fromNode": "etiqueta-018",
+			"fromSide": "right",
+			"toNode": "ulyo24uegHUBmlS-gaX8U",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-020",
+			"fromNode": "etiqueta-018",
+			"fromSide": "right",
+			"toNode": "zaBcby5-_7BAgO40smZgZ",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-021",
+			"fromNode": "etiqueta-018",
+			"fromSide": "right",
+			"toNode": "lPg8HxiQtLqBTYOqVsE7P",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-022",
+			"fromNode": "etiqueta-018",
+			"fromSide": "right",
+			"toNode": "1qKsFYPIINa0BR91tzWCy",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-023",
+			"fromNode": "wyNKFHlYB84v3QuvkELqA",
+			"fromSide": "right",
+			"toNode": "etiqueta-018",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-024",
+			"fromNode": "etapa-02",
+			"fromSide": "right",
+			"toNode": "wyNKFHlYB84v3QuvkELqA",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-026",
+			"fromNode": "etiqueta-025",
+			"fromSide": "right",
+			"toNode": "yfsjW1eze8mWT0iHxv078",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-027",
+			"fromNode": "etapa-02",
+			"fromSide": "right",
+			"toNode": "etiqueta-025",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "ruta-02",
+			"fromNode": "etapa-01",
+			"fromSide": "bottom",
+			"toNode": "etapa-02",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "e-029",
+			"fromNode": "etiqueta-028",
+			"fromSide": "right",
+			"toNode": "orouYqmSjMdf19hMX8oLj",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-030",
+			"fromNode": "etiqueta-028",
+			"fromSide": "right",
+			"toNode": "RwNcPMQMLrkFLMGCS_99d",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-031",
+			"fromNode": "i4ijY3T5gLgNz0XqRipXe",
+			"fromSide": "right",
+			"toNode": "etiqueta-028",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-032",
+			"fromNode": "etapa-03",
+			"fromSide": "right",
+			"toNode": "i4ijY3T5gLgNz0XqRipXe",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-033",
+			"fromNode": "etapa-03",
+			"fromSide": "right",
+			"toNode": "j4fhOFhzKXRfvidO82Ilz",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-034",
+			"fromNode": "Atth7Pciz-SsI5vRRE0Ne",
+			"fromSide": "right",
+			"toNode": "GRerL9UXN73TwpCW2eTIE",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-035",
+			"fromNode": "Atth7Pciz-SsI5vRRE0Ne",
+			"fromSide": "right",
+			"toNode": "Iufv_LsgUNls-Alx_Btlh",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-036",
+			"fromNode": "Atth7Pciz-SsI5vRRE0Ne",
+			"fromSide": "right",
+			"toNode": "fWo39-hehRgwmx7CF36mM",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-037",
+			"fromNode": "etapa-03",
+			"fromSide": "right",
+			"toNode": "Atth7Pciz-SsI5vRRE0Ne",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-039",
+			"fromNode": "etiqueta-038",
+			"fromSide": "right",
+			"toNode": "alt-prompt-structure@j4fhOFhzKXRfvidO82Ilz",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-040",
+			"fromNode": "etiqueta-038",
+			"fromSide": "right",
+			"toNode": "XHWKGaSRBYT4MsCHwV-iR",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-041",
+			"fromNode": "etiqueta-038",
+			"fromSide": "right",
+			"toNode": "5TNK1KcSzh9GTKiEJnM-y",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-042",
+			"fromNode": "etapa-03",
+			"fromSide": "right",
+			"toNode": "etiqueta-038",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "ruta-03",
+			"fromNode": "etapa-02",
+			"fromSide": "bottom",
+			"toNode": "etapa-03",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "e-044",
+			"fromNode": "etiqueta-043",
+			"fromSide": "right",
+			"toNode": "weRaJxEplhKDyFWSMeoyI",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-045",
+			"fromNode": "etiqueta-043",
+			"fromSide": "right",
+			"toNode": "ob9D0W9B9145Da64nbi1M",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-046",
+			"fromNode": "3P6DKK1sDzVWzDIuJ8J-A",
+			"fromSide": "right",
+			"toNode": "etiqueta-043",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-048",
+			"fromNode": "etiqueta-047",
+			"fromSide": "right",
+			"toNode": "Ja2L_GlyVd8L0zSBsPRxm",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-049",
+			"fromNode": "3P6DKK1sDzVWzDIuJ8J-A",
+			"fromSide": "right",
+			"toNode": "etiqueta-047",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-050",
+			"fromNode": "etapa-04",
+			"fromSide": "right",
+			"toNode": "3P6DKK1sDzVWzDIuJ8J-A",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-051",
+			"fromNode": "XgbtTFWGP-OBjfv-tqbNV",
+			"fromSide": "right",
+			"toNode": "j-PWO-ZmF9Oi9A5bwMRto",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-052",
+			"fromNode": "XgbtTFWGP-OBjfv-tqbNV",
+			"fromSide": "right",
+			"toNode": "wSf7Zr8ZYBuKWX0GQX6J3",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-053",
+			"fromNode": "XgbtTFWGP-OBjfv-tqbNV",
+			"fromSide": "right",
+			"toNode": "JgigM7HvmNOuKnp60v1Ce",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-054",
+			"fromNode": "etapa-04",
+			"fromSide": "right",
+			"toNode": "XgbtTFWGP-OBjfv-tqbNV",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-056",
+			"fromNode": "etiqueta-055",
+			"fromSide": "right",
+			"toNode": "alt-self-evaluation@Ja2L_GlyVd8L0zSBsPRxm",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-057",
+			"fromNode": "etiqueta-055",
+			"fromSide": "right",
+			"toNode": "1EzqCoplXPiHjp9Z-vqn-",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-058",
+			"fromNode": "etiqueta-055",
+			"fromSide": "right",
+			"toNode": "HOqWHqAkxLX8f2ImSmZE7",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-059",
+			"fromNode": "etiqueta-055",
+			"fromSide": "right",
+			"toNode": "P5nDyQbME53DOEfSkcY6I",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-060",
+			"fromNode": "etiqueta-055",
+			"fromSide": "right",
+			"toNode": "m5mPdgQ4wqMj3Tiea0hQD",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-061",
+			"fromNode": "etiqueta-055",
+			"fromSide": "right",
+			"toNode": "alt-sampling-parameters@JgigM7HvmNOuKnp60v1Ce",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-062",
+			"fromNode": "etiqueta-055",
+			"fromSide": "right",
+			"toNode": "iMwg-I76-Tg5dhu8DGO6U",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-063",
+			"fromNode": "etiqueta-055",
+			"fromSide": "right",
+			"toNode": "FF8ai1v5GDzxXLQhpwuPj",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-064",
+			"fromNode": "etiqueta-055",
+			"fromSide": "right",
+			"toNode": "vK9Gf8dGu2UvvJJhhuHG9",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-065",
+			"fromNode": "etiqueta-055",
+			"fromSide": "right",
+			"toNode": "v3CylRlojeltcwnE76j8Q",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-066",
+			"fromNode": "etiqueta-055",
+			"fromSide": "right",
+			"toNode": "YIVNjkmTOY61VmL0md9Pj",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-067",
+			"fromNode": "etiqueta-055",
+			"fromSide": "right",
+			"toNode": "AJ9eomfgXsA1k-I55AnZ_",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-068",
+			"fromNode": "etiqueta-055",
+			"fromSide": "right",
+			"toNode": "7Rzq-AoAPqC-TsAvRXzFk",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-069",
+			"fromNode": "etapa-04",
+			"fromSide": "right",
+			"toNode": "etiqueta-055",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "ruta-04",
+			"fromNode": "etapa-03",
+			"fromSide": "bottom",
+			"toNode": "etapa-04",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "e-070",
+			"fromNode": "CaWCWdixCK0dPh7oPKXBE",
+			"fromSide": "right",
+			"toNode": "XssTCh9XVb6-4lVwP8bv3",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-071",
+			"fromNode": "CaWCWdixCK0dPh7oPKXBE",
+			"fromSide": "right",
+			"toNode": "JuF_mp8hrsTMcCOCoS-De",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-072",
+			"fromNode": "CaWCWdixCK0dPh7oPKXBE",
+			"fromSide": "right",
+			"toNode": "FLPjKWbh-e2ESOCnhNScM",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-073",
+			"fromNode": "CaWCWdixCK0dPh7oPKXBE",
+			"fromSide": "right",
+			"toNode": "32aiaW-N2IcEmKXCPoFLz",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-074",
+			"fromNode": "CaWCWdixCK0dPh7oPKXBE",
+			"fromSide": "right",
+			"toNode": "53MDdIEYxP1ywWZeMSnC3",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-075",
+			"fromNode": "CaWCWdixCK0dPh7oPKXBE",
+			"fromSide": "right",
+			"toNode": "IjVFEJNvVbJXe1sDE02xU",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-076",
+			"fromNode": "CaWCWdixCK0dPh7oPKXBE",
+			"fromSide": "right",
+			"toNode": "Yj4bxqQ-HucNOPlMH9KPq",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-077",
+			"fromNode": "etapa-05",
+			"fromSide": "right",
+			"toNode": "CaWCWdixCK0dPh7oPKXBE",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-078",
+			"fromNode": "etapa-05",
+			"fromSide": "right",
+			"toNode": "PY34PnANbR6_Ew1eKShlS",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "ruta-05",
+			"fromNode": "etapa-04",
+			"fromSide": "bottom",
+			"toNode": "etapa-05",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "e-079",
+			"fromNode": "srKb5CNDG6McypLddZ5iE",
+			"fromSide": "right",
+			"toNode": "sM_G5g8BunOrxFmPKG7mt",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-080",
+			"fromNode": "srKb5CNDG6McypLddZ5iE",
+			"fromSide": "right",
+			"toNode": "KiOuPGze_Klr7zo3c7CGz",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-081",
+			"fromNode": "srKb5CNDG6McypLddZ5iE",
+			"fromSide": "right",
+			"toNode": "7JcgLGiYHhfSzcHsq18po",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-082",
+			"fromNode": "etapa-06",
+			"fromSide": "right",
+			"toNode": "srKb5CNDG6McypLddZ5iE",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-084",
+			"fromNode": "etiqueta-083",
+			"fromSide": "right",
+			"toNode": "eYWcI8twTNUC-JftUuu_w",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-085",
+			"fromNode": "etiqueta-083",
+			"fromSide": "right",
+			"toNode": "U4HaDrN-e2dHqnRgArJLa",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-086",
+			"fromNode": "etiqueta-083",
+			"fromSide": "right",
+			"toNode": "VoJ6IV6itMRYZzty3HUYV",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-087",
+			"fromNode": "QhvVfuZ5NAhsXzvCYsPVF",
+			"fromSide": "right",
+			"toNode": "etiqueta-083",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-089",
+			"fromNode": "etiqueta-088",
+			"fromSide": "right",
+			"toNode": "JW7lHBPhMFBDfE0pAMWwR",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-090",
+			"fromNode": "etiqueta-088",
+			"fromSide": "right",
+			"toNode": "CzIaUZoctQ9spUeSq4Msc",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-091",
+			"fromNode": "QhvVfuZ5NAhsXzvCYsPVF",
+			"fromSide": "right",
+			"toNode": "etiqueta-088",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-093",
+			"fromNode": "etiqueta-092",
+			"fromSide": "right",
+			"toNode": "7zEX143oxzNsCvUbpXjv1",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-094",
+			"fromNode": "etiqueta-092",
+			"fromSide": "right",
+			"toNode": "Lr302NK4QOmjHASYpCY-g",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-095",
+			"fromNode": "QhvVfuZ5NAhsXzvCYsPVF",
+			"fromSide": "right",
+			"toNode": "etiqueta-092",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-097",
+			"fromNode": "etiqueta-096",
+			"fromSide": "right",
+			"toNode": "mOHgcd7hQel313ENHq-OQ",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-098",
+			"fromNode": "etiqueta-096",
+			"fromSide": "right",
+			"toNode": "A-Ags7SizSmJGd9JfIjP8",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-099",
+			"fromNode": "etiqueta-096",
+			"fromSide": "right",
+			"toNode": "CVqqiOz8h_OUto2_h2gPW",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-100",
+			"fromNode": "QhvVfuZ5NAhsXzvCYsPVF",
+			"fromSide": "right",
+			"toNode": "etiqueta-096",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-102",
+			"fromNode": "etiqueta-101",
+			"fromSide": "right",
+			"toNode": "bVmpQ6hDWJDPAc6-nY4z9",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-103",
+			"fromNode": "etiqueta-101",
+			"fromSide": "right",
+			"toNode": "T2Uk0A5y1Bd4hPeNDH7yq",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-104",
+			"fromNode": "QhvVfuZ5NAhsXzvCYsPVF",
+			"fromSide": "right",
+			"toNode": "etiqueta-101",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-105",
+			"fromNode": "etapa-06",
+			"fromSide": "right",
+			"toNode": "QhvVfuZ5NAhsXzvCYsPVF",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "ruta-06",
+			"fromNode": "etapa-05",
+			"fromSide": "bottom",
+			"toNode": "etapa-06",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "e-106",
+			"fromNode": "v9codWywL6tJp7-vrziGF",
+			"fromSide": "right",
+			"toNode": "qmdlkbTNajQz-9q5WWU2y",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-107",
+			"fromNode": "v9codWywL6tJp7-vrziGF",
+			"fromSide": "right",
+			"toNode": "KbudsXFeMu72RCblJ8SIe",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-108",
+			"fromNode": "v9codWywL6tJp7-vrziGF",
+			"fromSide": "right",
+			"toNode": "9IzsN26VxrH0tEAfEHL5L",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-109",
+			"fromNode": "etapa-07",
+			"fromSide": "right",
+			"toNode": "v9codWywL6tJp7-vrziGF",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-110",
+			"fromNode": "etapa-07",
+			"fromSide": "right",
+			"toNode": "FQnIGAAPTYfsKVD1yrxBK",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-111",
+			"fromNode": "ZaWegXOqmhmRTvwN3q5Ev",
+			"fromSide": "right",
+			"toNode": "azppUBJJKGLyU1Ouk2C8P",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-112",
+			"fromNode": "etapa-07",
+			"fromSide": "right",
+			"toNode": "ZaWegXOqmhmRTvwN3q5Ev",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-114",
+			"fromNode": "etiqueta-113",
+			"fromSide": "right",
+			"toNode": "tvo31r6f1pkRrsZpShkJO",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-115",
+			"fromNode": "etiqueta-113",
+			"fromSide": "right",
+			"toNode": "diHNCiuKHeMVgvJ4OMwVh",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-116",
+			"fromNode": "etapa-07",
+			"fromSide": "right",
+			"toNode": "etiqueta-113",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "ruta-07",
+			"fromNode": "etapa-06",
+			"fromSide": "bottom",
+			"toNode": "etapa-07",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "e-118",
+			"fromNode": "etiqueta-117",
+			"fromSide": "right",
+			"toNode": "6W_ONYREbXHwPigoDx1cW",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-119",
+			"fromNode": "etiqueta-117",
+			"fromSide": "right",
+			"toNode": "kFa70khOq17EH6wlT05lr",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-120",
+			"fromNode": "etiqueta-117",
+			"fromSide": "right",
+			"toNode": "0806cTauwuPmaXOskKxW8",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-121",
+			"fromNode": "etapa-08",
+			"fromSide": "right",
+			"toNode": "etiqueta-117",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-123",
+			"fromNode": "etiqueta-122",
+			"fromSide": "right",
+			"toNode": "DtR3CR0cRi2QUlmD7-g-a",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-124",
+			"fromNode": "etiqueta-122",
+			"fromSide": "right",
+			"toNode": "H5QzYplny0UWmnTuKJriJ",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-125",
+			"fromNode": "etiqueta-122",
+			"fromSide": "right",
+			"toNode": "d90JDUqSvzTfkO7ILCtOy",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-126",
+			"fromNode": "etapa-08",
+			"fromSide": "right",
+			"toNode": "etiqueta-122",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "ruta-08",
+			"fromNode": "etapa-07",
+			"fromSide": "bottom",
+			"toNode": "etapa-08",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "ruta-fin",
+			"fromNode": "etapa-08",
+			"fromSide": "bottom",
+			"toNode": "siguientes",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "extra-127",
+			"toEnd": "arrow",
+			"fromNode": "kxBXSmd9AI3KLAg01QZ5J",
+			"fromSide": "right",
+			"toNode": "Ke5GT163k_ek9SzbcbBGE",
+			"toSide": "right",
+			"color": "2",
+			"label": "relacionado"
+		},
+		{
+			"id": "extra-128",
+			"toEnd": "arrow",
+			"fromNode": "gxydtFKmnXNY9I5kpTwjP",
+			"fromSide": "right",
+			"toNode": "kO9Q1hmjbJTehxtRNesaH",
+			"toSide": "right",
+			"color": "2",
+			"label": "relacionado"
+		},
+		{
+			"id": "extra-129",
+			"toEnd": "arrow",
+			"fromNode": "Hwvyt7mXkmXPIG_kckqbw",
+			"fromSide": "right",
+			"toNode": "kO9Q1hmjbJTehxtRNesaH",
+			"toSide": "right",
+			"color": "2",
+			"label": "relacionado"
+		},
+		{
+			"id": "extra-130",
+			"toEnd": "arrow",
+			"fromNode": "yfsjW1eze8mWT0iHxv078",
+			"fromSide": "right",
+			"toNode": "wyNKFHlYB84v3QuvkELqA",
+			"toSide": "right",
+			"color": "2",
+			"label": "relacionado"
+		},
+		{
+			"id": "extra-131",
+			"toEnd": "arrow",
+			"fromNode": "alt-prompt-structure@j4fhOFhzKXRfvidO82Ilz",
+			"fromSide": "right",
+			"toNode": "j4fhOFhzKXRfvidO82Ilz",
+			"toSide": "right",
+			"color": "2",
+			"label": "relacionado"
+		},
+		{
+			"id": "extra-132",
+			"toEnd": "arrow",
+			"fromNode": "XHWKGaSRBYT4MsCHwV-iR",
+			"fromSide": "right",
+			"toNode": "fWo39-hehRgwmx7CF36mM",
+			"toSide": "right",
+			"color": "2",
+			"label": "relacionado"
+		},
+		{
+			"id": "extra-133",
+			"toEnd": "arrow",
+			"fromNode": "5TNK1KcSzh9GTKiEJnM-y",
+			"fromSide": "right",
+			"toNode": "fWo39-hehRgwmx7CF36mM",
+			"toSide": "right",
+			"color": "2",
+			"label": "relacionado"
+		},
+		{
+			"id": "extra-134",
+			"toEnd": "arrow",
+			"fromNode": "alt-self-evaluation@Ja2L_GlyVd8L0zSBsPRxm",
+			"fromSide": "right",
+			"toNode": "Ja2L_GlyVd8L0zSBsPRxm",
+			"toSide": "right",
+			"color": "2",
+			"label": "relacionado"
+		},
+		{
+			"id": "extra-135",
+			"toEnd": "arrow",
+			"fromNode": "1EzqCoplXPiHjp9Z-vqn-",
+			"fromSide": "right",
+			"toNode": "Ja2L_GlyVd8L0zSBsPRxm",
+			"toSide": "right",
+			"color": "2",
+			"label": "relacionado"
+		},
+		{
+			"id": "extra-136",
+			"toEnd": "arrow",
+			"fromNode": "HOqWHqAkxLX8f2ImSmZE7",
+			"fromSide": "right",
+			"toNode": "Ja2L_GlyVd8L0zSBsPRxm",
+			"toSide": "right",
+			"color": "2",
+			"label": "relacionado"
+		},
+		{
+			"id": "extra-137",
+			"toEnd": "arrow",
+			"fromNode": "P5nDyQbME53DOEfSkcY6I",
+			"fromSide": "right",
+			"toNode": "Ja2L_GlyVd8L0zSBsPRxm",
+			"toSide": "right",
+			"color": "2",
+			"label": "relacionado"
+		},
+		{
+			"id": "extra-138",
+			"toEnd": "arrow",
+			"fromNode": "m5mPdgQ4wqMj3Tiea0hQD",
+			"fromSide": "right",
+			"toNode": "CaWCWdixCK0dPh7oPKXBE",
+			"toSide": "right",
+			"color": "2",
+			"label": "relacionado"
+		},
+		{
+			"id": "extra-139",
+			"toEnd": "arrow",
+			"fromNode": "alt-sampling-parameters@JgigM7HvmNOuKnp60v1Ce",
+			"fromSide": "right",
+			"toNode": "JgigM7HvmNOuKnp60v1Ce",
+			"toSide": "right",
+			"color": "2",
+			"label": "relacionado"
+		},
+		{
+			"id": "extra-140",
+			"toEnd": "arrow",
+			"fromNode": "iMwg-I76-Tg5dhu8DGO6U",
+			"fromSide": "right",
+			"toNode": "JgigM7HvmNOuKnp60v1Ce",
+			"toSide": "right",
+			"color": "2",
+			"label": "relacionado"
+		},
+		{
+			"id": "extra-141",
+			"toEnd": "arrow",
+			"fromNode": "FF8ai1v5GDzxXLQhpwuPj",
+			"fromSide": "right",
+			"toNode": "JgigM7HvmNOuKnp60v1Ce",
+			"toSide": "right",
+			"color": "2",
+			"label": "relacionado"
+		},
+		{
+			"id": "extra-142",
+			"toEnd": "arrow",
+			"fromNode": "vK9Gf8dGu2UvvJJhhuHG9",
+			"fromSide": "right",
+			"toNode": "wSf7Zr8ZYBuKWX0GQX6J3",
+			"toSide": "right",
+			"color": "2",
+			"label": "relacionado"
+		},
+		{
+			"id": "extra-143",
+			"toEnd": "arrow",
+			"fromNode": "v3CylRlojeltcwnE76j8Q",
+			"fromSide": "right",
+			"toNode": "wSf7Zr8ZYBuKWX0GQX6J3",
+			"toSide": "right",
+			"color": "2",
+			"label": "relacionado"
+		},
+		{
+			"id": "extra-144",
+			"toEnd": "arrow",
+			"fromNode": "YIVNjkmTOY61VmL0md9Pj",
+			"fromSide": "right",
+			"toNode": "JgigM7HvmNOuKnp60v1Ce",
+			"toSide": "right",
+			"color": "2",
+			"label": "relacionado"
+		},
+		{
+			"id": "extra-145",
+			"toEnd": "arrow",
+			"fromNode": "AJ9eomfgXsA1k-I55AnZ_",
+			"fromSide": "right",
+			"toNode": "j-PWO-ZmF9Oi9A5bwMRto",
+			"toSide": "right",
+			"color": "2",
+			"label": "relacionado"
+		},
+		{
+			"id": "extra-146",
+			"toEnd": "arrow",
+			"fromNode": "7Rzq-AoAPqC-TsAvRXzFk",
+			"fromSide": "right",
+			"toNode": "j-PWO-ZmF9Oi9A5bwMRto",
+			"toSide": "right",
+			"color": "2",
+			"label": "relacionado"
+		},
+		{
+			"id": "extra-147",
+			"toEnd": "arrow",
+			"fromNode": "tvo31r6f1pkRrsZpShkJO",
+			"fromSide": "right",
+			"toNode": "v9codWywL6tJp7-vrziGF",
+			"toSide": "right",
+			"color": "2",
+			"label": "relacionado"
+		},
+		{
+			"id": "extra-148",
+			"toEnd": "arrow",
+			"fromNode": "diHNCiuKHeMVgvJ4OMwVh",
+			"fromSide": "right",
+			"toNode": "v9codWywL6tJp7-vrziGF",
+			"toSide": "right",
+			"color": "2",
+			"label": "relacionado"
+		},
+		{
+			"id": "extra-149",
+			"toEnd": "arrow",
+			"fromNode": "UT4bgGALwAX7bZK4H2XKU",
+			"fromSide": "right",
+			"toNode": "T2Uk0A5y1Bd4hPeNDH7yq",
+			"toSide": "right",
+			"color": "2",
+			"label": "relacionado"
+		},
+		{
+			"id": "extra-150",
+			"toEnd": "arrow",
+			"fromNode": "ulyo24uegHUBmlS-gaX8U",
+			"fromSide": "right",
+			"toNode": "32aiaW-N2IcEmKXCPoFLz",
+			"toSide": "right",
+			"color": "2",
+			"label": "relacionado"
+		},
+		{
+			"id": "extra-151",
+			"toEnd": "arrow",
+			"fromNode": "SWDa3Su3VS815WQbvvNsa",
+			"fromSide": "right",
+			"toNode": "eYWcI8twTNUC-JftUuu_w",
+			"toSide": "right",
+			"color": "2",
+			"label": "relacionado"
+		},
+		{
+			"id": "extra-152",
+			"toEnd": "arrow",
+			"fromNode": "XssTCh9XVb6-4lVwP8bv3",
+			"fromSide": "right",
+			"toNode": "H5QzYplny0UWmnTuKJriJ",
+			"toSide": "right",
+			"color": "2",
+			"label": "relacionado"
+		},
+		{
+			"id": "extra-153",
+			"toEnd": "arrow",
+			"fromNode": "KbudsXFeMu72RCblJ8SIe",
+			"fromSide": "right",
+			"toNode": "FQnIGAAPTYfsKVD1yrxBK",
+			"toSide": "right",
+			"color": "2",
+			"label": "relacionado"
+		}
+	]
+}

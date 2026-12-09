@@ -1,0 +1,2940 @@
+{
+	"nodes": [
+		{
+			"id": "grupo-01",
+			"type": "group",
+			"label": "1. Introduction",
+			"x": 420,
+			"y": -40,
+			"width": 1160,
+			"height": 2032
+		},
+		{
+			"id": "grupo-02",
+			"type": "group",
+			"label": "2. Cloud Models",
+			"x": 420,
+			"y": 2152,
+			"width": 1570,
+			"height": 1720
+		},
+		{
+			"id": "grupo-03",
+			"type": "group",
+			"label": "3. Cloud Infrastructure",
+			"x": 420,
+			"y": 4032,
+			"width": 1160,
+			"height": 1616
+		},
+		{
+			"id": "grupo-04",
+			"type": "group",
+			"label": "4. Cloud Networking",
+			"x": 420,
+			"y": 5808,
+			"width": 1160,
+			"height": 1176
+		},
+		{
+			"id": "grupo-05",
+			"type": "group",
+			"label": "5. Cloud Storage",
+			"x": 420,
+			"y": 7144,
+			"width": 1160,
+			"height": 784
+		},
+		{
+			"id": "grupo-06",
+			"type": "group",
+			"label": "6. Cloud-Native Paradigms",
+			"x": 420,
+			"y": 8088,
+			"width": 1160,
+			"height": 992
+		},
+		{
+			"id": "grupo-07",
+			"type": "group",
+			"label": "7. DevOps & Automation",
+			"x": 420,
+			"y": 9240,
+			"width": 1510,
+			"height": 992
+		},
+		{
+			"id": "grupo-08",
+			"type": "group",
+			"label": "8. Security & Identity",
+			"x": 420,
+			"y": 10392,
+			"width": 1160,
+			"height": 784
+		},
+		{
+			"id": "grupo-09",
+			"type": "group",
+			"label": "9. Cost Management",
+			"x": 420,
+			"y": 11336,
+			"width": 1160,
+			"height": 368
+		},
+		{
+			"id": "titulo",
+			"type": "text",
+			"text": "# Cloud Computing\n\nStep-by-Step Guide to becoming a Cloud Computing expert.",
+			"x": 0,
+			"y": -460,
+			"width": 300,
+			"height": 260,
+			"color": "1"
+		},
+		{
+			"id": "procedencia",
+			"type": "file",
+			"file": "raw/roadmap-sh/cloud-computing/_procedencia.md",
+			"width": 420,
+			"x": 380,
+			"y": -460,
+			"height": 260
+		},
+		{
+			"id": "leyenda",
+			"type": "text",
+			"width": 480,
+			"text": "### Leyenda\n\n- Amarillo intenso: *topic* · amarillo claro: *subtopic* (cada tarjeta es su nota)\n- Negrita sin color: agrupador o etiqueta de roadmap.sh (sin nota propia)\n- *Notas en raw/ sin nodo en el roadmap actual*: nota de la carpeta cuyo id ya no está en roadmap.sh\n- Morado: enlace a otro roadmap · flechas grises: ruta de etapas\n- Naranja *relacionado*: añadido, no está en roadmap.sh",
+			"x": 840,
+			"y": -460,
+			"height": 260
+		},
+		{
+			"id": "relacionados",
+			"type": "text",
+			"width": 360,
+			"color": "#4136D6",
+			"text": "**Related Roadmaps**\n\n- [Network Engineer](https://roadmap.sh/network-engineer)\n- [DevOps Roadmap](https://roadmap.sh/devops)\n- [Terraform Roadmap](https://roadmap.sh/terraform)\n- [Docker Roadmap](https://roadmap.sh/docker)\n- [Kubernetes Roadmap](https://roadmap.sh/kubernetes)",
+			"x": 1360,
+			"y": -460,
+			"height": 260
+		},
+		{
+			"id": "etapa-01",
+			"type": "text",
+			"text": "## 1. Introduction",
+			"x": 0,
+			"y": 0,
+			"width": 300,
+			"height": 110,
+			"color": "6"
+		},
+		{
+			"id": "CmpV2Rroh7rgqfc2lRTyL",
+			"type": "file",
+			"file": "raw/roadmap-sh/cloud-computing/introduction@CmpV2Rroh7rgqfc2lRTyL.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 936,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etiqueta-001",
+			"type": "text",
+			"text": "**Pre-requisites**",
+			"x": 870,
+			"y": 272,
+			"width": 260,
+			"height": 56
+		},
+		{
+			"id": "xCgNhwbS_ELxEyRHD1enO",
+			"type": "file",
+			"file": "raw/roadmap-sh/cloud-computing/python@xCgNhwbS_ELxEyRHD1enO.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 0,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "sre_s0dvpOP0DTM66a3hu",
+			"type": "file",
+			"file": "raw/roadmap-sh/cloud-computing/linux@sre_s0dvpOP0DTM66a3hu.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 104,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "uxm_BIAyhfFmcE94k9i9J",
+			"type": "file",
+			"file": "raw/roadmap-sh/cloud-computing/shell--bash@uxm_BIAyhfFmcE94k9i9J.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 208,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "kvNIi3aY5rn69_hYkDyUK",
+			"type": "file",
+			"file": "raw/roadmap-sh/cloud-computing/version-control@kvNIi3aY5rn69_hYkDyUK.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 312,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "8y280d5BPXrDZwtsHZCaX",
+			"type": "file",
+			"file": "raw/roadmap-sh/cloud-computing/networking-basics@8y280d5BPXrDZwtsHZCaX.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 416,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "tENGACXKSKVPmZy9a3D2z",
+			"type": "file",
+			"file": "raw/roadmap-sh/cloud-computing/cybersecurity-basics@tENGACXKSKVPmZy9a3D2z.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 520,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etiqueta-009",
+			"type": "text",
+			"text": "**Basic Terminology**",
+			"x": 870,
+			"y": 1260,
+			"width": 260,
+			"height": 56
+		},
+		{
+			"id": "tfwWrcTGOEb-VWN523N6v",
+			"type": "file",
+			"file": "raw/roadmap-sh/cloud-computing/distributed-systems@tfwWrcTGOEb-VWN523N6v.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 624,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "h9BCI9D062c6TXWO3jZRU",
+			"type": "file",
+			"file": "raw/roadmap-sh/cloud-computing/cloud-vs-on-premises@h9BCI9D062c6TXWO3jZRU.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 728,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "Gt-f9Sa0RxHI-GbU8g7NH",
+			"type": "file",
+			"file": "raw/roadmap-sh/cloud-computing/region-availability-zone@Gt-f9Sa0RxHI-GbU8g7NH.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 832,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "jvuiicfmxaRpZW_ZOS2jH",
+			"type": "file",
+			"file": "raw/roadmap-sh/cloud-computing/instance@jvuiicfmxaRpZW_ZOS2jH.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 936,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "rGvAbV42VkmhN3Z_X0lEc",
+			"type": "file",
+			"file": "raw/roadmap-sh/cloud-computing/cluster@rGvAbV42VkmhN3Z_X0lEc.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 1040,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "M0Py2aGC7Mrka86tq7Lfb",
+			"type": "file",
+			"file": "raw/roadmap-sh/cloud-computing/workload@M0Py2aGC7Mrka86tq7Lfb.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 1144,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "9xD14Zy5lV6DZMlvz-Ijo",
+			"type": "file",
+			"file": "raw/roadmap-sh/cloud-computing/multi-tenancy@9xD14Zy5lV6DZMlvz-Ijo.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 1248,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "L19SMhSUxAduv8xs5j9Mm",
+			"type": "file",
+			"file": "raw/roadmap-sh/cloud-computing/elasticity@L19SMhSUxAduv8xs5j9Mm.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 1352,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "7fzvnLgJK4KC77Xf5M24c",
+			"type": "file",
+			"file": "raw/roadmap-sh/cloud-computing/scalability@7fzvnLgJK4KC77Xf5M24c.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 1456,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "_Tq4N_A7ds7u0wWzK6hoz",
+			"type": "file",
+			"file": "raw/roadmap-sh/cloud-computing/provisioning@_Tq4N_A7ds7u0wWzK6hoz.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 1560,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "YcSsXeZxpoDlV83vGcYXu",
+			"type": "file",
+			"file": "raw/roadmap-sh/cloud-computing/latency--throughput@YcSsXeZxpoDlV83vGcYXu.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 1664,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "k8RPB21gJRticdeWN_U4F",
+			"type": "file",
+			"file": "raw/roadmap-sh/cloud-computing/endpoint@k8RPB21gJRticdeWN_U4F.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 1768,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "ZSUdk8DU6-4f3RszN-bvx",
+			"type": "file",
+			"file": "raw/roadmap-sh/cloud-computing/sla@ZSUdk8DU6-4f3RszN-bvx.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 1872,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etapa-02",
+			"type": "text",
+			"text": "## 2. Cloud Models",
+			"x": 0,
+			"y": 2192,
+			"width": 300,
+			"height": 110,
+			"color": "6"
+		},
+		{
+			"id": "etiqueta-025",
+			"type": "text",
+			"text": "**Cloud Models**",
+			"x": 460,
+			"y": 2984,
+			"width": 260,
+			"height": 56
+		},
+		{
+			"id": "vUkTAHtC646jCzCWLURcx",
+			"type": "file",
+			"file": "raw/roadmap-sh/cloud-computing/cloud-deployment-models@vUkTAHtC646jCzCWLURcx.md",
+			"color": "#FDFF00",
+			"x": 810,
+			"y": 2348,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "PJ9UmcON8LX42-WIO-2_2",
+			"type": "file",
+			"file": "raw/roadmap-sh/cloud-computing/public-cloud@PJ9UmcON8LX42-WIO-2_2.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 2192,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "xDffQ2SRjviebdg53wEPL",
+			"type": "file",
+			"file": "raw/roadmap-sh/cloud-computing/private-cloud@xDffQ2SRjviebdg53wEPL.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 2296,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "IclOoslRbKjy6zZ0jqTh3",
+			"type": "file",
+			"file": "raw/roadmap-sh/cloud-computing/hybrid-cloud@IclOoslRbKjy6zZ0jqTh3.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 2400,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "ZNYIAFU40oZ-fnB2zvy8X",
+			"type": "file",
+			"file": "raw/roadmap-sh/cloud-computing/multi-cloud@ZNYIAFU40oZ-fnB2zvy8X.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 2504,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "zs0QY4OjZXl8Q-fVBgcIc",
+			"type": "file",
+			"file": "raw/roadmap-sh/cloud-computing/cloud-service-models@zs0QY4OjZXl8Q-fVBgcIc.md",
+			"color": "#FDFF00",
+			"x": 810,
+			"y": 2816,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "hc4MoEOryNA-W0Yfz3DD9",
+			"type": "file",
+			"file": "raw/roadmap-sh/cloud-computing/saas@hc4MoEOryNA-W0Yfz3DD9.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 2608,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "jJd0ed5hW_z-j3dSUdWVZ",
+			"type": "file",
+			"file": "raw/roadmap-sh/cloud-computing/daas@jJd0ed5hW_z-j3dSUdWVZ.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 2712,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "R9OG8gvuGBMXi-Dkt58uL",
+			"type": "file",
+			"file": "raw/roadmap-sh/cloud-computing/iaas@R9OG8gvuGBMXi-Dkt58uL.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 2816,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "9lhFMRCpD8xv5gsYoIciT",
+			"type": "file",
+			"file": "raw/roadmap-sh/cloud-computing/paas@9lhFMRCpD8xv5gsYoIciT.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 2920,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "8yMuf0G_0R21XJOjufwcB",
+			"type": "file",
+			"file": "raw/roadmap-sh/cloud-computing/faas@8yMuf0G_0R21XJOjufwcB.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 3024,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "z0cO65gXaZFPmvNY2MeeO",
+			"type": "file",
+			"file": "raw/roadmap-sh/cloud-computing/provider-landscape@z0cO65gXaZFPmvNY2MeeO.md",
+			"color": "#FDFF00",
+			"x": 810,
+			"y": 3440,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "NGDa1J5qSObdBhEr16xJQ",
+			"type": "file",
+			"file": "raw/roadmap-sh/cloud-computing/hyperscalers@NGDa1J5qSObdBhEr16xJQ.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 3232,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "sgvJHF88U8-J-pIvPvhZQ",
+			"type": "file",
+			"file": "raw/roadmap-sh/cloud-computing/aws@sgvJHF88U8-J-pIvPvhZQ.md",
+			"color": "#FFE599",
+			"x": 1630,
+			"y": 3128,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "C-VDFWbrIx4Rmv4u4-ZVm",
+			"type": "file",
+			"file": "raw/roadmap-sh/cloud-computing/gcp@C-VDFWbrIx4Rmv4u4-ZVm.md",
+			"color": "#FFE599",
+			"x": 1630,
+			"y": 3232,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "54FZABfiiluudsw8dU2qj",
+			"type": "file",
+			"file": "raw/roadmap-sh/cloud-computing/azure@54FZABfiiluudsw8dU2qj.md",
+			"color": "#FFE599",
+			"x": 1630,
+			"y": 3336,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "lg-3HxQvY6AkoHvNtrCIq",
+			"type": "file",
+			"file": "raw/roadmap-sh/cloud-computing/regional-cloud@lg-3HxQvY6AkoHvNtrCIq.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 3440,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "VW0HHHlI29BdosxtSGGKH",
+			"type": "file",
+			"file": "raw/roadmap-sh/cloud-computing/developer-focused@VW0HHHlI29BdosxtSGGKH.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 3544,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "oty9N2o89-RpLNKyWi4k0",
+			"type": "file",
+			"file": "raw/roadmap-sh/cloud-computing/managed-kubernetes@oty9N2o89-RpLNKyWi4k0.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 3648,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "OlcReqFvoZ7x0qpxclNbc",
+			"type": "file",
+			"file": "raw/roadmap-sh/cloud-computing/provider-lock-in@OlcReqFvoZ7x0qpxclNbc.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 3752,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etapa-03",
+			"type": "text",
+			"text": "## 3. Cloud Infrastructure",
+			"x": 0,
+			"y": 4072,
+			"width": 300,
+			"height": 110,
+			"color": "6"
+		},
+		{
+			"id": "etiqueta-047",
+			"type": "text",
+			"text": "**Cloud Infrastructure**",
+			"x": 460,
+			"y": 4812,
+			"width": 260,
+			"height": 56
+		},
+		{
+			"id": "mzzInqS9ezMmvcGxy8J3v",
+			"type": "file",
+			"file": "raw/roadmap-sh/cloud-computing/data-centers@mzzInqS9ezMmvcGxy8J3v.md",
+			"color": "#FDFF00",
+			"x": 810,
+			"y": 4280,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "ePXTBUCFKWMC2xStg4QHF",
+			"type": "file",
+			"file": "raw/roadmap-sh/cloud-computing/network-topology@ePXTBUCFKWMC2xStg4QHF.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 4072,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "gIza15GnIgZo3bHc-VHjb",
+			"type": "file",
+			"file": "raw/roadmap-sh/cloud-computing/upstream-connectivity@gIza15GnIgZo3bHc-VHjb.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 4176,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "70_wTkH5n3H3xZvlDAdAR",
+			"type": "file",
+			"file": "raw/roadmap-sh/cloud-computing/racks-pods--aisles@70_wTkH5n3H3xZvlDAdAR.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 4280,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "M1DAJcrU9NLo45pMv2wyy",
+			"type": "file",
+			"file": "raw/roadmap-sh/cloud-computing/power--cooling@M1DAJcrU9NLo45pMv2wyy.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 4384,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "U3SOP9hNy9i2ERJZu2_iJ",
+			"type": "file",
+			"file": "raw/roadmap-sh/cloud-computing/lights-out-operations@U3SOP9hNy9i2ERJZu2_iJ.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 4488,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "O5hz-hI_7DiQ72KPJgD0r",
+			"type": "file",
+			"file": "raw/roadmap-sh/cloud-computing/virtual-machines@O5hz-hI_7DiQ72KPJgD0r.md",
+			"color": "#FDFF00",
+			"x": 810,
+			"y": 4644,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "2WrbFJYVhDNYBVw9VBdzk",
+			"type": "file",
+			"file": "raw/roadmap-sh/cloud-computing/hypervisors@2WrbFJYVhDNYBVw9VBdzk.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 4592,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "6HyyXlNIXIwolZr1GTxBW",
+			"type": "file",
+			"file": "raw/roadmap-sh/cloud-computing/vm-migration-live-migration@6HyyXlNIXIwolZr1GTxBW.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 4696,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "50vqMpkllyAh--lCZtC6K",
+			"type": "file",
+			"file": "raw/roadmap-sh/cloud-computing/containers@50vqMpkllyAh--lCZtC6K.md",
+			"color": "#FDFF00",
+			"x": 810,
+			"y": 4852,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "y4cGmBercrAh04iQW_JrN",
+			"type": "file",
+			"file": "raw/roadmap-sh/cloud-computing/docker@y4cGmBercrAh04iQW_JrN.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 4800,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "nKOss-TkhAcH7rMwLVJ1u",
+			"type": "file",
+			"file": "raw/roadmap-sh/cloud-computing/vms-vs-containers@nKOss-TkhAcH7rMwLVJ1u.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 4904,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "OzumOmHT24rSFPT2BkZ5e",
+			"type": "file",
+			"file": "raw/roadmap-sh/cloud-computing/databases@OzumOmHT24rSFPT2BkZ5e.md",
+			"color": "#FDFF00",
+			"x": 810,
+			"y": 5060,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "KJa5CodbjfKEPZPad_aVH",
+			"type": "file",
+			"file": "raw/roadmap-sh/cloud-computing/managed-relational-dbs@KJa5CodbjfKEPZPad_aVH.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 5008,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "0SHKWbY18cJehL8OOsQbb",
+			"type": "file",
+			"file": "raw/roadmap-sh/cloud-computing/nosql-databases@0SHKWbY18cJehL8OOsQbb.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 5112,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "H2HIcZ82D26Zk5jmeo7cj",
+			"type": "file",
+			"file": "raw/roadmap-sh/cloud-computing/instance-types@H2HIcZ82D26Zk5jmeo7cj.md",
+			"color": "#FDFF00",
+			"x": 810,
+			"y": 5268,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "wz1_dxRMcya5qArNCQIXy",
+			"type": "file",
+			"file": "raw/roadmap-sh/cloud-computing/virtual-machine-instances@wz1_dxRMcya5qArNCQIXy.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 5216,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "cJ1LV6oDoABd2L1dtDpoB",
+			"type": "file",
+			"file": "raw/roadmap-sh/cloud-computing/bare-metal-cloud@cJ1LV6oDoABd2L1dtDpoB.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 5320,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "kNq5sRZ4wX4sy2pq04pyg",
+			"type": "file",
+			"file": "raw/roadmap-sh/cloud-computing/scaling@kNq5sRZ4wX4sy2pq04pyg.md",
+			"color": "#FDFF00",
+			"x": 810,
+			"y": 5476,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "d5bjMIQSsB2UlYE55oeMz",
+			"type": "file",
+			"file": "raw/roadmap-sh/cloud-computing/auto-scaling@d5bjMIQSsB2UlYE55oeMz.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 5424,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "Xyx9wrhKEMMf7iyG-ElxX",
+			"type": "file",
+			"file": "raw/roadmap-sh/cloud-computing/spot--reserved-instances@Xyx9wrhKEMMf7iyG-ElxX.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 5528,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etapa-04",
+			"type": "text",
+			"text": "## 4. Cloud Networking",
+			"x": 0,
+			"y": 5848,
+			"width": 300,
+			"height": 110,
+			"color": "6"
+		},
+		{
+			"id": "etiqueta-070",
+			"type": "text",
+			"text": "**Cloud Networking**",
+			"x": 460,
+			"y": 6368,
+			"width": 260,
+			"height": 56
+		},
+		{
+			"id": "Yim9sxfbsQBiM6HTB3xaW",
+			"type": "file",
+			"file": "raw/roadmap-sh/cloud-computing/core-networking@Yim9sxfbsQBiM6HTB3xaW.md",
+			"color": "#FDFF00",
+			"x": 810,
+			"y": 6148,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "Q4Ttb6uMZr35fVj7Bubqe",
+			"type": "file",
+			"file": "raw/roadmap-sh/cloud-computing/virtual-private-cloud@Q4Ttb6uMZr35fVj7Bubqe.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 5848,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "OAEFYuE5sD3U47Kiex4Bo",
+			"type": "file",
+			"file": "raw/roadmap-sh/cloud-computing/subnets--routing@OAEFYuE5sD3U47Kiex4Bo.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 5952,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "ag58krahDzkHzCZzBdxp-",
+			"type": "file",
+			"file": "raw/roadmap-sh/cloud-computing/nat--ip-management@ag58krahDzkHzCZzBdxp-.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 6056,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "ztCFSoR4a5qQiGrHyoroM",
+			"type": "file",
+			"file": "raw/roadmap-sh/cloud-computing/vlans--vxlan@ztCFSoR4a5qQiGrHyoroM.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 6160,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "mHqFe6Avcnb--U3t4hhdR",
+			"type": "file",
+			"file": "raw/roadmap-sh/cloud-computing/sdn@mHqFe6Avcnb--U3t4hhdR.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 6264,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "jLeK4ZrgzX2mrIVg-g-bV",
+			"type": "file",
+			"file": "raw/roadmap-sh/cloud-computing/vpn--direct-connect@jLeK4ZrgzX2mrIVg-g-bV.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 6368,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "enlace-077",
+			"type": "text",
+			"text": "↗ [Network Engineering](https://roadmap.sh/network-engineer)",
+			"color": "#4136D6",
+			"x": 1220,
+			"y": 6472,
+			"width": 260,
+			"height": 56
+		},
+		{
+			"id": "L2p-V7Q42tIkOumwvU4gn",
+			"type": "file",
+			"file": "raw/roadmap-sh/cloud-computing/traffic-management@L2p-V7Q42tIkOumwvU4gn.md",
+			"color": "#FDFF00",
+			"x": 810,
+			"y": 6708,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "6MDgQ61_A4HbS9Kv5BXnX",
+			"type": "file",
+			"file": "raw/roadmap-sh/cloud-computing/dns-in-the-cloud@6MDgQ61_A4HbS9Kv5BXnX.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 6552,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "YXpKsHX1YX40NlezjO6Ut",
+			"type": "file",
+			"file": "raw/roadmap-sh/cloud-computing/load-balancers@YXpKsHX1YX40NlezjO6Ut.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 6656,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "sAt-dQwgeATknlYeDIwxG",
+			"type": "file",
+			"file": "raw/roadmap-sh/cloud-computing/firewalls--security-groups@sAt-dQwgeATknlYeDIwxG.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 6760,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "F3tQ6Rjx5K6fjuzaBRIRA",
+			"type": "file",
+			"file": "raw/roadmap-sh/cloud-computing/cdn--edge-caching@F3tQ6Rjx5K6fjuzaBRIRA.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 6864,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etapa-05",
+			"type": "text",
+			"text": "## 5. Cloud Storage",
+			"x": 0,
+			"y": 7184,
+			"width": 300,
+			"height": 110,
+			"color": "6"
+		},
+		{
+			"id": "etiqueta-086",
+			"type": "text",
+			"text": "**Cloud Storage**",
+			"x": 460,
+			"y": 7508,
+			"width": 260,
+			"height": 56
+		},
+		{
+			"id": "oNH7G9hOzIXogUZjWL8L3",
+			"type": "file",
+			"file": "raw/roadmap-sh/cloud-computing/storage-types@oNH7G9hOzIXogUZjWL8L3.md",
+			"color": "#FDFF00",
+			"x": 810,
+			"y": 7340,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "bDJ2MVYcv3AcPcmclnDbA",
+			"type": "file",
+			"file": "raw/roadmap-sh/cloud-computing/object-storage@bDJ2MVYcv3AcPcmclnDbA.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 7184,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "KrjIsi9FMlSY7V7usJeWN",
+			"type": "file",
+			"file": "raw/roadmap-sh/cloud-computing/block-storage@KrjIsi9FMlSY7V7usJeWN.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 7288,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "ee9YyghfSXFtl_bcklqEE",
+			"type": "file",
+			"file": "raw/roadmap-sh/cloud-computing/file-storage@ee9YyghfSXFtl_bcklqEE.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 7392,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "n6f1pgFXvNzJ9gTedUj0m",
+			"type": "file",
+			"file": "raw/roadmap-sh/cloud-computing/nas-and-san@n6f1pgFXvNzJ9gTedUj0m.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 7496,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "C-r7zManuk-uDZxAs4EaY",
+			"type": "file",
+			"file": "raw/roadmap-sh/cloud-computing/data-lifecycle@C-r7zManuk-uDZxAs4EaY.md",
+			"color": "#FDFF00",
+			"x": 810,
+			"y": 7704,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "Jgyc7dy8SHuVWGtFjQl7n",
+			"type": "file",
+			"file": "raw/roadmap-sh/cloud-computing/storage-classes--tiering@Jgyc7dy8SHuVWGtFjQl7n.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 7600,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "nLIyyX91uVY_h6Oj8JKfk",
+			"type": "file",
+			"file": "raw/roadmap-sh/cloud-computing/data-archiving@nLIyyX91uVY_h6Oj8JKfk.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 7704,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "hs37Ky-3menrSIncCrRfL",
+			"type": "file",
+			"file": "raw/roadmap-sh/cloud-computing/retention--compliance@hs37Ky-3menrSIncCrRfL.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 7808,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etapa-06",
+			"type": "text",
+			"text": "## 6. Cloud-Native Paradigms",
+			"x": 0,
+			"y": 8128,
+			"width": 300,
+			"height": 110,
+			"color": "6"
+		},
+		{
+			"id": "etiqueta-097",
+			"type": "text",
+			"text": "**Cloud-Native Paradigms**",
+			"x": 460,
+			"y": 8556,
+			"width": 260,
+			"height": 56
+		},
+		{
+			"id": "gOmuHHTiPL1Aa4nB8wKo1",
+			"type": "file",
+			"file": "raw/roadmap-sh/cloud-computing/serverless-computing@gOmuHHTiPL1Aa4nB8wKo1.md",
+			"color": "#FDFF00",
+			"x": 810,
+			"y": 8284,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "43Y2oyfiMiXyU8NVWhtC9",
+			"type": "file",
+			"file": "raw/roadmap-sh/cloud-computing/stateless-functions@43Y2oyfiMiXyU8NVWhtC9.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 8128,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "jiZ3oucNAmedmDx1lVbhi",
+			"type": "file",
+			"file": "raw/roadmap-sh/cloud-computing/event-driven-architecture@jiZ3oucNAmedmDx1lVbhi.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 8232,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "_T1Q7hCgTL6MBTr8UnkiA",
+			"type": "file",
+			"file": "raw/roadmap-sh/cloud-computing/serverless-platforms@_T1Q7hCgTL6MBTr8UnkiA.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 8336,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "3ulfrXL4OM-6ynF0EzClY",
+			"type": "file",
+			"file": "raw/roadmap-sh/cloud-computing/trade-offs-of-serverless@3ulfrXL4OM-6ynF0EzClY.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 8440,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "s7bsoR_uzOhMtKmjh9wmd",
+			"type": "file",
+			"file": "raw/roadmap-sh/cloud-computing/microservices@s7bsoR_uzOhMtKmjh9wmd.md",
+			"color": "#FDFF00",
+			"x": 810,
+			"y": 8648,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "nhc40UHb4Vh8L82JZaGS9",
+			"type": "file",
+			"file": "raw/roadmap-sh/cloud-computing/monolithic-vs-microservices@nhc40UHb4Vh8L82JZaGS9.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 8544,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "pMKt_JfhRyvWidIF1I-VZ",
+			"type": "file",
+			"file": "raw/roadmap-sh/cloud-computing/microservices-communication@pMKt_JfhRyvWidIF1I-VZ.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 8648,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "knI6CzqoCqo2nwUQDO8aO",
+			"type": "file",
+			"file": "raw/roadmap-sh/cloud-computing/service-mesh@knI6CzqoCqo2nwUQDO8aO.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 8752,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "N_7Yz27r81GSjPjCYGP8o",
+			"type": "file",
+			"file": "raw/roadmap-sh/cloud-computing/edge-computing@N_7Yz27r81GSjPjCYGP8o.md",
+			"color": "#FDFF00",
+			"x": 810,
+			"y": 8856,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "GR1iKhAx2w6uhGLnKj5qY",
+			"type": "file",
+			"file": "raw/roadmap-sh/cloud-computing/edge-vs-cloud@GR1iKhAx2w6uhGLnKj5qY.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 8856,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "I5gzEcUkupIptVi2Vr8Wb",
+			"type": "file",
+			"file": "raw/roadmap-sh/cloud-computing/aiml-services@I5gzEcUkupIptVi2Vr8Wb.md",
+			"color": "#FDFF00",
+			"x": 810,
+			"y": 8960,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etapa-07",
+			"type": "text",
+			"text": "## 7. DevOps & Automation",
+			"x": 0,
+			"y": 9280,
+			"width": 300,
+			"height": 110,
+			"color": "6"
+		},
+		{
+			"id": "etiqueta-111",
+			"type": "text",
+			"text": "**DevOps & Automation**",
+			"x": 460,
+			"y": 9708,
+			"width": 260,
+			"height": 56
+		},
+		{
+			"id": "GVNifuoultxXmOyoY3Ecr",
+			"type": "file",
+			"file": "raw/roadmap-sh/cloud-computing/infrastructure-as-code@GVNifuoultxXmOyoY3Ecr.md",
+			"color": "#FDFF00",
+			"x": 810,
+			"y": 9384,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "BaaSRLtKgCAOBtfnKdQhZ",
+			"type": "file",
+			"file": "raw/roadmap-sh/cloud-computing/terraform@BaaSRLtKgCAOBtfnKdQhZ.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 9280,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "jUUG_326hAgM8iB5EZPiD",
+			"type": "file",
+			"file": "raw/roadmap-sh/cloud-computing/configuration-management@jUUG_326hAgM8iB5EZPiD.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 9384,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "WJGbntOf6pwit7EfXKrdl",
+			"type": "file",
+			"file": "raw/roadmap-sh/cloud-computing/levels-of-automation@WJGbntOf6pwit7EfXKrdl.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 9488,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "juArOFm1mI8tq_t0wFyAQ",
+			"type": "file",
+			"file": "raw/roadmap-sh/cloud-computing/container-orchestration@juArOFm1mI8tq_t0wFyAQ.md",
+			"color": "#FDFF00",
+			"x": 810,
+			"y": 9696,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "oDtWOXJmuvQAGAcKJTYCa",
+			"type": "file",
+			"file": "raw/roadmap-sh/cloud-computing/kubernetes@oDtWOXJmuvQAGAcKJTYCa.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 9592,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "0qK3AmOfaRpIb0Tb7H0Mi",
+			"type": "file",
+			"file": "raw/roadmap-sh/cloud-computing/gitops@0qK3AmOfaRpIb0Tb7H0Mi.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 9696,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etiqueta-118",
+			"type": "text",
+			"text": "**Notas en raw/ sin nodo en el roadmap actual**",
+			"x": 1220,
+			"y": 9812,
+			"width": 260,
+			"height": 56
+		},
+		{
+			"id": "LBm5WZWdvXc_kNaeEDlX0",
+			"type": "file",
+			"file": "raw/roadmap-sh/cloud-computing/control-loops--controllers@LBm5WZWdvXc_kNaeEDlX0.md",
+			"color": "#FFE599",
+			"x": 1570,
+			"y": 9800,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "9c1KBNkFO7J7MdkFHXqQo",
+			"type": "file",
+			"file": "raw/roadmap-sh/cloud-computing/cicd@9c1KBNkFO7J7MdkFHXqQo.md",
+			"color": "#FDFF00",
+			"x": 810,
+			"y": 10008,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "ekEXVpRbd5ZeqYWMOtbFe",
+			"type": "file",
+			"file": "raw/roadmap-sh/cloud-computing/cicd-pipelines@ekEXVpRbd5ZeqYWMOtbFe.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 9904,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "85DzmItKOUyxLA3uhyzik",
+			"type": "file",
+			"file": "raw/roadmap-sh/cloud-computing/artifact-registries@85DzmItKOUyxLA3uhyzik.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 10008,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "h92mw_ciIss4630qmgrMP",
+			"type": "file",
+			"file": "raw/roadmap-sh/cloud-computing/deployment-strategies@h92mw_ciIss4630qmgrMP.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 10112,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etapa-08",
+			"type": "text",
+			"text": "## 8. Security & Identity",
+			"x": 0,
+			"y": 10432,
+			"width": 300,
+			"height": 110,
+			"color": "6"
+		},
+		{
+			"id": "etiqueta-127",
+			"type": "text",
+			"text": "**Security & Identity**",
+			"x": 460,
+			"y": 10756,
+			"width": 260,
+			"height": 56
+		},
+		{
+			"id": "rWv-Mw5kWRqIi6ZwYBT2Z",
+			"type": "file",
+			"file": "raw/roadmap-sh/cloud-computing/access-control@rWv-Mw5kWRqIi6ZwYBT2Z.md",
+			"color": "#FDFF00",
+			"x": 810,
+			"y": 10536,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "3ZKQcTJUB53ATRMoRyc2E",
+			"type": "file",
+			"file": "raw/roadmap-sh/cloud-computing/shared-responsibility-model@3ZKQcTJUB53ATRMoRyc2E.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 10432,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "Rnfs1EerXfgEu3suK6U7N",
+			"type": "file",
+			"file": "raw/roadmap-sh/cloud-computing/iam@Rnfs1EerXfgEu3suK6U7N.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 10536,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "D46EfZbDhtrHh4K5RMf0D",
+			"type": "file",
+			"file": "raw/roadmap-sh/cloud-computing/rbac@D46EfZbDhtrHh4K5RMf0D.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 10640,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "dYpy5_RlgNu4W0FloppGi",
+			"type": "file",
+			"file": "raw/roadmap-sh/cloud-computing/data-protection@dYpy5_RlgNu4W0FloppGi.md",
+			"color": "#FDFF00",
+			"x": 810,
+			"y": 10900,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "O_HEtoFuv7NOgAbtGvFIC",
+			"type": "file",
+			"file": "raw/roadmap-sh/cloud-computing/zero-trust@O_HEtoFuv7NOgAbtGvFIC.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 10744,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "EalIN2w9Lc_gc0Du3VrUk",
+			"type": "file",
+			"file": "raw/roadmap-sh/cloud-computing/encryption@EalIN2w9Lc_gc0Du3VrUk.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 10848,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "zmo3ivQDSowBsMhQqfyfT",
+			"type": "file",
+			"file": "raw/roadmap-sh/cloud-computing/secrets-management@zmo3ivQDSowBsMhQqfyfT.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 10952,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "8yGuA_WI87w6m2mIxy91L",
+			"type": "file",
+			"file": "raw/roadmap-sh/cloud-computing/privacy--compliance@8yGuA_WI87w6m2mIxy91L.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 11056,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etapa-09",
+			"type": "text",
+			"text": "## 9. Cost Management",
+			"x": 0,
+			"y": 11376,
+			"width": 300,
+			"height": 110,
+			"color": "6"
+		},
+		{
+			"id": "etiqueta-138",
+			"type": "text",
+			"text": "**Cost Management**",
+			"x": 460,
+			"y": 11492,
+			"width": 260,
+			"height": 56
+		},
+		{
+			"id": "E34s66Q4f9rTVdvbb_2aA",
+			"type": "file",
+			"file": "raw/roadmap-sh/cloud-computing/pricing-models@E34s66Q4f9rTVdvbb_2aA.md",
+			"color": "#FDFF00",
+			"x": 810,
+			"y": 11480,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "H9ZovkWKkLf1CKXqSx4Jv",
+			"type": "file",
+			"file": "raw/roadmap-sh/cloud-computing/cost-monitoring-and-budgets@H9ZovkWKkLf1CKXqSx4Jv.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 11376,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "7HiuJo5rh7Nwa5GaDqGOh",
+			"type": "file",
+			"file": "raw/roadmap-sh/cloud-computing/resource-optimization@7HiuJo5rh7Nwa5GaDqGOh.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 11480,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "kvBzoEv91mQ3UENVgdrK-",
+			"type": "file",
+			"file": "raw/roadmap-sh/cloud-computing/finops@kvBzoEv91mQ3UENVgdrK-.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 11584,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "siguientes",
+			"type": "text",
+			"x": 0,
+			"y": 11904,
+			"width": 420,
+			"height": 200,
+			"color": "#4136D6",
+			"text": "**Also visit the following related roadmaps**\n\n- [Network Engineer](https://roadmap.sh/network-engineer)\n- [DevOps](https://roadmap.sh/devops)\n- [Terraform](https://roadmap.sh/terraform)\n- [Docker](https://roadmap.sh/docker)\n- [Kubernetes](https://roadmap.sh/kubernetes)"
+		}
+	],
+	"edges": [
+		{
+			"id": "e-titulo-procedencia",
+			"fromNode": "titulo",
+			"fromSide": "right",
+			"toNode": "procedencia",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-procedencia-leyenda",
+			"fromNode": "procedencia",
+			"fromSide": "right",
+			"toNode": "leyenda",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-leyenda-relacionados",
+			"fromNode": "leyenda",
+			"fromSide": "right",
+			"toNode": "relacionados",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-002",
+			"fromNode": "etiqueta-001",
+			"fromSide": "right",
+			"toNode": "xCgNhwbS_ELxEyRHD1enO",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-003",
+			"fromNode": "etiqueta-001",
+			"fromSide": "right",
+			"toNode": "sre_s0dvpOP0DTM66a3hu",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-004",
+			"fromNode": "etiqueta-001",
+			"fromSide": "right",
+			"toNode": "uxm_BIAyhfFmcE94k9i9J",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-005",
+			"fromNode": "etiqueta-001",
+			"fromSide": "right",
+			"toNode": "kvNIi3aY5rn69_hYkDyUK",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-006",
+			"fromNode": "etiqueta-001",
+			"fromSide": "right",
+			"toNode": "8y280d5BPXrDZwtsHZCaX",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-007",
+			"fromNode": "etiqueta-001",
+			"fromSide": "right",
+			"toNode": "tENGACXKSKVPmZy9a3D2z",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-008",
+			"fromNode": "CmpV2Rroh7rgqfc2lRTyL",
+			"fromSide": "right",
+			"toNode": "etiqueta-001",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-010",
+			"fromNode": "etiqueta-009",
+			"fromSide": "right",
+			"toNode": "tfwWrcTGOEb-VWN523N6v",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-011",
+			"fromNode": "etiqueta-009",
+			"fromSide": "right",
+			"toNode": "h9BCI9D062c6TXWO3jZRU",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-012",
+			"fromNode": "etiqueta-009",
+			"fromSide": "right",
+			"toNode": "Gt-f9Sa0RxHI-GbU8g7NH",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-013",
+			"fromNode": "etiqueta-009",
+			"fromSide": "right",
+			"toNode": "jvuiicfmxaRpZW_ZOS2jH",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-014",
+			"fromNode": "etiqueta-009",
+			"fromSide": "right",
+			"toNode": "rGvAbV42VkmhN3Z_X0lEc",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-015",
+			"fromNode": "etiqueta-009",
+			"fromSide": "right",
+			"toNode": "M0Py2aGC7Mrka86tq7Lfb",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-016",
+			"fromNode": "etiqueta-009",
+			"fromSide": "right",
+			"toNode": "9xD14Zy5lV6DZMlvz-Ijo",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-017",
+			"fromNode": "etiqueta-009",
+			"fromSide": "right",
+			"toNode": "L19SMhSUxAduv8xs5j9Mm",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-018",
+			"fromNode": "etiqueta-009",
+			"fromSide": "right",
+			"toNode": "7fzvnLgJK4KC77Xf5M24c",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-019",
+			"fromNode": "etiqueta-009",
+			"fromSide": "right",
+			"toNode": "_Tq4N_A7ds7u0wWzK6hoz",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-020",
+			"fromNode": "etiqueta-009",
+			"fromSide": "right",
+			"toNode": "YcSsXeZxpoDlV83vGcYXu",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-021",
+			"fromNode": "etiqueta-009",
+			"fromSide": "right",
+			"toNode": "k8RPB21gJRticdeWN_U4F",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-022",
+			"fromNode": "etiqueta-009",
+			"fromSide": "right",
+			"toNode": "ZSUdk8DU6-4f3RszN-bvx",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-023",
+			"fromNode": "CmpV2Rroh7rgqfc2lRTyL",
+			"fromSide": "right",
+			"toNode": "etiqueta-009",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-024",
+			"fromNode": "etapa-01",
+			"fromSide": "right",
+			"toNode": "CmpV2Rroh7rgqfc2lRTyL",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "ruta-01",
+			"fromNode": "titulo",
+			"fromSide": "bottom",
+			"toNode": "etapa-01",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "e-026",
+			"fromNode": "vUkTAHtC646jCzCWLURcx",
+			"fromSide": "right",
+			"toNode": "PJ9UmcON8LX42-WIO-2_2",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-027",
+			"fromNode": "vUkTAHtC646jCzCWLURcx",
+			"fromSide": "right",
+			"toNode": "xDffQ2SRjviebdg53wEPL",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-028",
+			"fromNode": "vUkTAHtC646jCzCWLURcx",
+			"fromSide": "right",
+			"toNode": "IclOoslRbKjy6zZ0jqTh3",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-029",
+			"fromNode": "vUkTAHtC646jCzCWLURcx",
+			"fromSide": "right",
+			"toNode": "ZNYIAFU40oZ-fnB2zvy8X",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-030",
+			"fromNode": "etiqueta-025",
+			"fromSide": "right",
+			"toNode": "vUkTAHtC646jCzCWLURcx",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-031",
+			"fromNode": "zs0QY4OjZXl8Q-fVBgcIc",
+			"fromSide": "right",
+			"toNode": "hc4MoEOryNA-W0Yfz3DD9",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-032",
+			"fromNode": "zs0QY4OjZXl8Q-fVBgcIc",
+			"fromSide": "right",
+			"toNode": "jJd0ed5hW_z-j3dSUdWVZ",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-033",
+			"fromNode": "zs0QY4OjZXl8Q-fVBgcIc",
+			"fromSide": "right",
+			"toNode": "R9OG8gvuGBMXi-Dkt58uL",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-034",
+			"fromNode": "zs0QY4OjZXl8Q-fVBgcIc",
+			"fromSide": "right",
+			"toNode": "9lhFMRCpD8xv5gsYoIciT",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-035",
+			"fromNode": "zs0QY4OjZXl8Q-fVBgcIc",
+			"fromSide": "right",
+			"toNode": "8yMuf0G_0R21XJOjufwcB",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-036",
+			"fromNode": "etiqueta-025",
+			"fromSide": "right",
+			"toNode": "zs0QY4OjZXl8Q-fVBgcIc",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-037",
+			"fromNode": "NGDa1J5qSObdBhEr16xJQ",
+			"fromSide": "right",
+			"toNode": "sgvJHF88U8-J-pIvPvhZQ",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-038",
+			"fromNode": "NGDa1J5qSObdBhEr16xJQ",
+			"fromSide": "right",
+			"toNode": "C-VDFWbrIx4Rmv4u4-ZVm",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-039",
+			"fromNode": "NGDa1J5qSObdBhEr16xJQ",
+			"fromSide": "right",
+			"toNode": "54FZABfiiluudsw8dU2qj",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-040",
+			"fromNode": "z0cO65gXaZFPmvNY2MeeO",
+			"fromSide": "right",
+			"toNode": "NGDa1J5qSObdBhEr16xJQ",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-041",
+			"fromNode": "z0cO65gXaZFPmvNY2MeeO",
+			"fromSide": "right",
+			"toNode": "lg-3HxQvY6AkoHvNtrCIq",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-042",
+			"fromNode": "z0cO65gXaZFPmvNY2MeeO",
+			"fromSide": "right",
+			"toNode": "VW0HHHlI29BdosxtSGGKH",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-043",
+			"fromNode": "z0cO65gXaZFPmvNY2MeeO",
+			"fromSide": "right",
+			"toNode": "oty9N2o89-RpLNKyWi4k0",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-044",
+			"fromNode": "z0cO65gXaZFPmvNY2MeeO",
+			"fromSide": "right",
+			"toNode": "OlcReqFvoZ7x0qpxclNbc",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-045",
+			"fromNode": "etiqueta-025",
+			"fromSide": "right",
+			"toNode": "z0cO65gXaZFPmvNY2MeeO",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-046",
+			"fromNode": "etapa-02",
+			"fromSide": "right",
+			"toNode": "etiqueta-025",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "ruta-02",
+			"fromNode": "etapa-01",
+			"fromSide": "bottom",
+			"toNode": "etapa-02",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "e-048",
+			"fromNode": "mzzInqS9ezMmvcGxy8J3v",
+			"fromSide": "right",
+			"toNode": "ePXTBUCFKWMC2xStg4QHF",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-049",
+			"fromNode": "mzzInqS9ezMmvcGxy8J3v",
+			"fromSide": "right",
+			"toNode": "gIza15GnIgZo3bHc-VHjb",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-050",
+			"fromNode": "mzzInqS9ezMmvcGxy8J3v",
+			"fromSide": "right",
+			"toNode": "70_wTkH5n3H3xZvlDAdAR",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-051",
+			"fromNode": "mzzInqS9ezMmvcGxy8J3v",
+			"fromSide": "right",
+			"toNode": "M1DAJcrU9NLo45pMv2wyy",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-052",
+			"fromNode": "mzzInqS9ezMmvcGxy8J3v",
+			"fromSide": "right",
+			"toNode": "U3SOP9hNy9i2ERJZu2_iJ",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-053",
+			"fromNode": "etiqueta-047",
+			"fromSide": "right",
+			"toNode": "mzzInqS9ezMmvcGxy8J3v",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-054",
+			"fromNode": "O5hz-hI_7DiQ72KPJgD0r",
+			"fromSide": "right",
+			"toNode": "2WrbFJYVhDNYBVw9VBdzk",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-055",
+			"fromNode": "O5hz-hI_7DiQ72KPJgD0r",
+			"fromSide": "right",
+			"toNode": "6HyyXlNIXIwolZr1GTxBW",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-056",
+			"fromNode": "etiqueta-047",
+			"fromSide": "right",
+			"toNode": "O5hz-hI_7DiQ72KPJgD0r",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-057",
+			"fromNode": "50vqMpkllyAh--lCZtC6K",
+			"fromSide": "right",
+			"toNode": "y4cGmBercrAh04iQW_JrN",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-058",
+			"fromNode": "50vqMpkllyAh--lCZtC6K",
+			"fromSide": "right",
+			"toNode": "nKOss-TkhAcH7rMwLVJ1u",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-059",
+			"fromNode": "etiqueta-047",
+			"fromSide": "right",
+			"toNode": "50vqMpkllyAh--lCZtC6K",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-060",
+			"fromNode": "OzumOmHT24rSFPT2BkZ5e",
+			"fromSide": "right",
+			"toNode": "KJa5CodbjfKEPZPad_aVH",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-061",
+			"fromNode": "OzumOmHT24rSFPT2BkZ5e",
+			"fromSide": "right",
+			"toNode": "0SHKWbY18cJehL8OOsQbb",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-062",
+			"fromNode": "etiqueta-047",
+			"fromSide": "right",
+			"toNode": "OzumOmHT24rSFPT2BkZ5e",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-063",
+			"fromNode": "H2HIcZ82D26Zk5jmeo7cj",
+			"fromSide": "right",
+			"toNode": "wz1_dxRMcya5qArNCQIXy",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-064",
+			"fromNode": "H2HIcZ82D26Zk5jmeo7cj",
+			"fromSide": "right",
+			"toNode": "cJ1LV6oDoABd2L1dtDpoB",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-065",
+			"fromNode": "etiqueta-047",
+			"fromSide": "right",
+			"toNode": "H2HIcZ82D26Zk5jmeo7cj",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-066",
+			"fromNode": "kNq5sRZ4wX4sy2pq04pyg",
+			"fromSide": "right",
+			"toNode": "d5bjMIQSsB2UlYE55oeMz",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-067",
+			"fromNode": "kNq5sRZ4wX4sy2pq04pyg",
+			"fromSide": "right",
+			"toNode": "Xyx9wrhKEMMf7iyG-ElxX",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-068",
+			"fromNode": "etiqueta-047",
+			"fromSide": "right",
+			"toNode": "kNq5sRZ4wX4sy2pq04pyg",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-069",
+			"fromNode": "etapa-03",
+			"fromSide": "right",
+			"toNode": "etiqueta-047",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "ruta-03",
+			"fromNode": "etapa-02",
+			"fromSide": "bottom",
+			"toNode": "etapa-03",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "e-071",
+			"fromNode": "Yim9sxfbsQBiM6HTB3xaW",
+			"fromSide": "right",
+			"toNode": "Q4Ttb6uMZr35fVj7Bubqe",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-072",
+			"fromNode": "Yim9sxfbsQBiM6HTB3xaW",
+			"fromSide": "right",
+			"toNode": "OAEFYuE5sD3U47Kiex4Bo",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-073",
+			"fromNode": "Yim9sxfbsQBiM6HTB3xaW",
+			"fromSide": "right",
+			"toNode": "ag58krahDzkHzCZzBdxp-",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-074",
+			"fromNode": "Yim9sxfbsQBiM6HTB3xaW",
+			"fromSide": "right",
+			"toNode": "ztCFSoR4a5qQiGrHyoroM",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-075",
+			"fromNode": "Yim9sxfbsQBiM6HTB3xaW",
+			"fromSide": "right",
+			"toNode": "mHqFe6Avcnb--U3t4hhdR",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-076",
+			"fromNode": "Yim9sxfbsQBiM6HTB3xaW",
+			"fromSide": "right",
+			"toNode": "jLeK4ZrgzX2mrIVg-g-bV",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-078",
+			"fromNode": "Yim9sxfbsQBiM6HTB3xaW",
+			"fromSide": "right",
+			"toNode": "enlace-077",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-079",
+			"fromNode": "etiqueta-070",
+			"fromSide": "right",
+			"toNode": "Yim9sxfbsQBiM6HTB3xaW",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-080",
+			"fromNode": "L2p-V7Q42tIkOumwvU4gn",
+			"fromSide": "right",
+			"toNode": "6MDgQ61_A4HbS9Kv5BXnX",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-081",
+			"fromNode": "L2p-V7Q42tIkOumwvU4gn",
+			"fromSide": "right",
+			"toNode": "YXpKsHX1YX40NlezjO6Ut",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-082",
+			"fromNode": "L2p-V7Q42tIkOumwvU4gn",
+			"fromSide": "right",
+			"toNode": "sAt-dQwgeATknlYeDIwxG",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-083",
+			"fromNode": "L2p-V7Q42tIkOumwvU4gn",
+			"fromSide": "right",
+			"toNode": "F3tQ6Rjx5K6fjuzaBRIRA",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-084",
+			"fromNode": "etiqueta-070",
+			"fromSide": "right",
+			"toNode": "L2p-V7Q42tIkOumwvU4gn",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-085",
+			"fromNode": "etapa-04",
+			"fromSide": "right",
+			"toNode": "etiqueta-070",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "ruta-04",
+			"fromNode": "etapa-03",
+			"fromSide": "bottom",
+			"toNode": "etapa-04",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "e-087",
+			"fromNode": "oNH7G9hOzIXogUZjWL8L3",
+			"fromSide": "right",
+			"toNode": "bDJ2MVYcv3AcPcmclnDbA",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-088",
+			"fromNode": "oNH7G9hOzIXogUZjWL8L3",
+			"fromSide": "right",
+			"toNode": "KrjIsi9FMlSY7V7usJeWN",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-089",
+			"fromNode": "oNH7G9hOzIXogUZjWL8L3",
+			"fromSide": "right",
+			"toNode": "ee9YyghfSXFtl_bcklqEE",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-090",
+			"fromNode": "oNH7G9hOzIXogUZjWL8L3",
+			"fromSide": "right",
+			"toNode": "n6f1pgFXvNzJ9gTedUj0m",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-091",
+			"fromNode": "etiqueta-086",
+			"fromSide": "right",
+			"toNode": "oNH7G9hOzIXogUZjWL8L3",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-092",
+			"fromNode": "C-r7zManuk-uDZxAs4EaY",
+			"fromSide": "right",
+			"toNode": "Jgyc7dy8SHuVWGtFjQl7n",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-093",
+			"fromNode": "C-r7zManuk-uDZxAs4EaY",
+			"fromSide": "right",
+			"toNode": "nLIyyX91uVY_h6Oj8JKfk",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-094",
+			"fromNode": "C-r7zManuk-uDZxAs4EaY",
+			"fromSide": "right",
+			"toNode": "hs37Ky-3menrSIncCrRfL",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-095",
+			"fromNode": "etiqueta-086",
+			"fromSide": "right",
+			"toNode": "C-r7zManuk-uDZxAs4EaY",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-096",
+			"fromNode": "etapa-05",
+			"fromSide": "right",
+			"toNode": "etiqueta-086",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "ruta-05",
+			"fromNode": "etapa-04",
+			"fromSide": "bottom",
+			"toNode": "etapa-05",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "e-098",
+			"fromNode": "gOmuHHTiPL1Aa4nB8wKo1",
+			"fromSide": "right",
+			"toNode": "43Y2oyfiMiXyU8NVWhtC9",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-099",
+			"fromNode": "gOmuHHTiPL1Aa4nB8wKo1",
+			"fromSide": "right",
+			"toNode": "jiZ3oucNAmedmDx1lVbhi",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-100",
+			"fromNode": "gOmuHHTiPL1Aa4nB8wKo1",
+			"fromSide": "right",
+			"toNode": "_T1Q7hCgTL6MBTr8UnkiA",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-101",
+			"fromNode": "gOmuHHTiPL1Aa4nB8wKo1",
+			"fromSide": "right",
+			"toNode": "3ulfrXL4OM-6ynF0EzClY",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-102",
+			"fromNode": "etiqueta-097",
+			"fromSide": "right",
+			"toNode": "gOmuHHTiPL1Aa4nB8wKo1",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-103",
+			"fromNode": "s7bsoR_uzOhMtKmjh9wmd",
+			"fromSide": "right",
+			"toNode": "nhc40UHb4Vh8L82JZaGS9",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-104",
+			"fromNode": "s7bsoR_uzOhMtKmjh9wmd",
+			"fromSide": "right",
+			"toNode": "pMKt_JfhRyvWidIF1I-VZ",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-105",
+			"fromNode": "s7bsoR_uzOhMtKmjh9wmd",
+			"fromSide": "right",
+			"toNode": "knI6CzqoCqo2nwUQDO8aO",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-106",
+			"fromNode": "etiqueta-097",
+			"fromSide": "right",
+			"toNode": "s7bsoR_uzOhMtKmjh9wmd",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-107",
+			"fromNode": "N_7Yz27r81GSjPjCYGP8o",
+			"fromSide": "right",
+			"toNode": "GR1iKhAx2w6uhGLnKj5qY",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-108",
+			"fromNode": "etiqueta-097",
+			"fromSide": "right",
+			"toNode": "N_7Yz27r81GSjPjCYGP8o",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-109",
+			"fromNode": "etiqueta-097",
+			"fromSide": "right",
+			"toNode": "I5gzEcUkupIptVi2Vr8Wb",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-110",
+			"fromNode": "etapa-06",
+			"fromSide": "right",
+			"toNode": "etiqueta-097",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "ruta-06",
+			"fromNode": "etapa-05",
+			"fromSide": "bottom",
+			"toNode": "etapa-06",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "e-112",
+			"fromNode": "GVNifuoultxXmOyoY3Ecr",
+			"fromSide": "right",
+			"toNode": "BaaSRLtKgCAOBtfnKdQhZ",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-113",
+			"fromNode": "GVNifuoultxXmOyoY3Ecr",
+			"fromSide": "right",
+			"toNode": "jUUG_326hAgM8iB5EZPiD",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-114",
+			"fromNode": "GVNifuoultxXmOyoY3Ecr",
+			"fromSide": "right",
+			"toNode": "WJGbntOf6pwit7EfXKrdl",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-115",
+			"fromNode": "etiqueta-111",
+			"fromSide": "right",
+			"toNode": "GVNifuoultxXmOyoY3Ecr",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-116",
+			"fromNode": "juArOFm1mI8tq_t0wFyAQ",
+			"fromSide": "right",
+			"toNode": "oDtWOXJmuvQAGAcKJTYCa",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-117",
+			"fromNode": "juArOFm1mI8tq_t0wFyAQ",
+			"fromSide": "right",
+			"toNode": "0qK3AmOfaRpIb0Tb7H0Mi",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-119",
+			"fromNode": "etiqueta-118",
+			"fromSide": "right",
+			"toNode": "LBm5WZWdvXc_kNaeEDlX0",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-120",
+			"fromNode": "juArOFm1mI8tq_t0wFyAQ",
+			"fromSide": "right",
+			"toNode": "etiqueta-118",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-121",
+			"fromNode": "etiqueta-111",
+			"fromSide": "right",
+			"toNode": "juArOFm1mI8tq_t0wFyAQ",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-122",
+			"fromNode": "9c1KBNkFO7J7MdkFHXqQo",
+			"fromSide": "right",
+			"toNode": "ekEXVpRbd5ZeqYWMOtbFe",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-123",
+			"fromNode": "9c1KBNkFO7J7MdkFHXqQo",
+			"fromSide": "right",
+			"toNode": "85DzmItKOUyxLA3uhyzik",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-124",
+			"fromNode": "9c1KBNkFO7J7MdkFHXqQo",
+			"fromSide": "right",
+			"toNode": "h92mw_ciIss4630qmgrMP",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-125",
+			"fromNode": "etiqueta-111",
+			"fromSide": "right",
+			"toNode": "9c1KBNkFO7J7MdkFHXqQo",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-126",
+			"fromNode": "etapa-07",
+			"fromSide": "right",
+			"toNode": "etiqueta-111",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "ruta-07",
+			"fromNode": "etapa-06",
+			"fromSide": "bottom",
+			"toNode": "etapa-07",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "e-128",
+			"fromNode": "rWv-Mw5kWRqIi6ZwYBT2Z",
+			"fromSide": "right",
+			"toNode": "3ZKQcTJUB53ATRMoRyc2E",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-129",
+			"fromNode": "rWv-Mw5kWRqIi6ZwYBT2Z",
+			"fromSide": "right",
+			"toNode": "Rnfs1EerXfgEu3suK6U7N",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-130",
+			"fromNode": "rWv-Mw5kWRqIi6ZwYBT2Z",
+			"fromSide": "right",
+			"toNode": "D46EfZbDhtrHh4K5RMf0D",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-131",
+			"fromNode": "etiqueta-127",
+			"fromSide": "right",
+			"toNode": "rWv-Mw5kWRqIi6ZwYBT2Z",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-132",
+			"fromNode": "dYpy5_RlgNu4W0FloppGi",
+			"fromSide": "right",
+			"toNode": "O_HEtoFuv7NOgAbtGvFIC",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-133",
+			"fromNode": "dYpy5_RlgNu4W0FloppGi",
+			"fromSide": "right",
+			"toNode": "EalIN2w9Lc_gc0Du3VrUk",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-134",
+			"fromNode": "dYpy5_RlgNu4W0FloppGi",
+			"fromSide": "right",
+			"toNode": "zmo3ivQDSowBsMhQqfyfT",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-135",
+			"fromNode": "dYpy5_RlgNu4W0FloppGi",
+			"fromSide": "right",
+			"toNode": "8yGuA_WI87w6m2mIxy91L",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-136",
+			"fromNode": "etiqueta-127",
+			"fromSide": "right",
+			"toNode": "dYpy5_RlgNu4W0FloppGi",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-137",
+			"fromNode": "etapa-08",
+			"fromSide": "right",
+			"toNode": "etiqueta-127",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "ruta-08",
+			"fromNode": "etapa-07",
+			"fromSide": "bottom",
+			"toNode": "etapa-08",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "e-139",
+			"fromNode": "E34s66Q4f9rTVdvbb_2aA",
+			"fromSide": "right",
+			"toNode": "H9ZovkWKkLf1CKXqSx4Jv",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-140",
+			"fromNode": "E34s66Q4f9rTVdvbb_2aA",
+			"fromSide": "right",
+			"toNode": "7HiuJo5rh7Nwa5GaDqGOh",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-141",
+			"fromNode": "E34s66Q4f9rTVdvbb_2aA",
+			"fromSide": "right",
+			"toNode": "kvBzoEv91mQ3UENVgdrK-",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-142",
+			"fromNode": "etiqueta-138",
+			"fromSide": "right",
+			"toNode": "E34s66Q4f9rTVdvbb_2aA",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-143",
+			"fromNode": "etapa-09",
+			"fromSide": "right",
+			"toNode": "etiqueta-138",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "ruta-09",
+			"fromNode": "etapa-08",
+			"fromSide": "bottom",
+			"toNode": "etapa-09",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "ruta-fin",
+			"fromNode": "etapa-09",
+			"fromSide": "bottom",
+			"toNode": "siguientes",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "extra-144",
+			"toEnd": "arrow",
+			"fromNode": "LBm5WZWdvXc_kNaeEDlX0",
+			"fromSide": "right",
+			"toNode": "oDtWOXJmuvQAGAcKJTYCa",
+			"toSide": "right",
+			"color": "2",
+			"label": "relacionado"
+		},
+		{
+			"id": "extra-145",
+			"toEnd": "arrow",
+			"fromNode": "oty9N2o89-RpLNKyWi4k0",
+			"fromSide": "right",
+			"toNode": "oDtWOXJmuvQAGAcKJTYCa",
+			"toSide": "right",
+			"color": "2",
+			"label": "relacionado"
+		},
+		{
+			"id": "extra-146",
+			"toEnd": "arrow",
+			"fromNode": "y4cGmBercrAh04iQW_JrN",
+			"fromSide": "right",
+			"toNode": "juArOFm1mI8tq_t0wFyAQ",
+			"toSide": "right",
+			"color": "2",
+			"label": "relacionado"
+		},
+		{
+			"id": "extra-147",
+			"toEnd": "arrow",
+			"fromNode": "8yMuf0G_0R21XJOjufwcB",
+			"fromSide": "right",
+			"toNode": "gOmuHHTiPL1Aa4nB8wKo1",
+			"toSide": "right",
+			"color": "2",
+			"label": "relacionado"
+		},
+		{
+			"id": "extra-148",
+			"toEnd": "arrow",
+			"fromNode": "L19SMhSUxAduv8xs5j9Mm",
+			"fromSide": "right",
+			"toNode": "d5bjMIQSsB2UlYE55oeMz",
+			"toSide": "right",
+			"color": "2",
+			"label": "relacionado"
+		},
+		{
+			"id": "extra-149",
+			"toEnd": "arrow",
+			"fromNode": "7fzvnLgJK4KC77Xf5M24c",
+			"fromSide": "right",
+			"toNode": "kNq5sRZ4wX4sy2pq04pyg",
+			"toSide": "right",
+			"color": "2",
+			"label": "relacionado"
+		},
+		{
+			"id": "extra-150",
+			"toEnd": "arrow",
+			"fromNode": "Gt-f9Sa0RxHI-GbU8g7NH",
+			"fromSide": "right",
+			"toNode": "mzzInqS9ezMmvcGxy8J3v",
+			"toSide": "right",
+			"color": "2",
+			"label": "relacionado"
+		},
+		{
+			"id": "extra-151",
+			"toEnd": "arrow",
+			"fromNode": "8y280d5BPXrDZwtsHZCaX",
+			"fromSide": "right",
+			"toNode": "Yim9sxfbsQBiM6HTB3xaW",
+			"toSide": "right",
+			"color": "2",
+			"label": "relacionado"
+		},
+		{
+			"id": "extra-152",
+			"toEnd": "arrow",
+			"fromNode": "tENGACXKSKVPmZy9a3D2z",
+			"fromSide": "right",
+			"toNode": "rWv-Mw5kWRqIi6ZwYBT2Z",
+			"toSide": "right",
+			"color": "2",
+			"label": "relacionado"
+		},
+		{
+			"id": "extra-153",
+			"toEnd": "arrow",
+			"fromNode": "kvNIi3aY5rn69_hYkDyUK",
+			"fromSide": "right",
+			"toNode": "0qK3AmOfaRpIb0Tb7H0Mi",
+			"toSide": "right",
+			"color": "2",
+			"label": "relacionado"
+		},
+		{
+			"id": "extra-154",
+			"toEnd": "arrow",
+			"fromNode": "Xyx9wrhKEMMf7iyG-ElxX",
+			"fromSide": "right",
+			"toNode": "E34s66Q4f9rTVdvbb_2aA",
+			"toSide": "right",
+			"color": "2",
+			"label": "relacionado"
+		},
+		{
+			"id": "extra-155",
+			"toEnd": "arrow",
+			"fromNode": "hs37Ky-3menrSIncCrRfL",
+			"fromSide": "right",
+			"toNode": "8yGuA_WI87w6m2mIxy91L",
+			"toSide": "right",
+			"color": "2",
+			"label": "relacionado"
+		},
+		{
+			"id": "extra-156",
+			"toEnd": "arrow",
+			"fromNode": "F3tQ6Rjx5K6fjuzaBRIRA",
+			"fromSide": "right",
+			"toNode": "N_7Yz27r81GSjPjCYGP8o",
+			"toSide": "right",
+			"color": "2",
+			"label": "relacionado"
+		}
+	]
+}

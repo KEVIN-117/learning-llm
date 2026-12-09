@@ -1,0 +1,2394 @@
+{
+	"nodes": [
+		{
+			"id": "grupo-01",
+			"type": "group",
+			"label": "1. Navigation and Editing Files",
+			"x": 420,
+			"y": -40,
+			"width": 810,
+			"height": 704
+		},
+		{
+			"id": "grupo-02",
+			"type": "group",
+			"label": "2. Shell and Other Basics",
+			"x": 420,
+			"y": 824,
+			"width": 810,
+			"height": 656
+		},
+		{
+			"id": "grupo-03",
+			"type": "group",
+			"label": "3. Working with Files and Text Processing",
+			"x": 420,
+			"y": 1640,
+			"width": 810,
+			"height": 2368
+		},
+		{
+			"id": "grupo-04",
+			"type": "group",
+			"label": "4. Server Review and Process Management",
+			"x": 420,
+			"y": 4168,
+			"width": 810,
+			"height": 1120
+		},
+		{
+			"id": "grupo-05",
+			"type": "group",
+			"label": "5. User and Service Management",
+			"x": 420,
+			"y": 5448,
+			"width": 810,
+			"height": 808
+		},
+		{
+			"id": "grupo-06",
+			"type": "group",
+			"label": "6. Packages, Disks and Booting",
+			"x": 420,
+			"y": 6416,
+			"width": 810,
+			"height": 1456
+		},
+		{
+			"id": "grupo-07",
+			"type": "group",
+			"label": "7. Networking",
+			"x": 420,
+			"y": 8032,
+			"width": 810,
+			"height": 992
+		},
+		{
+			"id": "grupo-08",
+			"type": "group",
+			"label": "8. Shell Programming",
+			"x": 420,
+			"y": 9184,
+			"width": 810,
+			"height": 576
+		},
+		{
+			"id": "grupo-09",
+			"type": "group",
+			"label": "9. Troubleshooting",
+			"x": 420,
+			"y": 9920,
+			"width": 810,
+			"height": 576
+		},
+		{
+			"id": "grupo-10",
+			"type": "group",
+			"label": "10. Containerization",
+			"x": 420,
+			"y": 10656,
+			"width": 810,
+			"height": 552
+		},
+		{
+			"id": "titulo",
+			"type": "text",
+			"text": "# Linux\n\nStep by step guide to learning Linux.",
+			"x": 0,
+			"y": -460,
+			"width": 300,
+			"height": 260,
+			"color": "1"
+		},
+		{
+			"id": "procedencia",
+			"type": "file",
+			"file": "raw/roadmap-sh/linux/_procedencia.md",
+			"width": 420,
+			"x": 380,
+			"y": -460,
+			"height": 260
+		},
+		{
+			"id": "leyenda",
+			"type": "text",
+			"width": 480,
+			"text": "### Leyenda\n\n- Amarillo intenso: *topic* · amarillo claro: *subtopic* (cada tarjeta es su nota)\n- Morado: enlace a otro roadmap o curso · flechas grises: ruta de etapas\n- Naranja *relacionado*: añadido, no está en roadmap.sh\n- Las etapas agrupan *topics* consecutivos de roadmap.sh; los nombres de etapa con varios *topics* son míos",
+			"x": 840,
+			"y": -460,
+			"height": 260
+		},
+		{
+			"id": "curso",
+			"type": "text",
+			"width": 380,
+			"color": "#4136D6",
+			"text": "Learn Linux and the command line with our official hands-on course\n\n↗ [Linux and the Command Line](https://roadmap.sh/courses/linux-and-the-command-line)",
+			"x": 1360,
+			"y": -460,
+			"height": 260
+		},
+		{
+			"id": "relacionados",
+			"type": "text",
+			"width": 340,
+			"color": "#4136D6",
+			"text": "**Related Roadmaps**\n\n- [DevOps Roadmap](https://roadmap.sh/devops)\n- [Backend Roadmap](https://roadmap.sh/backend)",
+			"x": 1780,
+			"y": -460,
+			"height": 260
+		},
+		{
+			"id": "etapa-01",
+			"type": "text",
+			"text": "## 1. Navigation and Editing Files",
+			"x": 0,
+			"y": 0,
+			"width": 300,
+			"height": 110,
+			"color": "6"
+		},
+		{
+			"id": "y7KjVfSI6CAduyHd4mBFT",
+			"type": "file",
+			"file": "raw/roadmap-sh/linux/navigation-basics@y7KjVfSI6CAduyHd4mBFT.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 156,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "qLeEEwBvlGt1fP5Qcreah",
+			"type": "file",
+			"file": "raw/roadmap-sh/linux/basic-commands@qLeEEwBvlGt1fP5Qcreah.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 0,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "q-Ky0ietZGpyUcBQfh-BJ",
+			"type": "file",
+			"file": "raw/roadmap-sh/linux/moving-files--directories@q-Ky0ietZGpyUcBQfh-BJ.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 104,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "9oo2fxTM2_p0VYPBroqxa",
+			"type": "file",
+			"file": "raw/roadmap-sh/linux/creating--deleting-files--dirs@9oo2fxTM2_p0VYPBroqxa.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 208,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "3fzuXKH7az_LVnmnoXB1p",
+			"type": "file",
+			"file": "raw/roadmap-sh/linux/directory-hierarchy-overview@3fzuXKH7az_LVnmnoXB1p.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 312,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "HGmeYvRf7_XusZl_K4x9k",
+			"type": "file",
+			"file": "raw/roadmap-sh/linux/editing-files@HGmeYvRf7_XusZl_K4x9k.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 492,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "XiZz7EFIey1XKS292GN4t",
+			"type": "file",
+			"file": "raw/roadmap-sh/linux/vim@XiZz7EFIey1XKS292GN4t.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 440,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "yqRwmcZThjQuqh2ao0dWK",
+			"type": "file",
+			"file": "raw/roadmap-sh/linux/nano@yqRwmcZThjQuqh2ao0dWK.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 544,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etapa-02",
+			"type": "text",
+			"text": "## 2. Shell and Other Basics",
+			"x": 0,
+			"y": 864,
+			"width": 300,
+			"height": 110,
+			"color": "6"
+		},
+		{
+			"id": "8QBMyL8D5jPovxN8jyZW9",
+			"type": "file",
+			"file": "raw/roadmap-sh/linux/shell-and-other-basics@8QBMyL8D5jPovxN8jyZW9.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 1112,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "moGMHNR58wFlzhS7je1wc",
+			"type": "file",
+			"file": "raw/roadmap-sh/linux/command-path@moGMHNR58wFlzhS7je1wc.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 864,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "zwXEmpPYjA7_msS43z7I0",
+			"type": "file",
+			"file": "raw/roadmap-sh/linux/environment-variables@zwXEmpPYjA7_msS43z7I0.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 968,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "KaMSsQnJzNqGHg0Oia4uy",
+			"type": "file",
+			"file": "raw/roadmap-sh/linux/command-help@KaMSsQnJzNqGHg0Oia4uy.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 1072,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "JgoZzx4BfK7tmosgpZOsf",
+			"type": "file",
+			"file": "raw/roadmap-sh/linux/redirects@JgoZzx4BfK7tmosgpZOsf.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 1176,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "NIBSZGE9PskVrluJpdom0",
+			"type": "file",
+			"file": "raw/roadmap-sh/linux/super-user@NIBSZGE9PskVrluJpdom0.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 1280,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "enlace-014",
+			"type": "text",
+			"text": "↗ [Shell / Bash Roadmap](https://roadmap.sh/shell-bash)",
+			"color": "#4136D6",
+			"x": 870,
+			"y": 1384,
+			"width": 260,
+			"height": 56
+		},
+		{
+			"id": "etapa-03",
+			"type": "text",
+			"text": "## 3. Working with Files and Text Processing",
+			"x": 0,
+			"y": 1680,
+			"width": 300,
+			"height": 110,
+			"color": "6"
+		},
+		{
+			"id": "RsOTPZPZGTEIt1Lk41bQV",
+			"type": "file",
+			"file": "raw/roadmap-sh/linux/working-with-files@RsOTPZPZGTEIt1Lk41bQV.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 1836,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "TnrT-cqMA8urew9nLv0Ns",
+			"type": "file",
+			"file": "raw/roadmap-sh/linux/file-permissions@TnrT-cqMA8urew9nLv0Ns.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 1680,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "iD073xTmpzvQFfXwcwXcY",
+			"type": "file",
+			"file": "raw/roadmap-sh/linux/archiving-and-compressing@iD073xTmpzvQFfXwcwXcY.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 1784,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "abKO6KuuIfl9ruVxBw6t_",
+			"type": "file",
+			"file": "raw/roadmap-sh/linux/copying-and-renaming@abKO6KuuIfl9ruVxBw6t_.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 1888,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "KaXHG_EKxI5PUXmcvlJt6",
+			"type": "file",
+			"file": "raw/roadmap-sh/linux/soft-links--hard-links@KaXHG_EKxI5PUXmcvlJt6.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 1992,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "-B2Dvz7160Er0OBHzS6ro",
+			"type": "file",
+			"file": "raw/roadmap-sh/linux/text-processing@-B2Dvz7160Er0OBHzS6ro.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 3004,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "t3fxSgCgtxuMtHjclPHA6",
+			"type": "file",
+			"file": "raw/roadmap-sh/linux/stdout--stdin--stderr@t3fxSgCgtxuMtHjclPHA6.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 2120,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "Z5Mf_e5G24IkmxEHgYBe2",
+			"type": "file",
+			"file": "raw/roadmap-sh/linux/cut@Z5Mf_e5G24IkmxEHgYBe2.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 2224,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "5658kdqJw-pIOyyhll80a",
+			"type": "file",
+			"file": "raw/roadmap-sh/linux/paste@5658kdqJw-pIOyyhll80a.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 2328,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "1WRIy3xHtQfiQFZrprobP",
+			"type": "file",
+			"file": "raw/roadmap-sh/linux/sort@1WRIy3xHtQfiQFZrprobP.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 2432,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "O9Vci_WpUY-79AkA4HDx3",
+			"type": "file",
+			"file": "raw/roadmap-sh/linux/tr@O9Vci_WpUY-79AkA4HDx3.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 2536,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "6xdkFk_GT93MigeTSSGCp",
+			"type": "file",
+			"file": "raw/roadmap-sh/linux/head@6xdkFk_GT93MigeTSSGCp.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 2640,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "Yyk28H6TiteZEGv6Aps1h",
+			"type": "file",
+			"file": "raw/roadmap-sh/linux/tail@Yyk28H6TiteZEGv6Aps1h.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 2744,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "vfcCS1GoyKpU1rQaE8I5r",
+			"type": "file",
+			"file": "raw/roadmap-sh/linux/join@vfcCS1GoyKpU1rQaE8I5r.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 2848,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "Pl9s2ti25hsSEljXJvBTj",
+			"type": "file",
+			"file": "raw/roadmap-sh/linux/split@Pl9s2ti25hsSEljXJvBTj.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 2952,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "v32PJl4fzIFTOirOm6G44",
+			"type": "file",
+			"file": "raw/roadmap-sh/linux/pipe@v32PJl4fzIFTOirOm6G44.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 3056,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "Bo9CdrGJej-QcNmw46k9t",
+			"type": "file",
+			"file": "raw/roadmap-sh/linux/tee@Bo9CdrGJej-QcNmw46k9t.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 3160,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "YSfGrmT795miIeIZrtC3D",
+			"type": "file",
+			"file": "raw/roadmap-sh/linux/nl@YSfGrmT795miIeIZrtC3D.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 3264,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "LIGOJwrXexnIcPyHVlhQ8",
+			"type": "file",
+			"file": "raw/roadmap-sh/linux/wc@LIGOJwrXexnIcPyHVlhQ8.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 3368,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "TZuDVFS7DZFBgaSYYXoGe",
+			"type": "file",
+			"file": "raw/roadmap-sh/linux/expand@TZuDVFS7DZFBgaSYYXoGe.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 3472,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "sKduFaX6xZaUUBdXRMKCL",
+			"type": "file",
+			"file": "raw/roadmap-sh/linux/unexpand@sKduFaX6xZaUUBdXRMKCL.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 3576,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "qnBbzphImflQbEbtFub9x",
+			"type": "file",
+			"file": "raw/roadmap-sh/linux/uniq@qnBbzphImflQbEbtFub9x.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 3680,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "umlhxidsvtZG9k40Ca0Ac",
+			"type": "file",
+			"file": "raw/roadmap-sh/linux/grep@umlhxidsvtZG9k40Ca0Ac.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 3784,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "QTmECqpRVMjNgQU70uCF8",
+			"type": "file",
+			"file": "raw/roadmap-sh/linux/awk@QTmECqpRVMjNgQU70uCF8.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 3888,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etapa-04",
+			"type": "text",
+			"text": "## 4. Server Review and Process Management",
+			"x": 0,
+			"y": 4208,
+			"width": 300,
+			"height": 110,
+			"color": "6"
+		},
+		{
+			"id": "jSzfQf0MlnXtWHCc-HYvr",
+			"type": "file",
+			"file": "raw/roadmap-sh/linux/server-review@jSzfQf0MlnXtWHCc-HYvr.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 4364,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "19lTWqAvZFT2CDlhLlPSq",
+			"type": "file",
+			"file": "raw/roadmap-sh/linux/uptime-and-load@19lTWqAvZFT2CDlhLlPSq.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 4208,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "WwybfdKuP9ogCGpT7d3NU",
+			"type": "file",
+			"file": "raw/roadmap-sh/linux/authentication-logs@WwybfdKuP9ogCGpT7d3NU.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 4312,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "ewUuI_x-YhOQIYd3MTgJJ",
+			"type": "file",
+			"file": "raw/roadmap-sh/linux/services-running@ewUuI_x-YhOQIYd3MTgJJ.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 4416,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "tx0nh6cbBjVxwNlyrBNYm",
+			"type": "file",
+			"file": "raw/roadmap-sh/linux/available-memory--disk@tx0nh6cbBjVxwNlyrBNYm.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 4520,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "h01Y6dW09ChidlM2HYoav",
+			"type": "file",
+			"file": "raw/roadmap-sh/linux/process-management@h01Y6dW09ChidlM2HYoav.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 4908,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "mUKoiGUTpIaUgQNF3BND_",
+			"type": "file",
+			"file": "raw/roadmap-sh/linux/background--foreground-processes@mUKoiGUTpIaUgQNF3BND_.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 4648,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "lf3_CRyOI2ZXGzz5ff451",
+			"type": "file",
+			"file": "raw/roadmap-sh/linux/listing--finding-processes@lf3_CRyOI2ZXGzz5ff451.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 4752,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "VkLWTvKnRXzvLGWza2v45",
+			"type": "file",
+			"file": "raw/roadmap-sh/linux/process-signals@VkLWTvKnRXzvLGWza2v45.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 4856,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "0FLUI9r7znMqi6YKReLzD",
+			"type": "file",
+			"file": "raw/roadmap-sh/linux/killing-processes@0FLUI9r7znMqi6YKReLzD.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 4960,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "5anSYRhaKIs3dCLWlvZfT",
+			"type": "file",
+			"file": "raw/roadmap-sh/linux/process-priorities@5anSYRhaKIs3dCLWlvZfT.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 5064,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "Rib7h9lh_ndiXkwNbftz_",
+			"type": "file",
+			"file": "raw/roadmap-sh/linux/process-forking@Rib7h9lh_ndiXkwNbftz_.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 5168,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etapa-05",
+			"type": "text",
+			"text": "## 5. User and Service Management",
+			"x": 0,
+			"y": 5488,
+			"width": 300,
+			"height": 110,
+			"color": "6"
+		},
+		{
+			"id": "g6n7f1Qi0BPr_BGvisWuz",
+			"type": "file",
+			"file": "raw/roadmap-sh/linux/user-management@g6n7f1Qi0BPr_BGvisWuz.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 5592,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "R9TZfkgVUQNLnMpDhovJa",
+			"type": "file",
+			"file": "raw/roadmap-sh/linux/create--delete--update@R9TZfkgVUQNLnMpDhovJa.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 5488,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "h8wc8XEwWYHErna68w7Mg",
+			"type": "file",
+			"file": "raw/roadmap-sh/linux/users-and-groups@h8wc8XEwWYHErna68w7Mg.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 5592,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "L6RMExeqi9501y-eCHDt1",
+			"type": "file",
+			"file": "raw/roadmap-sh/linux/managing-permissions@L6RMExeqi9501y-eCHDt1.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 5696,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "F1sU3O1ouxTOvpidDfN3k",
+			"type": "file",
+			"file": "raw/roadmap-sh/linux/service-management-systemd@F1sU3O1ouxTOvpidDfN3k.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 5980,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "34UUrc8Yjc_8lvTL8itc3",
+			"type": "file",
+			"file": "raw/roadmap-sh/linux/creating-new-services@34UUrc8Yjc_8lvTL8itc3.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 5824,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "FStz-bftQBK0M6zz2Bxl4",
+			"type": "file",
+			"file": "raw/roadmap-sh/linux/checking-service-logs@FStz-bftQBK0M6zz2Bxl4.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 5928,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "DuEfJNrm4Jfmp8-8Pggrf",
+			"type": "file",
+			"file": "raw/roadmap-sh/linux/starting--stopping-services@DuEfJNrm4Jfmp8-8Pggrf.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 6032,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "xk5Xgi797HlVjdZJRfwX1",
+			"type": "file",
+			"file": "raw/roadmap-sh/linux/checking-service-status@xk5Xgi797HlVjdZJRfwX1.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 6136,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etapa-06",
+			"type": "text",
+			"text": "## 6. Packages, Disks and Booting",
+			"x": 0,
+			"y": 6456,
+			"width": 300,
+			"height": 110,
+			"color": "6"
+		},
+		{
+			"id": "4eINX8jYMJxfYh7ZV47YI",
+			"type": "file",
+			"file": "raw/roadmap-sh/linux/package-management@4eINX8jYMJxfYh7ZV47YI.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 6664,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "2oQiuQ2j02SCt9t5eV6hg",
+			"type": "file",
+			"file": "raw/roadmap-sh/linux/package-repositories@2oQiuQ2j02SCt9t5eV6hg.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 6456,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "eKyMZn30UxQeBZQ7FxFbF",
+			"type": "file",
+			"file": "raw/roadmap-sh/linux/snap@eKyMZn30UxQeBZQ7FxFbF.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 6560,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "Z23eJZjmWoeXQuezR9AhG",
+			"type": "file",
+			"file": "raw/roadmap-sh/linux/finding--installing-packages@Z23eJZjmWoeXQuezR9AhG.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 6664,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "48wAoAAlCNt3j5mBpKTWC",
+			"type": "file",
+			"file": "raw/roadmap-sh/linux/listing-installed-packages@48wAoAAlCNt3j5mBpKTWC.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 6768,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "xEHiB-egkkcBuZmgMoqHT",
+			"type": "file",
+			"file": "raw/roadmap-sh/linux/install--remove--upgrade-packages@xEHiB-egkkcBuZmgMoqHT.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 6872,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "Fn_uYKigJRgb7r_iYGVBr",
+			"type": "file",
+			"file": "raw/roadmap-sh/linux/disks-and-filesystems@Fn_uYKigJRgb7r_iYGVBr.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 7260,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "AwQJYL60NNbA5_z7iLcM7",
+			"type": "file",
+			"file": "raw/roadmap-sh/linux/inodes@AwQJYL60NNbA5_z7iLcM7.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 7000,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "LFPhSHOhUqM98fUxMjQUw",
+			"type": "file",
+			"file": "raw/roadmap-sh/linux/filesystems@LFPhSHOhUqM98fUxMjQUw.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 7104,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "zmb5lK_EGMAChPoPvP9E0",
+			"type": "file",
+			"file": "raw/roadmap-sh/linux/mounts@zmb5lK_EGMAChPoPvP9E0.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 7208,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "I3LNa1cM_zRkBy8wKdz3g",
+			"type": "file",
+			"file": "raw/roadmap-sh/linux/lvm@I3LNa1cM_zRkBy8wKdz3g.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 7312,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "4xBaZPk0eSsWG1vK3e2yW",
+			"type": "file",
+			"file": "raw/roadmap-sh/linux/adding-disks@4xBaZPk0eSsWG1vK3e2yW.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 7416,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "AWosNs2nvDGV8r6WvgBI1",
+			"type": "file",
+			"file": "raw/roadmap-sh/linux/swap@AWosNs2nvDGV8r6WvgBI1.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 7520,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "DQEa8LrJ9TVW4ULBE4aHJ",
+			"type": "file",
+			"file": "raw/roadmap-sh/linux/booting-linux@DQEa8LrJ9TVW4ULBE4aHJ.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 7700,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "ru7mpLQZKE1QxAdiA1sS3",
+			"type": "file",
+			"file": "raw/roadmap-sh/linux/logs@ru7mpLQZKE1QxAdiA1sS3.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 7648,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "o5lSQFW-V_PqndGqo1mp3",
+			"type": "file",
+			"file": "raw/roadmap-sh/linux/boot-loaders@o5lSQFW-V_PqndGqo1mp3.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 7752,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etapa-07",
+			"type": "text",
+			"text": "## 7. Networking",
+			"x": 0,
+			"y": 8072,
+			"width": 300,
+			"height": 110,
+			"color": "6"
+		},
+		{
+			"id": "Mb42VFjCzMZn_PovKIfKx",
+			"type": "file",
+			"file": "raw/roadmap-sh/linux/networking@Mb42VFjCzMZn_PovKIfKx.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 8488,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "0pciSsiQqIGJh3x8465_s",
+			"type": "file",
+			"file": "raw/roadmap-sh/linux/tcpip-stack@0pciSsiQqIGJh3x8465_s.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 8072,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "Xszo9vXuwwXZo26seHehD",
+			"type": "file",
+			"file": "raw/roadmap-sh/linux/subnetting@Xszo9vXuwwXZo26seHehD.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 8176,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "4ees23q281J1DPVAc7iXd",
+			"type": "file",
+			"file": "raw/roadmap-sh/linux/ethernet--arprarp@4ees23q281J1DPVAc7iXd.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 8280,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "X6Jw95kbyPgsDNRhvkQP9",
+			"type": "file",
+			"file": "raw/roadmap-sh/linux/dhcp@X6Jw95kbyPgsDNRhvkQP9.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 8384,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "D0yUzzaJsfhtdBWMtquAj",
+			"type": "file",
+			"file": "raw/roadmap-sh/linux/ip-routing@D0yUzzaJsfhtdBWMtquAj.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 8488,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "f5oQYhmjNM2_FD7Qe1zGK",
+			"type": "file",
+			"file": "raw/roadmap-sh/linux/dns-resolution@f5oQYhmjNM2_FD7Qe1zGK.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 8592,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "bZ8Yj6QfBeDdh8hRM_aZs",
+			"type": "file",
+			"file": "raw/roadmap-sh/linux/netfilter@bZ8Yj6QfBeDdh8hRM_aZs.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 8696,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "uk6UMuI8Uhf02TBAGVeLS",
+			"type": "file",
+			"file": "raw/roadmap-sh/linux/ssh@uk6UMuI8Uhf02TBAGVeLS.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 8800,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "tVrbVcNEfc11FbEUoO2Dk",
+			"type": "file",
+			"file": "raw/roadmap-sh/linux/file-transfer@tVrbVcNEfc11FbEUoO2Dk.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 8904,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etapa-08",
+			"type": "text",
+			"text": "## 8. Shell Programming",
+			"x": 0,
+			"y": 9224,
+			"width": 300,
+			"height": 110,
+			"color": "6"
+		},
+		{
+			"id": "4tFZ1PLpz50bddf7zSFrW",
+			"type": "file",
+			"file": "raw/roadmap-sh/linux/shell-programming@4tFZ1PLpz50bddf7zSFrW.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 9432,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "-pW7R76yNIeGf7TQoX4QL",
+			"type": "file",
+			"file": "raw/roadmap-sh/linux/literals@-pW7R76yNIeGf7TQoX4QL.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 9224,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "JyxvZOb7iusOSUYSlniGl",
+			"type": "file",
+			"file": "raw/roadmap-sh/linux/variables@JyxvZOb7iusOSUYSlniGl.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 9328,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "WJT-yrMq8cEI87RHWA2jY",
+			"type": "file",
+			"file": "raw/roadmap-sh/linux/loops@WJT-yrMq8cEI87RHWA2jY.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 9432,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "rQxfp7UWqN72iqewZhOdc",
+			"type": "file",
+			"file": "raw/roadmap-sh/linux/conditionals@rQxfp7UWqN72iqewZhOdc.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 9536,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "rOGnHbGIr3xPCFdpkqoeK",
+			"type": "file",
+			"file": "raw/roadmap-sh/linux/debugging@rOGnHbGIr3xPCFdpkqoeK.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 9640,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etapa-09",
+			"type": "text",
+			"text": "## 9. Troubleshooting",
+			"x": 0,
+			"y": 9960,
+			"width": 300,
+			"height": 110,
+			"color": "6"
+		},
+		{
+			"id": "bdQNcr1sj94aX_gjwf2Fa",
+			"type": "file",
+			"file": "raw/roadmap-sh/linux/troubleshooting@bdQNcr1sj94aX_gjwf2Fa.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 10168,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "Ymf3u_sG1dyt8ZR_LbwqJ",
+			"type": "file",
+			"file": "raw/roadmap-sh/linux/icmp@Ymf3u_sG1dyt8ZR_LbwqJ.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 9960,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "Uc36t92UAlILgM3_XxcMG",
+			"type": "file",
+			"file": "raw/roadmap-sh/linux/ping@Uc36t92UAlILgM3_XxcMG.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 10064,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "BnB3Rirh4R7a7LW7-k-95",
+			"type": "file",
+			"file": "raw/roadmap-sh/linux/traceroute@BnB3Rirh4R7a7LW7-k-95.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 10168,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "yrxNYMluJ9OAQCKuM5W1u",
+			"type": "file",
+			"file": "raw/roadmap-sh/linux/netstat@yrxNYMluJ9OAQCKuM5W1u.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 10272,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "7seneb4TWts4v1_x8xlcZ",
+			"type": "file",
+			"file": "raw/roadmap-sh/linux/packet-analysis@7seneb4TWts4v1_x8xlcZ.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 10376,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etapa-10",
+			"type": "text",
+			"text": "## 10. Containerization",
+			"x": 0,
+			"y": 10696,
+			"width": 300,
+			"height": 110,
+			"color": "6"
+		},
+		{
+			"id": "3OpGaQhyNtk1n1MLp-tlb",
+			"type": "file",
+			"file": "raw/roadmap-sh/linux/containerization@3OpGaQhyNtk1n1MLp-tlb.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 10892,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "QgfenmhMc18cU_JngQ1n0",
+			"type": "file",
+			"file": "raw/roadmap-sh/linux/ulimits@QgfenmhMc18cU_JngQ1n0.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 10696,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "23lsrUw8ux6ZP9JlDNNu2",
+			"type": "file",
+			"file": "raw/roadmap-sh/linux/cgroups@23lsrUw8ux6ZP9JlDNNu2.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 10800,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "bVCwRoFsYb3HD8X4xuKOo",
+			"type": "file",
+			"file": "raw/roadmap-sh/linux/container-runtime@bVCwRoFsYb3HD8X4xuKOo.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 10904,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "MfengY3ouz6sSOx3PXYf8",
+			"type": "file",
+			"file": "raw/roadmap-sh/linux/docker@MfengY3ouz6sSOx3PXYf8.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 11008,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "enlace-104",
+			"type": "text",
+			"text": "↗ [Docker Roadmap](https://roadmap.sh/docker)",
+			"color": "#4136D6",
+			"x": 870,
+			"y": 11112,
+			"width": 260,
+			"height": 56
+		},
+		{
+			"id": "siguientes",
+			"type": "text",
+			"x": 0,
+			"y": 11408,
+			"width": 420,
+			"height": 200,
+			"color": "#4136D6",
+			"text": "**Continue learning with following roadmaps**\n\n- [DevOps](https://roadmap.sh/devops)\n- [Docker](https://roadmap.sh/docker)\n- [Backend](https://roadmap.sh/backend)\n- [Network Engineer](https://roadmap.sh/network-engineer)"
+		}
+	],
+	"edges": [
+		{
+			"id": "e-titulo-procedencia",
+			"fromNode": "titulo",
+			"fromSide": "right",
+			"toNode": "procedencia",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-procedencia-leyenda",
+			"fromNode": "procedencia",
+			"fromSide": "right",
+			"toNode": "leyenda",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-leyenda-curso",
+			"fromNode": "leyenda",
+			"fromSide": "right",
+			"toNode": "curso",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-curso-relacionados",
+			"fromNode": "curso",
+			"fromSide": "right",
+			"toNode": "relacionados",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-001",
+			"fromNode": "y7KjVfSI6CAduyHd4mBFT",
+			"fromSide": "right",
+			"toNode": "qLeEEwBvlGt1fP5Qcreah",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-002",
+			"fromNode": "y7KjVfSI6CAduyHd4mBFT",
+			"fromSide": "right",
+			"toNode": "q-Ky0ietZGpyUcBQfh-BJ",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-003",
+			"fromNode": "y7KjVfSI6CAduyHd4mBFT",
+			"fromSide": "right",
+			"toNode": "9oo2fxTM2_p0VYPBroqxa",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-004",
+			"fromNode": "y7KjVfSI6CAduyHd4mBFT",
+			"fromSide": "right",
+			"toNode": "3fzuXKH7az_LVnmnoXB1p",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-005",
+			"fromNode": "etapa-01",
+			"fromSide": "right",
+			"toNode": "y7KjVfSI6CAduyHd4mBFT",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-006",
+			"fromNode": "HGmeYvRf7_XusZl_K4x9k",
+			"fromSide": "right",
+			"toNode": "XiZz7EFIey1XKS292GN4t",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-007",
+			"fromNode": "HGmeYvRf7_XusZl_K4x9k",
+			"fromSide": "right",
+			"toNode": "yqRwmcZThjQuqh2ao0dWK",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-008",
+			"fromNode": "etapa-01",
+			"fromSide": "right",
+			"toNode": "HGmeYvRf7_XusZl_K4x9k",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "ruta-01",
+			"fromNode": "titulo",
+			"fromSide": "bottom",
+			"toNode": "etapa-01",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "e-009",
+			"fromNode": "8QBMyL8D5jPovxN8jyZW9",
+			"fromSide": "right",
+			"toNode": "moGMHNR58wFlzhS7je1wc",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-010",
+			"fromNode": "8QBMyL8D5jPovxN8jyZW9",
+			"fromSide": "right",
+			"toNode": "zwXEmpPYjA7_msS43z7I0",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-011",
+			"fromNode": "8QBMyL8D5jPovxN8jyZW9",
+			"fromSide": "right",
+			"toNode": "KaMSsQnJzNqGHg0Oia4uy",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-012",
+			"fromNode": "8QBMyL8D5jPovxN8jyZW9",
+			"fromSide": "right",
+			"toNode": "JgoZzx4BfK7tmosgpZOsf",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-013",
+			"fromNode": "8QBMyL8D5jPovxN8jyZW9",
+			"fromSide": "right",
+			"toNode": "NIBSZGE9PskVrluJpdom0",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-015",
+			"fromNode": "8QBMyL8D5jPovxN8jyZW9",
+			"fromSide": "right",
+			"toNode": "enlace-014",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-016",
+			"fromNode": "etapa-02",
+			"fromSide": "right",
+			"toNode": "8QBMyL8D5jPovxN8jyZW9",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "ruta-02",
+			"fromNode": "etapa-01",
+			"fromSide": "bottom",
+			"toNode": "etapa-02",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "e-017",
+			"fromNode": "RsOTPZPZGTEIt1Lk41bQV",
+			"fromSide": "right",
+			"toNode": "TnrT-cqMA8urew9nLv0Ns",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-018",
+			"fromNode": "RsOTPZPZGTEIt1Lk41bQV",
+			"fromSide": "right",
+			"toNode": "iD073xTmpzvQFfXwcwXcY",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-019",
+			"fromNode": "RsOTPZPZGTEIt1Lk41bQV",
+			"fromSide": "right",
+			"toNode": "abKO6KuuIfl9ruVxBw6t_",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-020",
+			"fromNode": "RsOTPZPZGTEIt1Lk41bQV",
+			"fromSide": "right",
+			"toNode": "KaXHG_EKxI5PUXmcvlJt6",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-021",
+			"fromNode": "etapa-03",
+			"fromSide": "right",
+			"toNode": "RsOTPZPZGTEIt1Lk41bQV",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-022",
+			"fromNode": "-B2Dvz7160Er0OBHzS6ro",
+			"fromSide": "right",
+			"toNode": "t3fxSgCgtxuMtHjclPHA6",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-023",
+			"fromNode": "-B2Dvz7160Er0OBHzS6ro",
+			"fromSide": "right",
+			"toNode": "Z5Mf_e5G24IkmxEHgYBe2",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-024",
+			"fromNode": "-B2Dvz7160Er0OBHzS6ro",
+			"fromSide": "right",
+			"toNode": "5658kdqJw-pIOyyhll80a",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-025",
+			"fromNode": "-B2Dvz7160Er0OBHzS6ro",
+			"fromSide": "right",
+			"toNode": "1WRIy3xHtQfiQFZrprobP",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-026",
+			"fromNode": "-B2Dvz7160Er0OBHzS6ro",
+			"fromSide": "right",
+			"toNode": "O9Vci_WpUY-79AkA4HDx3",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-027",
+			"fromNode": "-B2Dvz7160Er0OBHzS6ro",
+			"fromSide": "right",
+			"toNode": "6xdkFk_GT93MigeTSSGCp",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-028",
+			"fromNode": "-B2Dvz7160Er0OBHzS6ro",
+			"fromSide": "right",
+			"toNode": "Yyk28H6TiteZEGv6Aps1h",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-029",
+			"fromNode": "-B2Dvz7160Er0OBHzS6ro",
+			"fromSide": "right",
+			"toNode": "vfcCS1GoyKpU1rQaE8I5r",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-030",
+			"fromNode": "-B2Dvz7160Er0OBHzS6ro",
+			"fromSide": "right",
+			"toNode": "Pl9s2ti25hsSEljXJvBTj",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-031",
+			"fromNode": "-B2Dvz7160Er0OBHzS6ro",
+			"fromSide": "right",
+			"toNode": "v32PJl4fzIFTOirOm6G44",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-032",
+			"fromNode": "-B2Dvz7160Er0OBHzS6ro",
+			"fromSide": "right",
+			"toNode": "Bo9CdrGJej-QcNmw46k9t",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-033",
+			"fromNode": "-B2Dvz7160Er0OBHzS6ro",
+			"fromSide": "right",
+			"toNode": "YSfGrmT795miIeIZrtC3D",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-034",
+			"fromNode": "-B2Dvz7160Er0OBHzS6ro",
+			"fromSide": "right",
+			"toNode": "LIGOJwrXexnIcPyHVlhQ8",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-035",
+			"fromNode": "-B2Dvz7160Er0OBHzS6ro",
+			"fromSide": "right",
+			"toNode": "TZuDVFS7DZFBgaSYYXoGe",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-036",
+			"fromNode": "-B2Dvz7160Er0OBHzS6ro",
+			"fromSide": "right",
+			"toNode": "sKduFaX6xZaUUBdXRMKCL",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-037",
+			"fromNode": "-B2Dvz7160Er0OBHzS6ro",
+			"fromSide": "right",
+			"toNode": "qnBbzphImflQbEbtFub9x",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-038",
+			"fromNode": "-B2Dvz7160Er0OBHzS6ro",
+			"fromSide": "right",
+			"toNode": "umlhxidsvtZG9k40Ca0Ac",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-039",
+			"fromNode": "-B2Dvz7160Er0OBHzS6ro",
+			"fromSide": "right",
+			"toNode": "QTmECqpRVMjNgQU70uCF8",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-040",
+			"fromNode": "etapa-03",
+			"fromSide": "right",
+			"toNode": "-B2Dvz7160Er0OBHzS6ro",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "ruta-03",
+			"fromNode": "etapa-02",
+			"fromSide": "bottom",
+			"toNode": "etapa-03",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "e-041",
+			"fromNode": "jSzfQf0MlnXtWHCc-HYvr",
+			"fromSide": "right",
+			"toNode": "19lTWqAvZFT2CDlhLlPSq",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-042",
+			"fromNode": "jSzfQf0MlnXtWHCc-HYvr",
+			"fromSide": "right",
+			"toNode": "WwybfdKuP9ogCGpT7d3NU",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-043",
+			"fromNode": "jSzfQf0MlnXtWHCc-HYvr",
+			"fromSide": "right",
+			"toNode": "ewUuI_x-YhOQIYd3MTgJJ",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-044",
+			"fromNode": "jSzfQf0MlnXtWHCc-HYvr",
+			"fromSide": "right",
+			"toNode": "tx0nh6cbBjVxwNlyrBNYm",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-045",
+			"fromNode": "etapa-04",
+			"fromSide": "right",
+			"toNode": "jSzfQf0MlnXtWHCc-HYvr",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-046",
+			"fromNode": "h01Y6dW09ChidlM2HYoav",
+			"fromSide": "right",
+			"toNode": "mUKoiGUTpIaUgQNF3BND_",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-047",
+			"fromNode": "h01Y6dW09ChidlM2HYoav",
+			"fromSide": "right",
+			"toNode": "lf3_CRyOI2ZXGzz5ff451",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-048",
+			"fromNode": "h01Y6dW09ChidlM2HYoav",
+			"fromSide": "right",
+			"toNode": "VkLWTvKnRXzvLGWza2v45",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-049",
+			"fromNode": "h01Y6dW09ChidlM2HYoav",
+			"fromSide": "right",
+			"toNode": "0FLUI9r7znMqi6YKReLzD",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-050",
+			"fromNode": "h01Y6dW09ChidlM2HYoav",
+			"fromSide": "right",
+			"toNode": "5anSYRhaKIs3dCLWlvZfT",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-051",
+			"fromNode": "h01Y6dW09ChidlM2HYoav",
+			"fromSide": "right",
+			"toNode": "Rib7h9lh_ndiXkwNbftz_",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-052",
+			"fromNode": "etapa-04",
+			"fromSide": "right",
+			"toNode": "h01Y6dW09ChidlM2HYoav",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "ruta-04",
+			"fromNode": "etapa-03",
+			"fromSide": "bottom",
+			"toNode": "etapa-04",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "e-053",
+			"fromNode": "g6n7f1Qi0BPr_BGvisWuz",
+			"fromSide": "right",
+			"toNode": "R9TZfkgVUQNLnMpDhovJa",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-054",
+			"fromNode": "g6n7f1Qi0BPr_BGvisWuz",
+			"fromSide": "right",
+			"toNode": "h8wc8XEwWYHErna68w7Mg",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-055",
+			"fromNode": "g6n7f1Qi0BPr_BGvisWuz",
+			"fromSide": "right",
+			"toNode": "L6RMExeqi9501y-eCHDt1",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-056",
+			"fromNode": "etapa-05",
+			"fromSide": "right",
+			"toNode": "g6n7f1Qi0BPr_BGvisWuz",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-057",
+			"fromNode": "F1sU3O1ouxTOvpidDfN3k",
+			"fromSide": "right",
+			"toNode": "34UUrc8Yjc_8lvTL8itc3",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-058",
+			"fromNode": "F1sU3O1ouxTOvpidDfN3k",
+			"fromSide": "right",
+			"toNode": "FStz-bftQBK0M6zz2Bxl4",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-059",
+			"fromNode": "F1sU3O1ouxTOvpidDfN3k",
+			"fromSide": "right",
+			"toNode": "DuEfJNrm4Jfmp8-8Pggrf",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-060",
+			"fromNode": "F1sU3O1ouxTOvpidDfN3k",
+			"fromSide": "right",
+			"toNode": "xk5Xgi797HlVjdZJRfwX1",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-061",
+			"fromNode": "etapa-05",
+			"fromSide": "right",
+			"toNode": "F1sU3O1ouxTOvpidDfN3k",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "ruta-05",
+			"fromNode": "etapa-04",
+			"fromSide": "bottom",
+			"toNode": "etapa-05",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "e-062",
+			"fromNode": "4eINX8jYMJxfYh7ZV47YI",
+			"fromSide": "right",
+			"toNode": "2oQiuQ2j02SCt9t5eV6hg",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-063",
+			"fromNode": "4eINX8jYMJxfYh7ZV47YI",
+			"fromSide": "right",
+			"toNode": "eKyMZn30UxQeBZQ7FxFbF",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-064",
+			"fromNode": "4eINX8jYMJxfYh7ZV47YI",
+			"fromSide": "right",
+			"toNode": "Z23eJZjmWoeXQuezR9AhG",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-065",
+			"fromNode": "4eINX8jYMJxfYh7ZV47YI",
+			"fromSide": "right",
+			"toNode": "48wAoAAlCNt3j5mBpKTWC",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-066",
+			"fromNode": "4eINX8jYMJxfYh7ZV47YI",
+			"fromSide": "right",
+			"toNode": "xEHiB-egkkcBuZmgMoqHT",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-067",
+			"fromNode": "etapa-06",
+			"fromSide": "right",
+			"toNode": "4eINX8jYMJxfYh7ZV47YI",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-068",
+			"fromNode": "Fn_uYKigJRgb7r_iYGVBr",
+			"fromSide": "right",
+			"toNode": "AwQJYL60NNbA5_z7iLcM7",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-069",
+			"fromNode": "Fn_uYKigJRgb7r_iYGVBr",
+			"fromSide": "right",
+			"toNode": "LFPhSHOhUqM98fUxMjQUw",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-070",
+			"fromNode": "Fn_uYKigJRgb7r_iYGVBr",
+			"fromSide": "right",
+			"toNode": "zmb5lK_EGMAChPoPvP9E0",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-071",
+			"fromNode": "Fn_uYKigJRgb7r_iYGVBr",
+			"fromSide": "right",
+			"toNode": "I3LNa1cM_zRkBy8wKdz3g",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-072",
+			"fromNode": "Fn_uYKigJRgb7r_iYGVBr",
+			"fromSide": "right",
+			"toNode": "4xBaZPk0eSsWG1vK3e2yW",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-073",
+			"fromNode": "Fn_uYKigJRgb7r_iYGVBr",
+			"fromSide": "right",
+			"toNode": "AWosNs2nvDGV8r6WvgBI1",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-074",
+			"fromNode": "etapa-06",
+			"fromSide": "right",
+			"toNode": "Fn_uYKigJRgb7r_iYGVBr",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-075",
+			"fromNode": "DQEa8LrJ9TVW4ULBE4aHJ",
+			"fromSide": "right",
+			"toNode": "ru7mpLQZKE1QxAdiA1sS3",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-076",
+			"fromNode": "DQEa8LrJ9TVW4ULBE4aHJ",
+			"fromSide": "right",
+			"toNode": "o5lSQFW-V_PqndGqo1mp3",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-077",
+			"fromNode": "etapa-06",
+			"fromSide": "right",
+			"toNode": "DQEa8LrJ9TVW4ULBE4aHJ",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "ruta-06",
+			"fromNode": "etapa-05",
+			"fromSide": "bottom",
+			"toNode": "etapa-06",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "e-078",
+			"fromNode": "Mb42VFjCzMZn_PovKIfKx",
+			"fromSide": "right",
+			"toNode": "0pciSsiQqIGJh3x8465_s",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-079",
+			"fromNode": "Mb42VFjCzMZn_PovKIfKx",
+			"fromSide": "right",
+			"toNode": "Xszo9vXuwwXZo26seHehD",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-080",
+			"fromNode": "Mb42VFjCzMZn_PovKIfKx",
+			"fromSide": "right",
+			"toNode": "4ees23q281J1DPVAc7iXd",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-081",
+			"fromNode": "Mb42VFjCzMZn_PovKIfKx",
+			"fromSide": "right",
+			"toNode": "X6Jw95kbyPgsDNRhvkQP9",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-082",
+			"fromNode": "Mb42VFjCzMZn_PovKIfKx",
+			"fromSide": "right",
+			"toNode": "D0yUzzaJsfhtdBWMtquAj",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-083",
+			"fromNode": "Mb42VFjCzMZn_PovKIfKx",
+			"fromSide": "right",
+			"toNode": "f5oQYhmjNM2_FD7Qe1zGK",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-084",
+			"fromNode": "Mb42VFjCzMZn_PovKIfKx",
+			"fromSide": "right",
+			"toNode": "bZ8Yj6QfBeDdh8hRM_aZs",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-085",
+			"fromNode": "Mb42VFjCzMZn_PovKIfKx",
+			"fromSide": "right",
+			"toNode": "uk6UMuI8Uhf02TBAGVeLS",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-086",
+			"fromNode": "Mb42VFjCzMZn_PovKIfKx",
+			"fromSide": "right",
+			"toNode": "tVrbVcNEfc11FbEUoO2Dk",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-087",
+			"fromNode": "etapa-07",
+			"fromSide": "right",
+			"toNode": "Mb42VFjCzMZn_PovKIfKx",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "ruta-07",
+			"fromNode": "etapa-06",
+			"fromSide": "bottom",
+			"toNode": "etapa-07",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "e-088",
+			"fromNode": "4tFZ1PLpz50bddf7zSFrW",
+			"fromSide": "right",
+			"toNode": "-pW7R76yNIeGf7TQoX4QL",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-089",
+			"fromNode": "4tFZ1PLpz50bddf7zSFrW",
+			"fromSide": "right",
+			"toNode": "JyxvZOb7iusOSUYSlniGl",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-090",
+			"fromNode": "4tFZ1PLpz50bddf7zSFrW",
+			"fromSide": "right",
+			"toNode": "WJT-yrMq8cEI87RHWA2jY",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-091",
+			"fromNode": "4tFZ1PLpz50bddf7zSFrW",
+			"fromSide": "right",
+			"toNode": "rQxfp7UWqN72iqewZhOdc",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-092",
+			"fromNode": "4tFZ1PLpz50bddf7zSFrW",
+			"fromSide": "right",
+			"toNode": "rOGnHbGIr3xPCFdpkqoeK",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-093",
+			"fromNode": "etapa-08",
+			"fromSide": "right",
+			"toNode": "4tFZ1PLpz50bddf7zSFrW",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "ruta-08",
+			"fromNode": "etapa-07",
+			"fromSide": "bottom",
+			"toNode": "etapa-08",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "e-094",
+			"fromNode": "bdQNcr1sj94aX_gjwf2Fa",
+			"fromSide": "right",
+			"toNode": "Ymf3u_sG1dyt8ZR_LbwqJ",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-095",
+			"fromNode": "bdQNcr1sj94aX_gjwf2Fa",
+			"fromSide": "right",
+			"toNode": "Uc36t92UAlILgM3_XxcMG",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-096",
+			"fromNode": "bdQNcr1sj94aX_gjwf2Fa",
+			"fromSide": "right",
+			"toNode": "BnB3Rirh4R7a7LW7-k-95",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-097",
+			"fromNode": "bdQNcr1sj94aX_gjwf2Fa",
+			"fromSide": "right",
+			"toNode": "yrxNYMluJ9OAQCKuM5W1u",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-098",
+			"fromNode": "bdQNcr1sj94aX_gjwf2Fa",
+			"fromSide": "right",
+			"toNode": "7seneb4TWts4v1_x8xlcZ",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-099",
+			"fromNode": "etapa-09",
+			"fromSide": "right",
+			"toNode": "bdQNcr1sj94aX_gjwf2Fa",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "ruta-09",
+			"fromNode": "etapa-08",
+			"fromSide": "bottom",
+			"toNode": "etapa-09",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "e-100",
+			"fromNode": "3OpGaQhyNtk1n1MLp-tlb",
+			"fromSide": "right",
+			"toNode": "QgfenmhMc18cU_JngQ1n0",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-101",
+			"fromNode": "3OpGaQhyNtk1n1MLp-tlb",
+			"fromSide": "right",
+			"toNode": "23lsrUw8ux6ZP9JlDNNu2",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-102",
+			"fromNode": "3OpGaQhyNtk1n1MLp-tlb",
+			"fromSide": "right",
+			"toNode": "bVCwRoFsYb3HD8X4xuKOo",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-103",
+			"fromNode": "3OpGaQhyNtk1n1MLp-tlb",
+			"fromSide": "right",
+			"toNode": "MfengY3ouz6sSOx3PXYf8",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-105",
+			"fromNode": "3OpGaQhyNtk1n1MLp-tlb",
+			"fromSide": "right",
+			"toNode": "enlace-104",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-106",
+			"fromNode": "etapa-10",
+			"fromSide": "right",
+			"toNode": "3OpGaQhyNtk1n1MLp-tlb",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "ruta-10",
+			"fromNode": "etapa-09",
+			"fromSide": "bottom",
+			"toNode": "etapa-10",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "ruta-fin",
+			"fromNode": "etapa-10",
+			"fromSide": "bottom",
+			"toNode": "siguientes",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "extra-107",
+			"toEnd": "arrow",
+			"fromNode": "TnrT-cqMA8urew9nLv0Ns",
+			"fromSide": "right",
+			"toNode": "L6RMExeqi9501y-eCHDt1",
+			"toSide": "right",
+			"color": "2",
+			"label": "relacionado"
+		},
+		{
+			"id": "extra-108",
+			"toEnd": "arrow",
+			"fromNode": "JgoZzx4BfK7tmosgpZOsf",
+			"fromSide": "right",
+			"toNode": "t3fxSgCgtxuMtHjclPHA6",
+			"toSide": "right",
+			"color": "2",
+			"label": "relacionado"
+		},
+		{
+			"id": "extra-109",
+			"toEnd": "arrow",
+			"fromNode": "ru7mpLQZKE1QxAdiA1sS3",
+			"fromSide": "right",
+			"toNode": "FStz-bftQBK0M6zz2Bxl4",
+			"toSide": "right",
+			"color": "2",
+			"label": "relacionado"
+		},
+		{
+			"id": "extra-110",
+			"toEnd": "arrow",
+			"fromNode": "ewUuI_x-YhOQIYd3MTgJJ",
+			"fromSide": "right",
+			"toNode": "F1sU3O1ouxTOvpidDfN3k",
+			"toSide": "right",
+			"color": "2",
+			"label": "relacionado"
+		}
+	]
+}

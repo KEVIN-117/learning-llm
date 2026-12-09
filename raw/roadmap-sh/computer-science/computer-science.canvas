@@ -1,0 +1,4457 @@
+{
+	"nodes": [
+		{
+			"id": "grupo-01",
+			"type": "group",
+			"label": "1. Pick a Language",
+			"x": 420,
+			"y": -40,
+			"width": 810,
+			"height": 784
+		},
+		{
+			"id": "grupo-02",
+			"type": "group",
+			"label": "2. Data Structures",
+			"x": 420,
+			"y": 904,
+			"width": 1570,
+			"height": 1904
+		},
+		{
+			"id": "grupo-03",
+			"type": "group",
+			"label": "3. Asymptotic Notation",
+			"x": 420,
+			"y": 2968,
+			"width": 1160,
+			"height": 1200
+		},
+		{
+			"id": "grupo-04",
+			"type": "group",
+			"label": "4. Common Algorithms",
+			"x": 420,
+			"y": 4328,
+			"width": 1160,
+			"height": 3384
+		},
+		{
+			"id": "grupo-05",
+			"type": "group",
+			"label": "5. Strings, Numbers and Bits",
+			"x": 420,
+			"y": 7872,
+			"width": 1220,
+			"height": 1504
+		},
+		{
+			"id": "grupo-06",
+			"type": "group",
+			"label": "6. Common UML Diagrams and Design Patterns",
+			"x": 420,
+			"y": 9536,
+			"width": 810,
+			"height": 1120
+		},
+		{
+			"id": "grupo-07",
+			"type": "group",
+			"label": "7. Basic Math Skills and Complexity Classes",
+			"x": 420,
+			"y": 10816,
+			"width": 1220,
+			"height": 1120
+		},
+		{
+			"id": "grupo-08",
+			"type": "group",
+			"label": "8. Tries and Balanced Search Trees",
+			"x": 420,
+			"y": 12096,
+			"width": 810,
+			"height": 1016
+		},
+		{
+			"id": "grupo-09",
+			"type": "group",
+			"label": "9. System Design",
+			"x": 420,
+			"y": 13272,
+			"width": 810,
+			"height": 1800
+		},
+		{
+			"id": "grupo-10",
+			"type": "group",
+			"label": "10. Databases",
+			"x": 420,
+			"y": 15232,
+			"width": 810,
+			"height": 2032
+		},
+		{
+			"id": "grupo-11",
+			"type": "group",
+			"label": "11. Networking",
+			"x": 420,
+			"y": 17424,
+			"width": 810,
+			"height": 760
+		},
+		{
+			"id": "grupo-12",
+			"type": "group",
+			"label": "12. Security",
+			"x": 420,
+			"y": 18344,
+			"width": 810,
+			"height": 552
+		},
+		{
+			"id": "grupo-13",
+			"type": "group",
+			"label": "13. How Computers Work, Processes and Threads",
+			"x": 420,
+			"y": 19056,
+			"width": 810,
+			"height": 1328
+		},
+		{
+			"id": "titulo",
+			"type": "text",
+			"text": "# Computer Science\n\nComputer Science curriculum with free resources for a self-taught developer.",
+			"x": 0,
+			"y": -460,
+			"width": 300,
+			"height": 260,
+			"color": "1"
+		},
+		{
+			"id": "procedencia",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/_procedencia.md",
+			"width": 420,
+			"x": 380,
+			"y": -460,
+			"height": 260
+		},
+		{
+			"id": "leyenda",
+			"type": "text",
+			"width": 480,
+			"text": "### Leyenda\n\n- Amarillo intenso: *topic* · amarillo claro: *subtopic* (cada tarjeta es su nota)\n- Negrita sin color: agrupador de roadmap.sh (sin nota propia)\n- Morado: enlace a otro roadmap o recurso · flechas grises: ruta de etapas\n- Naranja *mismo tema* / *relacionado*: añadido, no está en roadmap.sh",
+			"x": 840,
+			"y": -460,
+			"height": 260
+		},
+		{
+			"id": "enlaces-0",
+			"type": "text",
+			"width": 380,
+			"color": "#4136D6",
+			"text": "**Other Resources**\n\n- [Coding Interview University](https://github.com/jwasham/coding-interview-university)",
+			"x": 1360,
+			"y": -460,
+			"height": 260
+		},
+		{
+			"id": "enlaces-1",
+			"type": "text",
+			"width": 380,
+			"color": "#4136D6",
+			"text": "**Related Roadmaps**\n\n- [Data Structures and Algorithms](https://roadmap.sh/datastructures-and-algorithms)\n- [System Design Roadmap](https://roadmap.sh/system-design)\n- [Software Design & Architecture](https://roadmap.sh/software-design-architecture)\n- [LeetCode Roadmap](https://roadmap.sh/leetcode)",
+			"x": 1780,
+			"y": -460,
+			"height": 260
+		},
+		{
+			"id": "etapa-01",
+			"type": "text",
+			"text": "## 1. Pick a Language",
+			"x": 0,
+			"y": 0,
+			"width": 300,
+			"height": 110,
+			"color": "6"
+		},
+		{
+			"id": "tU4Umtnfu01t9gLlnlK6b",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/pick-a-language@tU4Umtnfu01t9gLlnlK6b.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 312,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "RlKZzs44biQPgxD0tK1qx",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/python@RlKZzs44biQPgxD0tK1qx.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 0,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "mWW88VnkqWgDz02qw5zU-",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/go@mWW88VnkqWgDz02qw5zU-.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 104,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "jHKCLfLml8oZyj4829gx0",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/c@jHKCLfLml8oZyj4829gx0.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 208,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "1kQJs-3Aw8Bi7d_Xh67zS",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/c@1kQJs-3Aw8Bi7d_Xh67zS.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 312,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "n4IsklfYJXFIyF1rGWuEa",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/c@n4IsklfYJXFIyF1rGWuEa.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 416,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "1lQSUFrrIGq19nUnM92-I",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/java@1lQSUFrrIGq19nUnM92-I.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 520,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "1bDjg-KBDKRmE6f1MWY8l",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/rust@1bDjg-KBDKRmE6f1MWY8l.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 624,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etapa-02",
+			"type": "text",
+			"text": "## 2. Data Structures",
+			"x": 0,
+			"y": 944,
+			"width": 300,
+			"height": 110,
+			"color": "6"
+		},
+		{
+			"id": "NM7q5REW1sJgMhxJhPpLT",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/data-structures@NM7q5REW1sJgMhxJhPpLT.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 1816,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "TwW6SO2IXqkxJXVjLzdwU",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/array@TwW6SO2IXqkxJXVjLzdwU.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 944,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "gr8BK6vq4AVwp_aUozZmf",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/linked-list@gr8BK6vq4AVwp_aUozZmf.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 1048,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "hJB5gO9tosRlC4UmdSNzl",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/stack@hJB5gO9tosRlC4UmdSNzl.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 1152,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "JI990pDX2jjNe6IH_Y_t0",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/queue@JI990pDX2jjNe6IH_Y_t0.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 1256,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "G2dN2FO0SN_I-5AhO_EUk",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/hash-table@G2dN2FO0SN_I-5AhO_EUk.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 1360,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "pw3ZCC3HKU7D5SQwte4vE",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/heap@pw3ZCC3HKU7D5SQwte4vE.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 1464,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "_eWqiWUmOj0zUo_Ix3j1O",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/tree@_eWqiWUmOj0zUo_Ix3j1O.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 1828,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "G9dnegZ6zNvxrCZ3O_b_z",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/binary-tree@G9dnegZ6zNvxrCZ3O_b_z.md",
+			"color": "#FFE599",
+			"x": 1280,
+			"y": 1568,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "et7l85gnxjvzD2tDyHT_T",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/binary-search-tree@et7l85gnxjvzD2tDyHT_T.md",
+			"color": "#FFE599",
+			"x": 1280,
+			"y": 1672,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "Q8ZJNeTbc22Q08Mra-McY",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/full-binary-tree@Q8ZJNeTbc22Q08Mra-McY.md",
+			"color": "#FFE599",
+			"x": 1280,
+			"y": 1776,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "Jx1WWCjm8jkfAGtHv15n1",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/complete-binary-tree@Jx1WWCjm8jkfAGtHv15n1.md",
+			"color": "#FFE599",
+			"x": 1280,
+			"y": 1880,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "ZaWGLvZyu4sIPn-zwVISN",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/balanced-tree@ZaWGLvZyu4sIPn-zwVISN.md",
+			"color": "#FFE599",
+			"x": 1280,
+			"y": 1984,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "w4sxmZR1BjX6wlrZmuOlf",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/unbalanced-tree@w4sxmZR1BjX6wlrZmuOlf.md",
+			"color": "#FFE599",
+			"x": 1280,
+			"y": 2088,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "vQm046o6ozcvLoqg9L6eL",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/graph@vQm046o6ozcvLoqg9L6eL.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 2400,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "6Jy8SXHuYA08h9iLjKFWR",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/directed-graph@6Jy8SXHuYA08h9iLjKFWR.md",
+			"color": "#FFE599",
+			"x": 1280,
+			"y": 2192,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "QGx8it2N_85PiPVjpTGK_",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/undirected-graph@QGx8it2N_85PiPVjpTGK_.md",
+			"color": "#FFE599",
+			"x": 1280,
+			"y": 2296,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "L4xtWOdqGUf4SbJkoOsNM",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/spanning-tree@L4xtWOdqGUf4SbJkoOsNM.md",
+			"color": "#FFE599",
+			"x": 1280,
+			"y": 2400,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etiqueta-025",
+			"type": "text",
+			"text": "**Representation**",
+			"x": 1280,
+			"y": 2568,
+			"width": 260,
+			"height": 56
+		},
+		{
+			"id": "rTnKJcPniUtqvfOyC88N0",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/adjacency-list@rTnKJcPniUtqvfOyC88N0.md",
+			"color": "#FFE599",
+			"x": 1630,
+			"y": 2504,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "HZ1kk0TQ13FLC9t13BZl5",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/adjacency-matrix@HZ1kk0TQ13FLC9t13BZl5.md",
+			"color": "#FFE599",
+			"x": 1630,
+			"y": 2608,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "enlace-030",
+			"type": "text",
+			"text": "↗ [LeetCode](https://roadmap.sh/leetcode)",
+			"color": "#4136D6",
+			"x": 870,
+			"y": 2712,
+			"width": 260,
+			"height": 56
+		},
+		{
+			"id": "etapa-03",
+			"type": "text",
+			"text": "## 3. Asymptotic Notation",
+			"x": 0,
+			"y": 3008,
+			"width": 300,
+			"height": 110,
+			"color": "6"
+		},
+		{
+			"id": "UpBrpmrUwYUB9eesNxCq5",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/asymptotic-notation@UpBrpmrUwYUB9eesNxCq5.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 3528,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "c-NrTtJuNihbHzyPEOKTW",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/big-o@c-NrTtJuNihbHzyPEOKTW.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 3008,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "ThLpVZQIJ4diY5m0dik8m",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/big-theta@ThLpVZQIJ4diY5m0dik8m.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 3112,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "X33735aeAVSlJ6yv9GS-h",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/big-omega@X33735aeAVSlJ6yv9GS-h.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 3216,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "2cg5PogENPhiYFXQnV9xC",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/small-o@2cg5PogENPhiYFXQnV9xC.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 3320,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "dUBRG_5aUYlICsjPbRlTf",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/small-omega@dUBRG_5aUYlICsjPbRlTf.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 3424,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etiqueta-038",
+			"type": "text",
+			"text": "**Common Runtimes**",
+			"x": 870,
+			"y": 3800,
+			"width": 260,
+			"height": 56
+		},
+		{
+			"id": "3F_QBv_sU39ehOxpurF88",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/constant@3F_QBv_sU39ehOxpurF88.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 3528,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "nnlMNkQn1HU4U9yPbV9kQ",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/logarithmic@nnlMNkQn1HU4U9yPbV9kQ.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 3632,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "jymhjv8GiFALQpox6aZeu",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/linear@jymhjv8GiFALQpox6aZeu.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 3736,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "sVFvpsAO1_ZH9aliEj9aF",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/polynomial@sVFvpsAO1_ZH9aliEj9aF.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 3840,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "5mMLr6tWbiSZuox1lx0_B",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/exponential@5mMLr6tWbiSZuox1lx0_B.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 3944,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "m0umGQNdvg95UiNpQZsQN",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/factorial@m0umGQNdvg95UiNpQZsQN.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 4048,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etapa-04",
+			"type": "text",
+			"text": "## 4. Common Algorithms",
+			"x": 0,
+			"y": 4368,
+			"width": 300,
+			"height": 110,
+			"color": "6"
+		},
+		{
+			"id": "7a6-AnBI-3tAU1dkOvPkx",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/common-algorithms@7a6-AnBI-3tAU1dkOvPkx.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 5980,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etiqueta-047",
+			"type": "text",
+			"text": "**Sorting**",
+			"x": 870,
+			"y": 4640,
+			"width": 260,
+			"height": 56
+		},
+		{
+			"id": "4wGBYFZpcdTt97WTbSazx",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/bubble-sort@4wGBYFZpcdTt97WTbSazx.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 4368,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "rOsHFXQm5jNz0RyZQ5ZGs",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/selection-sort@rOsHFXQm5jNz0RyZQ5ZGs.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 4472,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "ujDCW6zZE8dV_fpNf-oIl",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/insertion-sort@ujDCW6zZE8dV_fpNf-oIl.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 4576,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "CovrRsBY-sYW_xSegcN6N",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/heap-sort@CovrRsBY-sYW_xSegcN6N.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 4680,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "be0Q8GW9ZX1JbPrBvbMji",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/quick-sort@be0Q8GW9ZX1JbPrBvbMji.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 4784,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "Bh-whDbcCjl3m6mRm9w02",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/merge-sort@Bh-whDbcCjl3m6mRm9w02.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 4888,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etiqueta-055",
+			"type": "text",
+			"text": "**Recursion**",
+			"x": 870,
+			"y": 5056,
+			"width": 260,
+			"height": 56
+		},
+		{
+			"id": "0_qNhprnXU3i8koW3XTdD",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/tail-recursion@0_qNhprnXU3i8koW3XTdD.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 4992,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "iLEOuQgUgU5Jc38iXDpp5",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/non-tail-recursion@iLEOuQgUgU5Jc38iXDpp5.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 5096,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etiqueta-059",
+			"type": "text",
+			"text": "**Searching**",
+			"x": 870,
+			"y": 5264,
+			"width": 260,
+			"height": 56
+		},
+		{
+			"id": "8kTg4O9MrTHRUrp6U-ctA",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/binary-search@8kTg4O9MrTHRUrp6U-ctA.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 5200,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "XwyqBK9rgP1MMcJrdIzm5",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/linear-search@XwyqBK9rgP1MMcJrdIzm5.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 5304,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etiqueta-063",
+			"type": "text",
+			"text": "**Graphs**",
+			"x": 870,
+			"y": 5628,
+			"width": 260,
+			"height": 56
+		},
+		{
+			"id": "vcV6TEM_PqXxtThdfMKGw",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/breadth-first-search@vcV6TEM_PqXxtThdfMKGw.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 5408,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "Yf5gOIe7oiL19MjEVcpdw",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/depth-first-search@Yf5gOIe7oiL19MjEVcpdw.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 5512,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "eY4nK2lPYsrR-a_8y2sao",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/bellman-fords-algorithm@eY4nK2lPYsrR-a_8y2sao.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 5616,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "oJstm-8c-4seWbIWcNgDv",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/dijkstras-algorithm@oJstm-8c-4seWbIWcNgDv.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 5720,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "Yrk2PLUa-_FAPlhCkMl3e",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/a-algorithm@Yrk2PLUa-_FAPlhCkMl3e.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 5824,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etiqueta-070",
+			"type": "text",
+			"text": "**Tree**",
+			"x": 870,
+			"y": 6148,
+			"width": 260,
+			"height": 56
+		},
+		{
+			"id": "psTN5N66xoFHFopgd5faW",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/pre-order-traversal@psTN5N66xoFHFopgd5faW.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 5928,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "KTrgf14Q6rg2f0v4dqq2s",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/in-order-traversal@KTrgf14Q6rg2f0v4dqq2s.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 6032,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "4_oGXwjzSY5cX9n7L4iAA",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/post-order-traversal@4_oGXwjzSY5cX9n7L4iAA.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 6136,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "Ke_ch4fnuKIiGAXUM_LPP",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/breadth-first-search@Ke_ch4fnuKIiGAXUM_LPP.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 6240,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "chzP5_t2gMi6MstxEzCi5",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/depth-first-search@chzP5_t2gMi6MstxEzCi5.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 6344,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etiqueta-077",
+			"type": "text",
+			"text": "**Greedy Algorithms**",
+			"x": 870,
+			"y": 6668,
+			"width": 260,
+			"height": 56
+		},
+		{
+			"id": "l3X9UrEYTWs5kBXI1NNCf",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/dijkstras-algorithm@l3X9UrEYTWs5kBXI1NNCf.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 6448,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "QrcijPiVT3bgqfkF-6ssi",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/huffman-coding@QrcijPiVT3bgqfkF-6ssi.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 6552,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "Wqhg7E-lOz1oNcRXjUej8",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/kruskals-algorithm@Wqhg7E-lOz1oNcRXjUej8.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 6656,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "Hqw2eGtgfbVggqXBnIOdI",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/ford-fulkerson-algorithm@Hqw2eGtgfbVggqXBnIOdI.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 6760,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "znpFIKwMJlepKJ8dH3kvC",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/prims-algorithm@znpFIKwMJlepKJ8dH3kvC.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 6864,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etiqueta-084",
+			"type": "text",
+			"text": "**Back Tracking**",
+			"x": 870,
+			"y": 7136,
+			"width": 260,
+			"height": 56
+		},
+		{
+			"id": "aBjBHpq_OajgQjxdCobXD",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/finding-hamiltonian-paths@aBjBHpq_OajgQjxdCobXD.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 6968,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "HlAmTY1udqDT2mTfBU9P-",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/solving-n-queen-problem@HlAmTY1udqDT2mTfBU9P-.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 7072,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "nODFT-i2YsxUVsgwWkIWn",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/maze-solving-problem@nODFT-i2YsxUVsgwWkIWn.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 7176,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "NcKW_3vJWL_rVlDBB_Qjs",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/the-knights-tour-problem@NcKW_3vJWL_rVlDBB_Qjs.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 7280,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etiqueta-090",
+			"type": "text",
+			"text": "**Caches**",
+			"x": 870,
+			"y": 7500,
+			"width": 260,
+			"height": 56
+		},
+		{
+			"id": "hna0HLu0l4NTNNpyGqlW5",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/mfu-cache@hna0HLu0l4NTNNpyGqlW5.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 7384,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "cEsboPT8nLvo0Zt0_oBq6",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/lru-cache@cEsboPT8nLvo0Zt0_oBq6.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 7488,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "n11ujPI3of-52l2KW2CDQ",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/lfu-cache@n11ujPI3of-52l2KW2CDQ.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 7592,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etapa-05",
+			"type": "text",
+			"text": "## 5. Strings, Numbers and Bits",
+			"x": 0,
+			"y": 7912,
+			"width": 300,
+			"height": 110,
+			"color": "6"
+		},
+		{
+			"id": "NUWk-7IXmMU-4TT-oS8fF",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/string-search--manipulations@NUWk-7IXmMU-4TT-oS8fF.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 8224,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "L4M5yFRKKR2axKXGcIA7d",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/search-pattern-in-text@L4M5yFRKKR2axKXGcIA7d.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 7912,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "Ld1TUNS8713coMNvwhNIJ",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/suffix-arrays@Ld1TUNS8713coMNvwhNIJ.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 8016,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "l5--4opvZoc_seVn__5R3",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/rabin-karp-algorithm@l5--4opvZoc_seVn__5R3.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 8120,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "E9hf1ux1KKGHvvAShm67w",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/substring-search@E9hf1ux1KKGHvvAShm67w.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 8380,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "g3b0kt1fCAjjYyS2WelWi",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/brute-force-search@g3b0kt1fCAjjYyS2WelWi.md",
+			"color": "#FFE599",
+			"x": 1280,
+			"y": 8224,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "Km5LvcJpyntrW2iA8h5e3",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/robin-karp@Km5LvcJpyntrW2iA8h5e3.md",
+			"color": "#FFE599",
+			"x": 1280,
+			"y": 8328,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "8abFKMfaV9H8F38I0DcMT",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/knuth-morris-pratt@8abFKMfaV9H8F38I0DcMT.md",
+			"color": "#FFE599",
+			"x": 1280,
+			"y": 8432,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "p6qub32jcaGloHXUDUrlG",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/boyer-moore@p6qub32jcaGloHXUDUrlG.md",
+			"color": "#FFE599",
+			"x": 1280,
+			"y": 8536,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "-bawIWfrYuAxy8cP-AGFS",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/floating-point-math@-bawIWfrYuAxy8cP-AGFS.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 8664,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "vjMqqFsTxSjaiYxmliwLi",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/endianess@vjMqqFsTxSjaiYxmliwLi.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 8844,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "U8AgY6I-62mN5Ohg9MsG6",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/big-endian@U8AgY6I-62mN5Ohg9MsG6.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 8792,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "rD_5n5bjiNMVC0cPhEVyG",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/little-endian@rD_5n5bjiNMVC0cPhEVyG.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 8896,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "DtG9EJonWi4_2oQ4fWOKY",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/character-encodings@DtG9EJonWi4_2oQ4fWOKY.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 9076,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "04hpfxI2x958tQI-0clsp",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/unicode@04hpfxI2x958tQI-0clsp.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 9024,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "hmwsNp60alS43kJg4A_Og",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/ascii@hmwsNp60alS43kJg4A_Og.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 9128,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "hTPLcuOW7eEE5oYhNfmOG",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/bitwise-operators@hTPLcuOW7eEE5oYhNfmOG.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 9256,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etapa-06",
+			"type": "text",
+			"text": "## 6. Common UML Diagrams and Design Patterns",
+			"x": 0,
+			"y": 9576,
+			"width": 300,
+			"height": 110,
+			"color": "6"
+		},
+		{
+			"id": "DMuMsEowpevTCALtziwTB",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/common-uml-diagrams@DMuMsEowpevTCALtziwTB.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 9784,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "FZ8znJSz8PvQlnEyRLXmQ",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/class-diagrams@FZ8znJSz8PvQlnEyRLXmQ.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 9576,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "dVvYbrcaxHLpvtX6HbS7g",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/usecase-diagrams@dVvYbrcaxHLpvtX6HbS7g.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 9680,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "ptfRNiU0mC0Q5SLA_FWZu",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/activity-diagrams@ptfRNiU0mC0Q5SLA_FWZu.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 9784,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "X0CKM9LaJUrgI5gIdqFvU",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/statemachine-diagrams@X0CKM9LaJUrgI5gIdqFvU.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 9888,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "gaUT5K2xS-WQMrIA0Bkb_",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/sequence-diagrams@gaUT5K2xS-WQMrIA0Bkb_.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 9992,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "-De1hU2ONGwhQmUpsyrCO",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/design-patterns@-De1hU2ONGwhQmUpsyrCO.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 10328,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "iPN9mSyFwYZER5HSkj6oL",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/gof-design-patterns@iPN9mSyFwYZER5HSkj6oL.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 10120,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "BGhJNtszbYJtKyhqr2jax",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/architectural-patterns@BGhJNtszbYJtKyhqr2jax.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 10224,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "J7DKRklMtJ94Y-18Jo50r",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/dependency-injection@J7DKRklMtJ94Y-18Jo50r.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 10328,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "PpFQ0zmObZLvmBvqhTEMz",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/null-object-pattern@PpFQ0zmObZLvmBvqhTEMz.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 10432,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "_2Jddpz_cdwyeIgrg5qt_",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/type-object-pattern@_2Jddpz_cdwyeIgrg5qt_.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 10536,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etapa-07",
+			"type": "text",
+			"text": "## 7. Basic Math Skills and Complexity Classes",
+			"x": 0,
+			"y": 10856,
+			"width": 300,
+			"height": 110,
+			"color": "6"
+		},
+		{
+			"id": "cdNi0EYrQ5nsgNxFVnXL8",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/basic-math-skills@cdNi0EYrQ5nsgNxFVnXL8.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 10908,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "HZ3_xyphbjhBPwwQo_rHH",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/probability@HZ3_xyphbjhBPwwQo_rHH.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 10856,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "lWnAY0DgrUOmT6yqnxeBN",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/combinatorics@lWnAY0DgrUOmT6yqnxeBN.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 10960,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "YLCmZvoLkhOk9wlgYW2Ms",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/complexity-classes@YLCmZvoLkhOk9wlgYW2Ms.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 11452,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "3aM17dPKNi8tRJsW8lesI",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/p@3aM17dPKNi8tRJsW8lesI.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 11088,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "ewXUHpOnjm8YrLhce1dAQ",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/np@ewXUHpOnjm8YrLhce1dAQ.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 11192,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "0btHNkzWL1w_-pUgU_k2y",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/p--np@0btHNkzWL1w_-pUgU_k2y.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 11296,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "pLBfkzi0qfgVRqi_4AmMI",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/co-np@pLBfkzi0qfgVRqi_4AmMI.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 11400,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "mJJ8DGUpBuHEJ7I6UTy1T",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/np-hard@mJJ8DGUpBuHEJ7I6UTy1T.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 11504,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "Lwkz7qozXRlVNA20zJbSw",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/np-complete@Lwkz7qozXRlVNA20zJbSw.md",
+			"color": "#FDFF00",
+			"x": 870,
+			"y": 11712,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "ZG-hWjVoS3p9XfrtBL0sD",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/travelling-salesman-problem@ZG-hWjVoS3p9XfrtBL0sD.md",
+			"color": "#FFE599",
+			"x": 1280,
+			"y": 11608,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "yHeCRPhfAOWiggZeUHPU9",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/knapsack-problem@yHeCRPhfAOWiggZeUHPU9.md",
+			"color": "#FFE599",
+			"x": 1280,
+			"y": 11712,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "4QVVYjDODMWsjnrE-4UBs",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/longest-path-problem@4QVVYjDODMWsjnrE-4UBs.md",
+			"color": "#FFE599",
+			"x": 1280,
+			"y": 11816,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etapa-08",
+			"type": "text",
+			"text": "## 8. Tries and Balanced Search Trees",
+			"x": 0,
+			"y": 12136,
+			"width": 300,
+			"height": 110,
+			"color": "6"
+		},
+		{
+			"id": "4qUVacMEz3XFiL_dMre6P",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/tries@4qUVacMEz3XFiL_dMre6P.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 12136,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "7DF3UhefOSqqTuccH8c8X",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/balanced-search-trees@7DF3UhefOSqqTuccH8c8X.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 12628,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "OUistS7H7hQQxVV-lOg39",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/avl-trees@OUistS7H7hQQxVV-lOg39.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 12264,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "eOL0_SzxBn7_xhNcBDi2D",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/red--black-trees@eOL0_SzxBn7_xhNcBDi2D.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 12368,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "3jiV9R82qxpqIGfpEq_wK",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/2-3-search-trees@3jiV9R82qxpqIGfpEq_wK.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 12472,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "IaPd_zuLbiOCwoSHQLoIG",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/2-3-4-trees@IaPd_zuLbiOCwoSHQLoIG.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 12576,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "UOYeM-hqIKCrB9hGez4Q_",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/k-ary--m-ary-tree@UOYeM-hqIKCrB9hGez4Q_.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 12680,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "s0Pi6CemUUsmZSEu2j2gH",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/b-tree@s0Pi6CemUUsmZSEu2j2gH.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 12784,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "C1eNsPjiQo8INbvL2Lt7L",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/k-d-trees@C1eNsPjiQo8INbvL2Lt7L.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 12888,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "K96ggeWqd5OwoNnkL04pc",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/skip-lists@K96ggeWqd5OwoNnkL04pc.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 12992,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etapa-09",
+			"type": "text",
+			"text": "## 9. System Design",
+			"x": 0,
+			"y": 13312,
+			"width": 300,
+			"height": 110,
+			"color": "6"
+		},
+		{
+			"id": "w-fvEiSJysywR3AOAB0ve",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/system-design@w-fvEiSJysywR3AOAB0ve.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 14132,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "-34WGppX6QC5fkCvfCghp",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/horizontal-vs-vertical-scaling@-34WGppX6QC5fkCvfCghp.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 13312,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "xDiS0HmrEoPjkQg9x2O3o",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/load-balancing@xDiS0HmrEoPjkQg9x2O3o.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 13416,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "wAsZ-M5N9ERufQnBaXbAE",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/clustering@wAsZ-M5N9ERufQnBaXbAE.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 13520,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "4u5w9QCptLWuY9O7_UU8V",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/caching@4u5w9QCptLWuY9O7_UU8V.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 13624,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "r8V9bZpc98SrLvXc070bZ",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/cdn@r8V9bZpc98SrLvXc070bZ.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 13728,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "LCPEzpyAuHY3ggN3nYrNN",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/queues@LCPEzpyAuHY3ggN3nYrNN.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 13832,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "qLLJ_ehC8tSRfXsorYMQz",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/proxy@qLLJ_ehC8tSRfXsorYMQz.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 13936,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "X1wv7xV69IEzepg8bF8oZ",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/architectural-styles@X1wv7xV69IEzepg8bF8oZ.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 14040,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "Kvz3Sn7L8CxP5ZXO1hlcU",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/rest@Kvz3Sn7L8CxP5ZXO1hlcU.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 14144,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "DeE_dZecLmKCjePovTfFS",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/graphql@DeE_dZecLmKCjePovTfFS.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 14248,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "M4vdwAbjLPrLjWUsG_P1I",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/grpc@M4vdwAbjLPrLjWUsG_P1I.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 14352,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "YMO9oD_sbzyDZPNU2xZwe",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/cloud-design-patterns@YMO9oD_sbzyDZPNU2xZwe.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 14456,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "XeJi6TwpI5Uaszj00Uv_2",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/long-polling@XeJi6TwpI5Uaszj00Uv_2.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 14560,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "gGmNJ8dK28iqrlQHPz6md",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/short-polling@gGmNJ8dK28iqrlQHPz6md.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 14664,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "bVjI14VismTHNCyA0mEBP",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/web-sockets@bVjI14VismTHNCyA0mEBP.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 14768,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "JckRqZA8C6IqQLPpTCgf4",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/sse@JckRqZA8C6IqQLPpTCgf4.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 14872,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "enlace-164",
+			"type": "text",
+			"text": "↗ [System Design Roadmap](https://roadmap.sh/system-design)",
+			"color": "#4136D6",
+			"x": 870,
+			"y": 14976,
+			"width": 260,
+			"height": 56
+		},
+		{
+			"id": "etapa-10",
+			"type": "text",
+			"text": "## 10. Databases",
+			"x": 0,
+			"y": 15272,
+			"width": 300,
+			"height": 110,
+			"color": "6"
+		},
+		{
+			"id": "zvlTQ0A-My4QDrslp_lru",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/databases@zvlTQ0A-My4QDrslp_lru.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 16208,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "nprZscHdC_RdRIcGeGyVk",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/sql-vs-nosql-databases@nprZscHdC_RdRIcGeGyVk.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 15272,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "Rw7QjLC8hLtXSwmU_9kHC",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/normalization--denormalization@Rw7QjLC8hLtXSwmU_9kHC.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 15376,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "XnxxEmr2TyW2kOpB4gtR5",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/entity-relationship-model@XnxxEmr2TyW2kOpB4gtR5.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 15480,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "ii1vF74u3yrFNlw_21b3B",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/ddl@ii1vF74u3yrFNlw_21b3B.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 15584,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "tcQSH-eAvJUZuePTDjAIb",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/dml@tcQSH-eAvJUZuePTDjAIb.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 15688,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "05lkb3B86Won7Rkf-8DeD",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/dql@05lkb3B86Won7Rkf-8DeD.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 15792,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "4bUmfuP2qgcli8I2Vm9zh",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/dcl@4bUmfuP2qgcli8I2Vm9zh.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 15896,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "_sm63rZNKoibVndeNgOpW",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/locking@_sm63rZNKoibVndeNgOpW.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 16000,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "W5B-v-BFcCRmuN0L1m6PI",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/acid-model@W5B-v-BFcCRmuN0L1m6PI.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 16104,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "q3nRhTYS5wg9tYnQe2sCF",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/base@q3nRhTYS5wg9tYnQe2sCF.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 16208,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "uqfeiQ9K--QkGNwks4kjk",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/cap-theorem@uqfeiQ9K--QkGNwks4kjk.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 16312,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "g6HeyLptaAYx9QBKuHQyM",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/pacelc@g6HeyLptaAYx9QBKuHQyM.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 16416,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "BEbsUA39kZ5itqCwD585f",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/indexes@BEbsUA39kZ5itqCwD585f.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 16520,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "lOj_ReWI1kQ3WajJZYOWU",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/views@lOj_ReWI1kQ3WajJZYOWU.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 16624,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "KhvYJtSCUBOpEZXjHpQde",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/transactions@KhvYJtSCUBOpEZXjHpQde.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 16728,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "FjhZGhzJjYyDn0PShKmpX",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/stored-procedures@FjhZGhzJjYyDn0PShKmpX.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 16832,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "3r21avMlo0xFB9i7PHccX",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/database-federation@3r21avMlo0xFB9i7PHccX.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 16936,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "WUEmEtlszbISSIWDKpvg6",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/replication@WUEmEtlszbISSIWDKpvg6.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 17040,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "3K65efPag2076dy-MeTg4",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/sharding@3K65efPag2076dy-MeTg4.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 17144,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etapa-11",
+			"type": "text",
+			"text": "## 11. Networking",
+			"x": 0,
+			"y": 17464,
+			"width": 300,
+			"height": 110,
+			"color": "6"
+		},
+		{
+			"id": "zG5t3HqbZnh9CGRqp1Sb-",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/networking@zG5t3HqbZnh9CGRqp1Sb-.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 17764,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "pZ5x_zDYGzW9VxYycyXtN",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/osi-model@pZ5x_zDYGzW9VxYycyXtN.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 17464,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "Fed5y1D95WPpqoVg7kmob",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/tcpip-model@Fed5y1D95WPpqoVg7kmob.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 17568,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "fYjoXB4rnkM5gg46sqVz5",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/dns@fYjoXB4rnkM5gg46sqVz5.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 17672,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "2tUwl-br-SRuwADSzmQag",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/http@2tUwl-br-SRuwADSzmQag.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 17776,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "3pu2bGhoCLFIs6kNanwtz",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/tls--https@3pu2bGhoCLFIs6kNanwtz.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 17880,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "u-c-UFegRb7xqsmvj9gVb",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/sockets@u-c-UFegRb7xqsmvj9gVb.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 17984,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "enlace-193",
+			"type": "text",
+			"text": "↗ [Network Engineer Roadmap](https://roadmap.sh/network-engineer)",
+			"color": "#4136D6",
+			"x": 870,
+			"y": 18088,
+			"width": 260,
+			"height": 56
+		},
+		{
+			"id": "etapa-12",
+			"type": "text",
+			"text": "## 12. Security",
+			"x": 0,
+			"y": 18384,
+			"width": 300,
+			"height": 110,
+			"color": "6"
+		},
+		{
+			"id": "JnJbJtsqKbVETY2vdLqCO",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/security@JnJbJtsqKbVETY2vdLqCO.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 18580,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "7r7o8pYhFHVAJIv0wNT6X",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/hashing--encryption--encoding@7r7o8pYhFHVAJIv0wNT6X.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 18384,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "bDZ34BPm3lX06ERSE10cY",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/public-key-cryptography@bDZ34BPm3lX06ERSE10cY.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 18488,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "EX_e4B6G07zTb4JjJ7482",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/hashing-algorithms@EX_e4B6G07zTb4JjJ7482.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 18592,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "3rPSp135TdSCyvXzEzn4p",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/owasp-top-10@3rPSp135TdSCyvXzEzn4p.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 18696,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "enlace-200",
+			"type": "text",
+			"text": "↗ [Cyber Security Roadmap](https://roadmap.sh/cyber-security)",
+			"color": "#4136D6",
+			"x": 870,
+			"y": 18800,
+			"width": 260,
+			"height": 56
+		},
+		{
+			"id": "etapa-13",
+			"type": "text",
+			"text": "## 13. How Computers Work, Processes and Threads",
+			"x": 0,
+			"y": 19096,
+			"width": 300,
+			"height": 110,
+			"color": "6"
+		},
+		{
+			"id": "-emdKpD5uRNuvem5rbFXJ",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/how-computers-work@-emdKpD5uRNuvem5rbFXJ.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 19304,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "1eglba39q426Nh0E0qcdj",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/how-cpu-executes-programs@1eglba39q426Nh0E0qcdj.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 19096,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "U3379F4AO1KSmGtVmPr27",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/registers-and-ram@U3379F4AO1KSmGtVmPr27.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 19200,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "AxiGqbteK7ZSXEUt_zckH",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/instructions-and-programs@AxiGqbteK7ZSXEUt_zckH.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 19304,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "DjTQjMbika4_yTzrBpcmB",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/cpu-cache@DjTQjMbika4_yTzrBpcmB.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 19408,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "GDLKJkKgB-i7n0YcV2NDa",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/how-computers-calculate@GDLKJkKgB-i7n0YcV2NDa.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 19512,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "ETEUA7jaEGyOEX8tAVNWs",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/processes-and-threads@ETEUA7jaEGyOEX8tAVNWs.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 19952,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "RbdT5MOE4L-E7PPWKRITX",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/process-forking@RbdT5MOE4L-E7PPWKRITX.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 19640,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "jVsZFTzyrYEDyR8LiBQL0",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/memory-management@jVsZFTzyrYEDyR8LiBQL0.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 19744,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "O6-vG3FuoYet4D0hbiyrv",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/lock--mutex--semaphore@O6-vG3FuoYet4D0hbiyrv.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 19848,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "xUo5Ox_HTgGyeQMDIkVyK",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/concurrency-in-multiple-cores@xUo5Ox_HTgGyeQMDIkVyK.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 19952,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "Ge2nagN86ofa2y-yYR1lv",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/scheduling-algorithms@Ge2nagN86ofa2y-yYR1lv.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 20056,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "cpQvB0qMDL3-NWret7oeA",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/cpu-interrupts@cpQvB0qMDL3-NWret7oeA.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 20160,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "IEX6v_MYpE5Ylk_28K2ZU",
+			"type": "file",
+			"file": "raw/roadmap-sh/computer-science/processes-vs-threads@IEX6v_MYpE5Ylk_28K2ZU.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 20264,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "siguientes",
+			"type": "text",
+			"x": 0,
+			"y": 20584,
+			"width": 420,
+			"height": 200,
+			"color": "#4136D6",
+			"text": "**Have a look at the following related roadmaps**\n\n- [Data Structures & Algorithms](https://roadmap.sh/datastructures-and-algorithms)\n- [API Design](https://roadmap.sh/api-design)\n- [LeetCode](https://roadmap.sh/leetcode)"
+		}
+	],
+	"edges": [
+		{
+			"id": "e-titulo-procedencia",
+			"fromNode": "titulo",
+			"fromSide": "right",
+			"toNode": "procedencia",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-procedencia-leyenda",
+			"fromNode": "procedencia",
+			"fromSide": "right",
+			"toNode": "leyenda",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-leyenda-enlaces-0",
+			"fromNode": "leyenda",
+			"fromSide": "right",
+			"toNode": "enlaces-0",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-enlaces-0-enlaces-1",
+			"fromNode": "enlaces-0",
+			"fromSide": "right",
+			"toNode": "enlaces-1",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-001",
+			"fromNode": "tU4Umtnfu01t9gLlnlK6b",
+			"fromSide": "right",
+			"toNode": "RlKZzs44biQPgxD0tK1qx",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-002",
+			"fromNode": "tU4Umtnfu01t9gLlnlK6b",
+			"fromSide": "right",
+			"toNode": "mWW88VnkqWgDz02qw5zU-",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-003",
+			"fromNode": "tU4Umtnfu01t9gLlnlK6b",
+			"fromSide": "right",
+			"toNode": "jHKCLfLml8oZyj4829gx0",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-004",
+			"fromNode": "tU4Umtnfu01t9gLlnlK6b",
+			"fromSide": "right",
+			"toNode": "1kQJs-3Aw8Bi7d_Xh67zS",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-005",
+			"fromNode": "tU4Umtnfu01t9gLlnlK6b",
+			"fromSide": "right",
+			"toNode": "n4IsklfYJXFIyF1rGWuEa",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-006",
+			"fromNode": "tU4Umtnfu01t9gLlnlK6b",
+			"fromSide": "right",
+			"toNode": "1lQSUFrrIGq19nUnM92-I",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-007",
+			"fromNode": "tU4Umtnfu01t9gLlnlK6b",
+			"fromSide": "right",
+			"toNode": "1bDjg-KBDKRmE6f1MWY8l",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-008",
+			"fromNode": "etapa-01",
+			"fromSide": "right",
+			"toNode": "tU4Umtnfu01t9gLlnlK6b",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "ruta-01",
+			"fromNode": "titulo",
+			"fromSide": "bottom",
+			"toNode": "etapa-01",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "e-009",
+			"fromNode": "NM7q5REW1sJgMhxJhPpLT",
+			"fromSide": "right",
+			"toNode": "TwW6SO2IXqkxJXVjLzdwU",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-010",
+			"fromNode": "NM7q5REW1sJgMhxJhPpLT",
+			"fromSide": "right",
+			"toNode": "gr8BK6vq4AVwp_aUozZmf",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-011",
+			"fromNode": "NM7q5REW1sJgMhxJhPpLT",
+			"fromSide": "right",
+			"toNode": "hJB5gO9tosRlC4UmdSNzl",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-012",
+			"fromNode": "NM7q5REW1sJgMhxJhPpLT",
+			"fromSide": "right",
+			"toNode": "JI990pDX2jjNe6IH_Y_t0",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-013",
+			"fromNode": "NM7q5REW1sJgMhxJhPpLT",
+			"fromSide": "right",
+			"toNode": "G2dN2FO0SN_I-5AhO_EUk",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-014",
+			"fromNode": "NM7q5REW1sJgMhxJhPpLT",
+			"fromSide": "right",
+			"toNode": "pw3ZCC3HKU7D5SQwte4vE",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-015",
+			"fromNode": "_eWqiWUmOj0zUo_Ix3j1O",
+			"fromSide": "right",
+			"toNode": "G9dnegZ6zNvxrCZ3O_b_z",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-016",
+			"fromNode": "_eWqiWUmOj0zUo_Ix3j1O",
+			"fromSide": "right",
+			"toNode": "et7l85gnxjvzD2tDyHT_T",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-017",
+			"fromNode": "_eWqiWUmOj0zUo_Ix3j1O",
+			"fromSide": "right",
+			"toNode": "Q8ZJNeTbc22Q08Mra-McY",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-018",
+			"fromNode": "_eWqiWUmOj0zUo_Ix3j1O",
+			"fromSide": "right",
+			"toNode": "Jx1WWCjm8jkfAGtHv15n1",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-019",
+			"fromNode": "_eWqiWUmOj0zUo_Ix3j1O",
+			"fromSide": "right",
+			"toNode": "ZaWGLvZyu4sIPn-zwVISN",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-020",
+			"fromNode": "_eWqiWUmOj0zUo_Ix3j1O",
+			"fromSide": "right",
+			"toNode": "w4sxmZR1BjX6wlrZmuOlf",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-021",
+			"fromNode": "NM7q5REW1sJgMhxJhPpLT",
+			"fromSide": "right",
+			"toNode": "_eWqiWUmOj0zUo_Ix3j1O",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-022",
+			"fromNode": "vQm046o6ozcvLoqg9L6eL",
+			"fromSide": "right",
+			"toNode": "6Jy8SXHuYA08h9iLjKFWR",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-023",
+			"fromNode": "vQm046o6ozcvLoqg9L6eL",
+			"fromSide": "right",
+			"toNode": "QGx8it2N_85PiPVjpTGK_",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-024",
+			"fromNode": "vQm046o6ozcvLoqg9L6eL",
+			"fromSide": "right",
+			"toNode": "L4xtWOdqGUf4SbJkoOsNM",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-026",
+			"fromNode": "etiqueta-025",
+			"fromSide": "right",
+			"toNode": "rTnKJcPniUtqvfOyC88N0",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-027",
+			"fromNode": "etiqueta-025",
+			"fromSide": "right",
+			"toNode": "HZ1kk0TQ13FLC9t13BZl5",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-028",
+			"fromNode": "vQm046o6ozcvLoqg9L6eL",
+			"fromSide": "right",
+			"toNode": "etiqueta-025",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-029",
+			"fromNode": "NM7q5REW1sJgMhxJhPpLT",
+			"fromSide": "right",
+			"toNode": "vQm046o6ozcvLoqg9L6eL",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-031",
+			"fromNode": "NM7q5REW1sJgMhxJhPpLT",
+			"fromSide": "right",
+			"toNode": "enlace-030",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-032",
+			"fromNode": "etapa-02",
+			"fromSide": "right",
+			"toNode": "NM7q5REW1sJgMhxJhPpLT",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "ruta-02",
+			"fromNode": "etapa-01",
+			"fromSide": "bottom",
+			"toNode": "etapa-02",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "e-033",
+			"fromNode": "UpBrpmrUwYUB9eesNxCq5",
+			"fromSide": "right",
+			"toNode": "c-NrTtJuNihbHzyPEOKTW",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-034",
+			"fromNode": "UpBrpmrUwYUB9eesNxCq5",
+			"fromSide": "right",
+			"toNode": "ThLpVZQIJ4diY5m0dik8m",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-035",
+			"fromNode": "UpBrpmrUwYUB9eesNxCq5",
+			"fromSide": "right",
+			"toNode": "X33735aeAVSlJ6yv9GS-h",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-036",
+			"fromNode": "UpBrpmrUwYUB9eesNxCq5",
+			"fromSide": "right",
+			"toNode": "2cg5PogENPhiYFXQnV9xC",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-037",
+			"fromNode": "UpBrpmrUwYUB9eesNxCq5",
+			"fromSide": "right",
+			"toNode": "dUBRG_5aUYlICsjPbRlTf",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-039",
+			"fromNode": "etiqueta-038",
+			"fromSide": "right",
+			"toNode": "3F_QBv_sU39ehOxpurF88",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-040",
+			"fromNode": "etiqueta-038",
+			"fromSide": "right",
+			"toNode": "nnlMNkQn1HU4U9yPbV9kQ",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-041",
+			"fromNode": "etiqueta-038",
+			"fromSide": "right",
+			"toNode": "jymhjv8GiFALQpox6aZeu",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-042",
+			"fromNode": "etiqueta-038",
+			"fromSide": "right",
+			"toNode": "sVFvpsAO1_ZH9aliEj9aF",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-043",
+			"fromNode": "etiqueta-038",
+			"fromSide": "right",
+			"toNode": "5mMLr6tWbiSZuox1lx0_B",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-044",
+			"fromNode": "etiqueta-038",
+			"fromSide": "right",
+			"toNode": "m0umGQNdvg95UiNpQZsQN",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-045",
+			"fromNode": "UpBrpmrUwYUB9eesNxCq5",
+			"fromSide": "right",
+			"toNode": "etiqueta-038",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-046",
+			"fromNode": "etapa-03",
+			"fromSide": "right",
+			"toNode": "UpBrpmrUwYUB9eesNxCq5",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "ruta-03",
+			"fromNode": "etapa-02",
+			"fromSide": "bottom",
+			"toNode": "etapa-03",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "e-048",
+			"fromNode": "etiqueta-047",
+			"fromSide": "right",
+			"toNode": "4wGBYFZpcdTt97WTbSazx",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-049",
+			"fromNode": "etiqueta-047",
+			"fromSide": "right",
+			"toNode": "rOsHFXQm5jNz0RyZQ5ZGs",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-050",
+			"fromNode": "etiqueta-047",
+			"fromSide": "right",
+			"toNode": "ujDCW6zZE8dV_fpNf-oIl",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-051",
+			"fromNode": "etiqueta-047",
+			"fromSide": "right",
+			"toNode": "CovrRsBY-sYW_xSegcN6N",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-052",
+			"fromNode": "etiqueta-047",
+			"fromSide": "right",
+			"toNode": "be0Q8GW9ZX1JbPrBvbMji",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-053",
+			"fromNode": "etiqueta-047",
+			"fromSide": "right",
+			"toNode": "Bh-whDbcCjl3m6mRm9w02",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-054",
+			"fromNode": "7a6-AnBI-3tAU1dkOvPkx",
+			"fromSide": "right",
+			"toNode": "etiqueta-047",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-056",
+			"fromNode": "etiqueta-055",
+			"fromSide": "right",
+			"toNode": "0_qNhprnXU3i8koW3XTdD",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-057",
+			"fromNode": "etiqueta-055",
+			"fromSide": "right",
+			"toNode": "iLEOuQgUgU5Jc38iXDpp5",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-058",
+			"fromNode": "7a6-AnBI-3tAU1dkOvPkx",
+			"fromSide": "right",
+			"toNode": "etiqueta-055",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-060",
+			"fromNode": "etiqueta-059",
+			"fromSide": "right",
+			"toNode": "8kTg4O9MrTHRUrp6U-ctA",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-061",
+			"fromNode": "etiqueta-059",
+			"fromSide": "right",
+			"toNode": "XwyqBK9rgP1MMcJrdIzm5",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-062",
+			"fromNode": "7a6-AnBI-3tAU1dkOvPkx",
+			"fromSide": "right",
+			"toNode": "etiqueta-059",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-064",
+			"fromNode": "etiqueta-063",
+			"fromSide": "right",
+			"toNode": "vcV6TEM_PqXxtThdfMKGw",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-065",
+			"fromNode": "etiqueta-063",
+			"fromSide": "right",
+			"toNode": "Yf5gOIe7oiL19MjEVcpdw",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-066",
+			"fromNode": "etiqueta-063",
+			"fromSide": "right",
+			"toNode": "eY4nK2lPYsrR-a_8y2sao",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-067",
+			"fromNode": "etiqueta-063",
+			"fromSide": "right",
+			"toNode": "oJstm-8c-4seWbIWcNgDv",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-068",
+			"fromNode": "etiqueta-063",
+			"fromSide": "right",
+			"toNode": "Yrk2PLUa-_FAPlhCkMl3e",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-069",
+			"fromNode": "7a6-AnBI-3tAU1dkOvPkx",
+			"fromSide": "right",
+			"toNode": "etiqueta-063",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-071",
+			"fromNode": "etiqueta-070",
+			"fromSide": "right",
+			"toNode": "psTN5N66xoFHFopgd5faW",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-072",
+			"fromNode": "etiqueta-070",
+			"fromSide": "right",
+			"toNode": "KTrgf14Q6rg2f0v4dqq2s",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-073",
+			"fromNode": "etiqueta-070",
+			"fromSide": "right",
+			"toNode": "4_oGXwjzSY5cX9n7L4iAA",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-074",
+			"fromNode": "etiqueta-070",
+			"fromSide": "right",
+			"toNode": "Ke_ch4fnuKIiGAXUM_LPP",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-075",
+			"fromNode": "etiqueta-070",
+			"fromSide": "right",
+			"toNode": "chzP5_t2gMi6MstxEzCi5",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-076",
+			"fromNode": "7a6-AnBI-3tAU1dkOvPkx",
+			"fromSide": "right",
+			"toNode": "etiqueta-070",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-078",
+			"fromNode": "etiqueta-077",
+			"fromSide": "right",
+			"toNode": "l3X9UrEYTWs5kBXI1NNCf",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-079",
+			"fromNode": "etiqueta-077",
+			"fromSide": "right",
+			"toNode": "QrcijPiVT3bgqfkF-6ssi",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-080",
+			"fromNode": "etiqueta-077",
+			"fromSide": "right",
+			"toNode": "Wqhg7E-lOz1oNcRXjUej8",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-081",
+			"fromNode": "etiqueta-077",
+			"fromSide": "right",
+			"toNode": "Hqw2eGtgfbVggqXBnIOdI",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-082",
+			"fromNode": "etiqueta-077",
+			"fromSide": "right",
+			"toNode": "znpFIKwMJlepKJ8dH3kvC",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-083",
+			"fromNode": "7a6-AnBI-3tAU1dkOvPkx",
+			"fromSide": "right",
+			"toNode": "etiqueta-077",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-085",
+			"fromNode": "etiqueta-084",
+			"fromSide": "right",
+			"toNode": "aBjBHpq_OajgQjxdCobXD",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-086",
+			"fromNode": "etiqueta-084",
+			"fromSide": "right",
+			"toNode": "HlAmTY1udqDT2mTfBU9P-",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-087",
+			"fromNode": "etiqueta-084",
+			"fromSide": "right",
+			"toNode": "nODFT-i2YsxUVsgwWkIWn",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-088",
+			"fromNode": "etiqueta-084",
+			"fromSide": "right",
+			"toNode": "NcKW_3vJWL_rVlDBB_Qjs",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-089",
+			"fromNode": "7a6-AnBI-3tAU1dkOvPkx",
+			"fromSide": "right",
+			"toNode": "etiqueta-084",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-091",
+			"fromNode": "etiqueta-090",
+			"fromSide": "right",
+			"toNode": "hna0HLu0l4NTNNpyGqlW5",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-092",
+			"fromNode": "etiqueta-090",
+			"fromSide": "right",
+			"toNode": "cEsboPT8nLvo0Zt0_oBq6",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-093",
+			"fromNode": "etiqueta-090",
+			"fromSide": "right",
+			"toNode": "n11ujPI3of-52l2KW2CDQ",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-094",
+			"fromNode": "7a6-AnBI-3tAU1dkOvPkx",
+			"fromSide": "right",
+			"toNode": "etiqueta-090",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-095",
+			"fromNode": "etapa-04",
+			"fromSide": "right",
+			"toNode": "7a6-AnBI-3tAU1dkOvPkx",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "ruta-04",
+			"fromNode": "etapa-03",
+			"fromSide": "bottom",
+			"toNode": "etapa-04",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "e-096",
+			"fromNode": "NUWk-7IXmMU-4TT-oS8fF",
+			"fromSide": "right",
+			"toNode": "L4M5yFRKKR2axKXGcIA7d",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-097",
+			"fromNode": "NUWk-7IXmMU-4TT-oS8fF",
+			"fromSide": "right",
+			"toNode": "Ld1TUNS8713coMNvwhNIJ",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-098",
+			"fromNode": "NUWk-7IXmMU-4TT-oS8fF",
+			"fromSide": "right",
+			"toNode": "l5--4opvZoc_seVn__5R3",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-099",
+			"fromNode": "E9hf1ux1KKGHvvAShm67w",
+			"fromSide": "right",
+			"toNode": "g3b0kt1fCAjjYyS2WelWi",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-100",
+			"fromNode": "E9hf1ux1KKGHvvAShm67w",
+			"fromSide": "right",
+			"toNode": "Km5LvcJpyntrW2iA8h5e3",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-101",
+			"fromNode": "E9hf1ux1KKGHvvAShm67w",
+			"fromSide": "right",
+			"toNode": "8abFKMfaV9H8F38I0DcMT",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-102",
+			"fromNode": "E9hf1ux1KKGHvvAShm67w",
+			"fromSide": "right",
+			"toNode": "p6qub32jcaGloHXUDUrlG",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-103",
+			"fromNode": "NUWk-7IXmMU-4TT-oS8fF",
+			"fromSide": "right",
+			"toNode": "E9hf1ux1KKGHvvAShm67w",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-104",
+			"fromNode": "etapa-05",
+			"fromSide": "right",
+			"toNode": "NUWk-7IXmMU-4TT-oS8fF",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-105",
+			"fromNode": "etapa-05",
+			"fromSide": "right",
+			"toNode": "-bawIWfrYuAxy8cP-AGFS",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-106",
+			"fromNode": "vjMqqFsTxSjaiYxmliwLi",
+			"fromSide": "right",
+			"toNode": "U8AgY6I-62mN5Ohg9MsG6",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-107",
+			"fromNode": "vjMqqFsTxSjaiYxmliwLi",
+			"fromSide": "right",
+			"toNode": "rD_5n5bjiNMVC0cPhEVyG",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-108",
+			"fromNode": "etapa-05",
+			"fromSide": "right",
+			"toNode": "vjMqqFsTxSjaiYxmliwLi",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-109",
+			"fromNode": "DtG9EJonWi4_2oQ4fWOKY",
+			"fromSide": "right",
+			"toNode": "04hpfxI2x958tQI-0clsp",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-110",
+			"fromNode": "DtG9EJonWi4_2oQ4fWOKY",
+			"fromSide": "right",
+			"toNode": "hmwsNp60alS43kJg4A_Og",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-111",
+			"fromNode": "etapa-05",
+			"fromSide": "right",
+			"toNode": "DtG9EJonWi4_2oQ4fWOKY",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-112",
+			"fromNode": "etapa-05",
+			"fromSide": "right",
+			"toNode": "hTPLcuOW7eEE5oYhNfmOG",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "ruta-05",
+			"fromNode": "etapa-04",
+			"fromSide": "bottom",
+			"toNode": "etapa-05",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "e-113",
+			"fromNode": "DMuMsEowpevTCALtziwTB",
+			"fromSide": "right",
+			"toNode": "FZ8znJSz8PvQlnEyRLXmQ",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-114",
+			"fromNode": "DMuMsEowpevTCALtziwTB",
+			"fromSide": "right",
+			"toNode": "dVvYbrcaxHLpvtX6HbS7g",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-115",
+			"fromNode": "DMuMsEowpevTCALtziwTB",
+			"fromSide": "right",
+			"toNode": "ptfRNiU0mC0Q5SLA_FWZu",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-116",
+			"fromNode": "DMuMsEowpevTCALtziwTB",
+			"fromSide": "right",
+			"toNode": "X0CKM9LaJUrgI5gIdqFvU",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-117",
+			"fromNode": "DMuMsEowpevTCALtziwTB",
+			"fromSide": "right",
+			"toNode": "gaUT5K2xS-WQMrIA0Bkb_",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-118",
+			"fromNode": "etapa-06",
+			"fromSide": "right",
+			"toNode": "DMuMsEowpevTCALtziwTB",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-119",
+			"fromNode": "-De1hU2ONGwhQmUpsyrCO",
+			"fromSide": "right",
+			"toNode": "iPN9mSyFwYZER5HSkj6oL",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-120",
+			"fromNode": "-De1hU2ONGwhQmUpsyrCO",
+			"fromSide": "right",
+			"toNode": "BGhJNtszbYJtKyhqr2jax",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-121",
+			"fromNode": "-De1hU2ONGwhQmUpsyrCO",
+			"fromSide": "right",
+			"toNode": "J7DKRklMtJ94Y-18Jo50r",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-122",
+			"fromNode": "-De1hU2ONGwhQmUpsyrCO",
+			"fromSide": "right",
+			"toNode": "PpFQ0zmObZLvmBvqhTEMz",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-123",
+			"fromNode": "-De1hU2ONGwhQmUpsyrCO",
+			"fromSide": "right",
+			"toNode": "_2Jddpz_cdwyeIgrg5qt_",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-124",
+			"fromNode": "etapa-06",
+			"fromSide": "right",
+			"toNode": "-De1hU2ONGwhQmUpsyrCO",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "ruta-06",
+			"fromNode": "etapa-05",
+			"fromSide": "bottom",
+			"toNode": "etapa-06",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "e-125",
+			"fromNode": "cdNi0EYrQ5nsgNxFVnXL8",
+			"fromSide": "right",
+			"toNode": "HZ3_xyphbjhBPwwQo_rHH",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-126",
+			"fromNode": "cdNi0EYrQ5nsgNxFVnXL8",
+			"fromSide": "right",
+			"toNode": "lWnAY0DgrUOmT6yqnxeBN",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-127",
+			"fromNode": "etapa-07",
+			"fromSide": "right",
+			"toNode": "cdNi0EYrQ5nsgNxFVnXL8",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-128",
+			"fromNode": "YLCmZvoLkhOk9wlgYW2Ms",
+			"fromSide": "right",
+			"toNode": "3aM17dPKNi8tRJsW8lesI",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-129",
+			"fromNode": "YLCmZvoLkhOk9wlgYW2Ms",
+			"fromSide": "right",
+			"toNode": "ewXUHpOnjm8YrLhce1dAQ",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-130",
+			"fromNode": "YLCmZvoLkhOk9wlgYW2Ms",
+			"fromSide": "right",
+			"toNode": "0btHNkzWL1w_-pUgU_k2y",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-131",
+			"fromNode": "YLCmZvoLkhOk9wlgYW2Ms",
+			"fromSide": "right",
+			"toNode": "pLBfkzi0qfgVRqi_4AmMI",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-132",
+			"fromNode": "YLCmZvoLkhOk9wlgYW2Ms",
+			"fromSide": "right",
+			"toNode": "mJJ8DGUpBuHEJ7I6UTy1T",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-133",
+			"fromNode": "Lwkz7qozXRlVNA20zJbSw",
+			"fromSide": "right",
+			"toNode": "ZG-hWjVoS3p9XfrtBL0sD",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-134",
+			"fromNode": "Lwkz7qozXRlVNA20zJbSw",
+			"fromSide": "right",
+			"toNode": "yHeCRPhfAOWiggZeUHPU9",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-135",
+			"fromNode": "Lwkz7qozXRlVNA20zJbSw",
+			"fromSide": "right",
+			"toNode": "4QVVYjDODMWsjnrE-4UBs",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-136",
+			"fromNode": "YLCmZvoLkhOk9wlgYW2Ms",
+			"fromSide": "right",
+			"toNode": "Lwkz7qozXRlVNA20zJbSw",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-137",
+			"fromNode": "etapa-07",
+			"fromSide": "right",
+			"toNode": "YLCmZvoLkhOk9wlgYW2Ms",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "ruta-07",
+			"fromNode": "etapa-06",
+			"fromSide": "bottom",
+			"toNode": "etapa-07",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "e-138",
+			"fromNode": "etapa-08",
+			"fromSide": "right",
+			"toNode": "4qUVacMEz3XFiL_dMre6P",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-139",
+			"fromNode": "7DF3UhefOSqqTuccH8c8X",
+			"fromSide": "right",
+			"toNode": "OUistS7H7hQQxVV-lOg39",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-140",
+			"fromNode": "7DF3UhefOSqqTuccH8c8X",
+			"fromSide": "right",
+			"toNode": "eOL0_SzxBn7_xhNcBDi2D",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-141",
+			"fromNode": "7DF3UhefOSqqTuccH8c8X",
+			"fromSide": "right",
+			"toNode": "3jiV9R82qxpqIGfpEq_wK",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-142",
+			"fromNode": "7DF3UhefOSqqTuccH8c8X",
+			"fromSide": "right",
+			"toNode": "IaPd_zuLbiOCwoSHQLoIG",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-143",
+			"fromNode": "7DF3UhefOSqqTuccH8c8X",
+			"fromSide": "right",
+			"toNode": "UOYeM-hqIKCrB9hGez4Q_",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-144",
+			"fromNode": "7DF3UhefOSqqTuccH8c8X",
+			"fromSide": "right",
+			"toNode": "s0Pi6CemUUsmZSEu2j2gH",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-145",
+			"fromNode": "7DF3UhefOSqqTuccH8c8X",
+			"fromSide": "right",
+			"toNode": "C1eNsPjiQo8INbvL2Lt7L",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-146",
+			"fromNode": "7DF3UhefOSqqTuccH8c8X",
+			"fromSide": "right",
+			"toNode": "K96ggeWqd5OwoNnkL04pc",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-147",
+			"fromNode": "etapa-08",
+			"fromSide": "right",
+			"toNode": "7DF3UhefOSqqTuccH8c8X",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "ruta-08",
+			"fromNode": "etapa-07",
+			"fromSide": "bottom",
+			"toNode": "etapa-08",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "e-148",
+			"fromNode": "w-fvEiSJysywR3AOAB0ve",
+			"fromSide": "right",
+			"toNode": "-34WGppX6QC5fkCvfCghp",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-149",
+			"fromNode": "w-fvEiSJysywR3AOAB0ve",
+			"fromSide": "right",
+			"toNode": "xDiS0HmrEoPjkQg9x2O3o",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-150",
+			"fromNode": "w-fvEiSJysywR3AOAB0ve",
+			"fromSide": "right",
+			"toNode": "wAsZ-M5N9ERufQnBaXbAE",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-151",
+			"fromNode": "w-fvEiSJysywR3AOAB0ve",
+			"fromSide": "right",
+			"toNode": "4u5w9QCptLWuY9O7_UU8V",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-152",
+			"fromNode": "w-fvEiSJysywR3AOAB0ve",
+			"fromSide": "right",
+			"toNode": "r8V9bZpc98SrLvXc070bZ",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-153",
+			"fromNode": "w-fvEiSJysywR3AOAB0ve",
+			"fromSide": "right",
+			"toNode": "LCPEzpyAuHY3ggN3nYrNN",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-154",
+			"fromNode": "w-fvEiSJysywR3AOAB0ve",
+			"fromSide": "right",
+			"toNode": "qLLJ_ehC8tSRfXsorYMQz",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-155",
+			"fromNode": "w-fvEiSJysywR3AOAB0ve",
+			"fromSide": "right",
+			"toNode": "X1wv7xV69IEzepg8bF8oZ",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-156",
+			"fromNode": "w-fvEiSJysywR3AOAB0ve",
+			"fromSide": "right",
+			"toNode": "Kvz3Sn7L8CxP5ZXO1hlcU",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-157",
+			"fromNode": "w-fvEiSJysywR3AOAB0ve",
+			"fromSide": "right",
+			"toNode": "DeE_dZecLmKCjePovTfFS",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-158",
+			"fromNode": "w-fvEiSJysywR3AOAB0ve",
+			"fromSide": "right",
+			"toNode": "M4vdwAbjLPrLjWUsG_P1I",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-159",
+			"fromNode": "w-fvEiSJysywR3AOAB0ve",
+			"fromSide": "right",
+			"toNode": "YMO9oD_sbzyDZPNU2xZwe",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-160",
+			"fromNode": "w-fvEiSJysywR3AOAB0ve",
+			"fromSide": "right",
+			"toNode": "XeJi6TwpI5Uaszj00Uv_2",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-161",
+			"fromNode": "w-fvEiSJysywR3AOAB0ve",
+			"fromSide": "right",
+			"toNode": "gGmNJ8dK28iqrlQHPz6md",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-162",
+			"fromNode": "w-fvEiSJysywR3AOAB0ve",
+			"fromSide": "right",
+			"toNode": "bVjI14VismTHNCyA0mEBP",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-163",
+			"fromNode": "w-fvEiSJysywR3AOAB0ve",
+			"fromSide": "right",
+			"toNode": "JckRqZA8C6IqQLPpTCgf4",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-165",
+			"fromNode": "w-fvEiSJysywR3AOAB0ve",
+			"fromSide": "right",
+			"toNode": "enlace-164",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-166",
+			"fromNode": "etapa-09",
+			"fromSide": "right",
+			"toNode": "w-fvEiSJysywR3AOAB0ve",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "ruta-09",
+			"fromNode": "etapa-08",
+			"fromSide": "bottom",
+			"toNode": "etapa-09",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "e-167",
+			"fromNode": "zvlTQ0A-My4QDrslp_lru",
+			"fromSide": "right",
+			"toNode": "nprZscHdC_RdRIcGeGyVk",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-168",
+			"fromNode": "zvlTQ0A-My4QDrslp_lru",
+			"fromSide": "right",
+			"toNode": "Rw7QjLC8hLtXSwmU_9kHC",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-169",
+			"fromNode": "zvlTQ0A-My4QDrslp_lru",
+			"fromSide": "right",
+			"toNode": "XnxxEmr2TyW2kOpB4gtR5",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-170",
+			"fromNode": "zvlTQ0A-My4QDrslp_lru",
+			"fromSide": "right",
+			"toNode": "ii1vF74u3yrFNlw_21b3B",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-171",
+			"fromNode": "zvlTQ0A-My4QDrslp_lru",
+			"fromSide": "right",
+			"toNode": "tcQSH-eAvJUZuePTDjAIb",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-172",
+			"fromNode": "zvlTQ0A-My4QDrslp_lru",
+			"fromSide": "right",
+			"toNode": "05lkb3B86Won7Rkf-8DeD",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-173",
+			"fromNode": "zvlTQ0A-My4QDrslp_lru",
+			"fromSide": "right",
+			"toNode": "4bUmfuP2qgcli8I2Vm9zh",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-174",
+			"fromNode": "zvlTQ0A-My4QDrslp_lru",
+			"fromSide": "right",
+			"toNode": "_sm63rZNKoibVndeNgOpW",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-175",
+			"fromNode": "zvlTQ0A-My4QDrslp_lru",
+			"fromSide": "right",
+			"toNode": "W5B-v-BFcCRmuN0L1m6PI",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-176",
+			"fromNode": "zvlTQ0A-My4QDrslp_lru",
+			"fromSide": "right",
+			"toNode": "q3nRhTYS5wg9tYnQe2sCF",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-177",
+			"fromNode": "zvlTQ0A-My4QDrslp_lru",
+			"fromSide": "right",
+			"toNode": "uqfeiQ9K--QkGNwks4kjk",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-178",
+			"fromNode": "zvlTQ0A-My4QDrslp_lru",
+			"fromSide": "right",
+			"toNode": "g6HeyLptaAYx9QBKuHQyM",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-179",
+			"fromNode": "zvlTQ0A-My4QDrslp_lru",
+			"fromSide": "right",
+			"toNode": "BEbsUA39kZ5itqCwD585f",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-180",
+			"fromNode": "zvlTQ0A-My4QDrslp_lru",
+			"fromSide": "right",
+			"toNode": "lOj_ReWI1kQ3WajJZYOWU",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-181",
+			"fromNode": "zvlTQ0A-My4QDrslp_lru",
+			"fromSide": "right",
+			"toNode": "KhvYJtSCUBOpEZXjHpQde",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-182",
+			"fromNode": "zvlTQ0A-My4QDrslp_lru",
+			"fromSide": "right",
+			"toNode": "FjhZGhzJjYyDn0PShKmpX",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-183",
+			"fromNode": "zvlTQ0A-My4QDrslp_lru",
+			"fromSide": "right",
+			"toNode": "3r21avMlo0xFB9i7PHccX",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-184",
+			"fromNode": "zvlTQ0A-My4QDrslp_lru",
+			"fromSide": "right",
+			"toNode": "WUEmEtlszbISSIWDKpvg6",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-185",
+			"fromNode": "zvlTQ0A-My4QDrslp_lru",
+			"fromSide": "right",
+			"toNode": "3K65efPag2076dy-MeTg4",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-186",
+			"fromNode": "etapa-10",
+			"fromSide": "right",
+			"toNode": "zvlTQ0A-My4QDrslp_lru",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "ruta-10",
+			"fromNode": "etapa-09",
+			"fromSide": "bottom",
+			"toNode": "etapa-10",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "e-187",
+			"fromNode": "zG5t3HqbZnh9CGRqp1Sb-",
+			"fromSide": "right",
+			"toNode": "pZ5x_zDYGzW9VxYycyXtN",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-188",
+			"fromNode": "zG5t3HqbZnh9CGRqp1Sb-",
+			"fromSide": "right",
+			"toNode": "Fed5y1D95WPpqoVg7kmob",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-189",
+			"fromNode": "zG5t3HqbZnh9CGRqp1Sb-",
+			"fromSide": "right",
+			"toNode": "fYjoXB4rnkM5gg46sqVz5",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-190",
+			"fromNode": "zG5t3HqbZnh9CGRqp1Sb-",
+			"fromSide": "right",
+			"toNode": "2tUwl-br-SRuwADSzmQag",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-191",
+			"fromNode": "zG5t3HqbZnh9CGRqp1Sb-",
+			"fromSide": "right",
+			"toNode": "3pu2bGhoCLFIs6kNanwtz",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-192",
+			"fromNode": "zG5t3HqbZnh9CGRqp1Sb-",
+			"fromSide": "right",
+			"toNode": "u-c-UFegRb7xqsmvj9gVb",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-194",
+			"fromNode": "zG5t3HqbZnh9CGRqp1Sb-",
+			"fromSide": "right",
+			"toNode": "enlace-193",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-195",
+			"fromNode": "etapa-11",
+			"fromSide": "right",
+			"toNode": "zG5t3HqbZnh9CGRqp1Sb-",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "ruta-11",
+			"fromNode": "etapa-10",
+			"fromSide": "bottom",
+			"toNode": "etapa-11",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "e-196",
+			"fromNode": "JnJbJtsqKbVETY2vdLqCO",
+			"fromSide": "right",
+			"toNode": "7r7o8pYhFHVAJIv0wNT6X",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-197",
+			"fromNode": "JnJbJtsqKbVETY2vdLqCO",
+			"fromSide": "right",
+			"toNode": "bDZ34BPm3lX06ERSE10cY",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-198",
+			"fromNode": "JnJbJtsqKbVETY2vdLqCO",
+			"fromSide": "right",
+			"toNode": "EX_e4B6G07zTb4JjJ7482",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-199",
+			"fromNode": "JnJbJtsqKbVETY2vdLqCO",
+			"fromSide": "right",
+			"toNode": "3rPSp135TdSCyvXzEzn4p",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-201",
+			"fromNode": "JnJbJtsqKbVETY2vdLqCO",
+			"fromSide": "right",
+			"toNode": "enlace-200",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-202",
+			"fromNode": "etapa-12",
+			"fromSide": "right",
+			"toNode": "JnJbJtsqKbVETY2vdLqCO",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "ruta-12",
+			"fromNode": "etapa-11",
+			"fromSide": "bottom",
+			"toNode": "etapa-12",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "e-203",
+			"fromNode": "-emdKpD5uRNuvem5rbFXJ",
+			"fromSide": "right",
+			"toNode": "1eglba39q426Nh0E0qcdj",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-204",
+			"fromNode": "-emdKpD5uRNuvem5rbFXJ",
+			"fromSide": "right",
+			"toNode": "U3379F4AO1KSmGtVmPr27",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-205",
+			"fromNode": "-emdKpD5uRNuvem5rbFXJ",
+			"fromSide": "right",
+			"toNode": "AxiGqbteK7ZSXEUt_zckH",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-206",
+			"fromNode": "-emdKpD5uRNuvem5rbFXJ",
+			"fromSide": "right",
+			"toNode": "DjTQjMbika4_yTzrBpcmB",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-207",
+			"fromNode": "-emdKpD5uRNuvem5rbFXJ",
+			"fromSide": "right",
+			"toNode": "GDLKJkKgB-i7n0YcV2NDa",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-208",
+			"fromNode": "etapa-13",
+			"fromSide": "right",
+			"toNode": "-emdKpD5uRNuvem5rbFXJ",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-209",
+			"fromNode": "ETEUA7jaEGyOEX8tAVNWs",
+			"fromSide": "right",
+			"toNode": "RbdT5MOE4L-E7PPWKRITX",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-210",
+			"fromNode": "ETEUA7jaEGyOEX8tAVNWs",
+			"fromSide": "right",
+			"toNode": "jVsZFTzyrYEDyR8LiBQL0",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-211",
+			"fromNode": "ETEUA7jaEGyOEX8tAVNWs",
+			"fromSide": "right",
+			"toNode": "O6-vG3FuoYet4D0hbiyrv",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-212",
+			"fromNode": "ETEUA7jaEGyOEX8tAVNWs",
+			"fromSide": "right",
+			"toNode": "xUo5Ox_HTgGyeQMDIkVyK",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-213",
+			"fromNode": "ETEUA7jaEGyOEX8tAVNWs",
+			"fromSide": "right",
+			"toNode": "Ge2nagN86ofa2y-yYR1lv",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-214",
+			"fromNode": "ETEUA7jaEGyOEX8tAVNWs",
+			"fromSide": "right",
+			"toNode": "cpQvB0qMDL3-NWret7oeA",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-215",
+			"fromNode": "ETEUA7jaEGyOEX8tAVNWs",
+			"fromSide": "right",
+			"toNode": "IEX6v_MYpE5Ylk_28K2ZU",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-216",
+			"fromNode": "etapa-13",
+			"fromSide": "right",
+			"toNode": "ETEUA7jaEGyOEX8tAVNWs",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "ruta-13",
+			"fromNode": "etapa-12",
+			"fromSide": "bottom",
+			"toNode": "etapa-13",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "ruta-fin",
+			"fromNode": "etapa-13",
+			"fromSide": "bottom",
+			"toNode": "siguientes",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "rel-217",
+			"fromNode": "vcV6TEM_PqXxtThdfMKGw",
+			"fromSide": "right",
+			"toNode": "Ke_ch4fnuKIiGAXUM_LPP",
+			"toSide": "right",
+			"toEnd": "arrow",
+			"color": "2",
+			"label": "mismo tema"
+		},
+		{
+			"id": "rel-218",
+			"fromNode": "Yf5gOIe7oiL19MjEVcpdw",
+			"fromSide": "right",
+			"toNode": "chzP5_t2gMi6MstxEzCi5",
+			"toSide": "right",
+			"toEnd": "arrow",
+			"color": "2",
+			"label": "mismo tema"
+		},
+		{
+			"id": "rel-219",
+			"fromNode": "oJstm-8c-4seWbIWcNgDv",
+			"fromSide": "right",
+			"toNode": "l3X9UrEYTWs5kBXI1NNCf",
+			"toSide": "right",
+			"toEnd": "arrow",
+			"color": "2",
+			"label": "mismo tema"
+		},
+		{
+			"id": "rel-220",
+			"fromNode": "l5--4opvZoc_seVn__5R3",
+			"fromSide": "right",
+			"toNode": "Km5LvcJpyntrW2iA8h5e3",
+			"toSide": "right",
+			"toEnd": "arrow",
+			"color": "2",
+			"label": "mismo tema"
+		},
+		{
+			"id": "extra-221",
+			"toEnd": "arrow",
+			"fromNode": "L4xtWOdqGUf4SbJkoOsNM",
+			"fromSide": "right",
+			"toNode": "Wqhg7E-lOz1oNcRXjUej8",
+			"toSide": "right",
+			"color": "2",
+			"label": "relacionado"
+		},
+		{
+			"id": "extra-222",
+			"toEnd": "arrow",
+			"fromNode": "L4xtWOdqGUf4SbJkoOsNM",
+			"fromSide": "right",
+			"toNode": "znpFIKwMJlepKJ8dH3kvC",
+			"toSide": "right",
+			"color": "2",
+			"label": "relacionado"
+		},
+		{
+			"id": "extra-223",
+			"toEnd": "arrow",
+			"fromNode": "pw3ZCC3HKU7D5SQwte4vE",
+			"fromSide": "right",
+			"toNode": "CovrRsBY-sYW_xSegcN6N",
+			"toSide": "right",
+			"color": "2",
+			"label": "relacionado"
+		},
+		{
+			"id": "extra-224",
+			"toEnd": "arrow",
+			"fromNode": "et7l85gnxjvzD2tDyHT_T",
+			"fromSide": "right",
+			"toNode": "7DF3UhefOSqqTuccH8c8X",
+			"toSide": "right",
+			"color": "2",
+			"label": "relacionado"
+		},
+		{
+			"id": "extra-225",
+			"toEnd": "arrow",
+			"fromNode": "ZaWGLvZyu4sIPn-zwVISN",
+			"fromSide": "right",
+			"toNode": "7DF3UhefOSqqTuccH8c8X",
+			"toSide": "right",
+			"color": "2",
+			"label": "relacionado"
+		},
+		{
+			"id": "extra-226",
+			"toEnd": "arrow",
+			"fromNode": "G2dN2FO0SN_I-5AhO_EUk",
+			"fromSide": "right",
+			"toNode": "EX_e4B6G07zTb4JjJ7482",
+			"toSide": "right",
+			"color": "2",
+			"label": "relacionado"
+		},
+		{
+			"id": "extra-227",
+			"toEnd": "arrow",
+			"fromNode": "4u5w9QCptLWuY9O7_UU8V",
+			"fromSide": "right",
+			"toNode": "cEsboPT8nLvo0Zt0_oBq6",
+			"toSide": "right",
+			"color": "2",
+			"label": "relacionado"
+		},
+		{
+			"id": "extra-228",
+			"toEnd": "arrow",
+			"fromNode": "JI990pDX2jjNe6IH_Y_t0",
+			"fromSide": "right",
+			"toNode": "LCPEzpyAuHY3ggN3nYrNN",
+			"toSide": "right",
+			"color": "2",
+			"label": "relacionado"
+		},
+		{
+			"id": "extra-229",
+			"toEnd": "arrow",
+			"fromNode": "_sm63rZNKoibVndeNgOpW",
+			"fromSide": "right",
+			"toNode": "O6-vG3FuoYet4D0hbiyrv",
+			"toSide": "right",
+			"color": "2",
+			"label": "relacionado"
+		},
+		{
+			"id": "extra-230",
+			"toEnd": "arrow",
+			"fromNode": "BGhJNtszbYJtKyhqr2jax",
+			"fromSide": "right",
+			"toNode": "X1wv7xV69IEzepg8bF8oZ",
+			"toSide": "right",
+			"color": "2",
+			"label": "relacionado"
+		},
+		{
+			"id": "extra-231",
+			"toEnd": "arrow",
+			"fromNode": "2tUwl-br-SRuwADSzmQag",
+			"fromSide": "right",
+			"toNode": "Kvz3Sn7L8CxP5ZXO1hlcU",
+			"toSide": "right",
+			"color": "2",
+			"label": "relacionado"
+		},
+		{
+			"id": "extra-232",
+			"toEnd": "arrow",
+			"fromNode": "4qUVacMEz3XFiL_dMre6P",
+			"fromSide": "right",
+			"toNode": "L4M5yFRKKR2axKXGcIA7d",
+			"toSide": "right",
+			"color": "2",
+			"label": "relacionado"
+		},
+		{
+			"id": "extra-233",
+			"toEnd": "arrow",
+			"fromNode": "s0Pi6CemUUsmZSEu2j2gH",
+			"fromSide": "right",
+			"toNode": "BEbsUA39kZ5itqCwD585f",
+			"toSide": "right",
+			"color": "2",
+			"label": "relacionado"
+		}
+	]
+}

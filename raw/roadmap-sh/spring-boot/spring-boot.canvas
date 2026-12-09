@@ -1,0 +1,1268 @@
+{
+	"nodes": [
+		{
+			"id": "grupo-01",
+			"type": "group",
+			"label": "1. Introduction",
+			"x": 420,
+			"y": -40,
+			"width": 810,
+			"height": 1176
+		},
+		{
+			"id": "grupo-02",
+			"type": "group",
+			"label": "2. Spring Security",
+			"x": 420,
+			"y": 1296,
+			"width": 810,
+			"height": 472
+		},
+		{
+			"id": "grupo-03",
+			"type": "group",
+			"label": "3. Spring Boot",
+			"x": 420,
+			"y": 1928,
+			"width": 750,
+			"height": 472
+		},
+		{
+			"id": "grupo-04",
+			"type": "group",
+			"label": "4. Hibernate and Spring Data",
+			"x": 420,
+			"y": 2560,
+			"width": 810,
+			"height": 704
+		},
+		{
+			"id": "grupo-05",
+			"type": "group",
+			"label": "5. Microservices",
+			"x": 420,
+			"y": 3424,
+			"width": 1220,
+			"height": 680
+		},
+		{
+			"id": "grupo-06",
+			"type": "group",
+			"label": "6. Spring MVC",
+			"x": 420,
+			"y": 4264,
+			"width": 810,
+			"height": 472
+		},
+		{
+			"id": "grupo-07",
+			"type": "group",
+			"label": "7. Testing",
+			"x": 420,
+			"y": 4896,
+			"width": 810,
+			"height": 472
+		},
+		{
+			"id": "titulo",
+			"type": "text",
+			"text": "# Spring Boot\n\nStep by step guide to becoming a Spring Boot developer.",
+			"x": 0,
+			"y": -460,
+			"width": 300,
+			"height": 260,
+			"color": "1"
+		},
+		{
+			"id": "procedencia",
+			"type": "file",
+			"file": "raw/roadmap-sh/spring-boot/_procedencia.md",
+			"width": 420,
+			"x": 380,
+			"y": -460,
+			"height": 260
+		},
+		{
+			"id": "leyenda",
+			"type": "text",
+			"width": 480,
+			"text": "### Leyenda\n\n- Amarillo intenso: *topic* · amarillo claro: *subtopic* (cada tarjeta es su nota)\n- Negrita sin color: agrupador de roadmap.sh (sin nota propia)\n- Morado: enlace a otro roadmap · flechas grises: ruta de etapas\n- Naranja *mismo tema* / *relacionado*: añadido, no está en roadmap.sh",
+			"x": 840,
+			"y": -460,
+			"height": 260
+		},
+		{
+			"id": "relacionados",
+			"type": "text",
+			"width": 340,
+			"color": "#4136D6",
+			"text": "**Related Roadmaps**\n\n- [Backend Roadmap](https://roadmap.sh/backend)\n- [Java Roadmap](https://roadmap.sh/java)\n- [System Design Roadmap](https://roadmap.sh/system-design)\n- [DevOps Roadmap](https://roadmap.sh/devops)\n- [Docker Roadmap](https://roadmap.sh/docker)\n- [Kubernetes Roadmap](https://roadmap.sh/kubernetes)\n- [Redis Roadmap](https://roadmap.sh/redis)",
+			"x": 1360,
+			"y": -460,
+			"height": 260
+		},
+		{
+			"id": "faq",
+			"type": "text",
+			"width": 640,
+			"color": "4",
+			"text": "### Preguntas frecuentes (FAQ de roadmap.sh)\n\n#### What is Spring Boot used for?\n\nSpring Boot is a framework for building enterprise Java applications. It’s suitable for cloud and on-premises deployment and for creating web, microservices, and client/server software. Spring Boot encompasses both front-end (presentation and business logic) and back-end (persistence abstraction and database connectivity) functionality.\n\n#### Is Spring Boot easy to learn?\n\nLearning Spring Boot is easy, especially if you already have a background in Java. Spring Boot is designed to simplify building Java applications by reducing setup and configuration time. Also, Spring Boot has excellent **documentation** and **tutorials** available, which will make your life easier along the way.\n\n#### How to prepare for a Spring Boot interview?\n\nThere are several things you can do to be better prepared for your Spring Boot interview, including mastering foundational topics like basic Spring Boot annotations, dependency management, Spring-managed components, Spring Boot auto-configuration, and so on. Once you’ve grasped the surfer-level concepts, explore what happens under the hood to gain mastery. It's also worth researching the specific company to understand how they use Spring Boot, which will help you tailor your answers and demonstrate genuine interest. Finally, we highly recommend checking our dedicated [Spring Boot interview questions](https://roadmap.sh/questions/spring-boot) guides",
+			"x": 1740,
+			"y": -460,
+			"height": 260
+		},
+		{
+			"id": "etapa-01",
+			"type": "text",
+			"text": "## 1. Introduction",
+			"x": 0,
+			"y": 0,
+			"width": 300,
+			"height": 110,
+			"color": "6"
+		},
+		{
+			"id": "jy2heDVZuM6ASCXlI1TDn",
+			"type": "file",
+			"file": "raw/roadmap-sh/spring-boot/introduction@jy2heDVZuM6ASCXlI1TDn.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 508,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "WrUCyVfFNUpHB8jyjjKna",
+			"type": "file",
+			"file": "raw/roadmap-sh/spring-boot/terminology@WrUCyVfFNUpHB8jyjjKna.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 0,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "yuXN-rD4AyyPYUYOR50L_",
+			"type": "file",
+			"file": "raw/roadmap-sh/spring-boot/architecture@yuXN-rD4AyyPYUYOR50L_.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 104,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "WGf3W6bdWL0rK0o6O28G2",
+			"type": "file",
+			"file": "raw/roadmap-sh/spring-boot/why-use-spring@WGf3W6bdWL0rK0o6O28G2.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 208,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "OB--nMudscm0p6RqqfA7T",
+			"type": "file",
+			"file": "raw/roadmap-sh/spring-boot/configuration@OB--nMudscm0p6RqqfA7T.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 312,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "C2EQ5J1aJYF9e9Rr2KysT",
+			"type": "file",
+			"file": "raw/roadmap-sh/spring-boot/dependency-injection@C2EQ5J1aJYF9e9Rr2KysT.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 416,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "PlUU_vzFQ3Xx6Z5XREIYP",
+			"type": "file",
+			"file": "raw/roadmap-sh/spring-boot/spring-ioc@PlUU_vzFQ3Xx6Z5XREIYP.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 520,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "wV1_I_4czMIxpBionvLs4",
+			"type": "file",
+			"file": "raw/roadmap-sh/spring-boot/spring-aop@wV1_I_4czMIxpBionvLs4.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 624,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "QiNWE4sMTao3cVzjt3yPp",
+			"type": "file",
+			"file": "raw/roadmap-sh/spring-boot/spring-mvc@QiNWE4sMTao3cVzjt3yPp.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 728,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "HdCpfGMrMaXxk5QrtYn3X",
+			"type": "file",
+			"file": "raw/roadmap-sh/spring-boot/annotations@HdCpfGMrMaXxk5QrtYn3X.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 832,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "KdN62IpNgPFMndXfLaYa1",
+			"type": "file",
+			"file": "raw/roadmap-sh/spring-boot/spring-bean-scope@KdN62IpNgPFMndXfLaYa1.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 936,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "enlace-011",
+			"type": "text",
+			"text": "↗ [Visit Java Roadmap](https://roadmap.sh/java)",
+			"color": "#4136D6",
+			"x": 870,
+			"y": 1040,
+			"width": 260,
+			"height": 56
+		},
+		{
+			"id": "etapa-02",
+			"type": "text",
+			"text": "## 2. Spring Security",
+			"x": 0,
+			"y": 1336,
+			"width": 300,
+			"height": 110,
+			"color": "6"
+		},
+		{
+			"id": "KaUdyVWEiZa6lUDRBlOKt",
+			"type": "file",
+			"file": "raw/roadmap-sh/spring-boot/spring-security@KaUdyVWEiZa6lUDRBlOKt.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 1492,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "ssdk2iAt4avhc8B5tnIzQ",
+			"type": "file",
+			"file": "raw/roadmap-sh/spring-boot/authentication@ssdk2iAt4avhc8B5tnIzQ.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 1336,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "c7w7Z3Coa81FKa_yAKTse",
+			"type": "file",
+			"file": "raw/roadmap-sh/spring-boot/authorization@c7w7Z3Coa81FKa_yAKTse.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 1440,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "p7t3RlIIm9U08GFC6azff",
+			"type": "file",
+			"file": "raw/roadmap-sh/spring-boot/oauth2@p7t3RlIIm9U08GFC6azff.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 1544,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "1My7mbdwAbRcJoiA50pWW",
+			"type": "file",
+			"file": "raw/roadmap-sh/spring-boot/jwt-authentication@1My7mbdwAbRcJoiA50pWW.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 1648,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etapa-03",
+			"type": "text",
+			"text": "## 3. Spring Boot",
+			"x": 0,
+			"y": 1968,
+			"width": 300,
+			"height": 110,
+			"color": "6"
+		},
+		{
+			"id": "etiqueta-019",
+			"type": "text",
+			"text": "**Spring Boot**",
+			"x": 460,
+			"y": 2136,
+			"width": 260,
+			"height": 56
+		},
+		{
+			"id": "JrH2hiu27PhIO1VtrArMa",
+			"type": "file",
+			"file": "raw/roadmap-sh/spring-boot/spring-boot-starters@JrH2hiu27PhIO1VtrArMa.md",
+			"color": "#FDFF00",
+			"x": 810,
+			"y": 1968,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "88-h3d7kb-VmUBsnUUXW_",
+			"type": "file",
+			"file": "raw/roadmap-sh/spring-boot/autoconfiguration@88-h3d7kb-VmUBsnUUXW_.md",
+			"color": "#FDFF00",
+			"x": 810,
+			"y": 2072,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "N7hd3d_XQtvOgnCqdCFt3",
+			"type": "file",
+			"file": "raw/roadmap-sh/spring-boot/actuators@N7hd3d_XQtvOgnCqdCFt3.md",
+			"color": "#FDFF00",
+			"x": 810,
+			"y": 2176,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "ONb0VnSUMY8JBeW3G2mTp",
+			"type": "file",
+			"file": "raw/roadmap-sh/spring-boot/embedded-server@ONb0VnSUMY8JBeW3G2mTp.md",
+			"color": "#FDFF00",
+			"x": 810,
+			"y": 2280,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etapa-04",
+			"type": "text",
+			"text": "## 4. Hibernate and Spring Data",
+			"x": 0,
+			"y": 2600,
+			"width": 300,
+			"height": 110,
+			"color": "6"
+		},
+		{
+			"id": "h5-HnycxfbJgwalSdXTAz",
+			"type": "file",
+			"file": "raw/roadmap-sh/spring-boot/hibernate@h5-HnycxfbJgwalSdXTAz.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 2704,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "H9Z0EvKT_148vD0mR-dUf",
+			"type": "file",
+			"file": "raw/roadmap-sh/spring-boot/transactions@H9Z0EvKT_148vD0mR-dUf.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 2600,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "D4ybyh0ydvl9W2_xUcvZ_",
+			"type": "file",
+			"file": "raw/roadmap-sh/spring-boot/relationships@D4ybyh0ydvl9W2_xUcvZ_.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 2704,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "Ijmy0J3VyaeTGXtu2VkkQ",
+			"type": "file",
+			"file": "raw/roadmap-sh/spring-boot/entity-lifecycle@Ijmy0J3VyaeTGXtu2VkkQ.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 2808,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "pvVLbFQoT50vz_VRK4VbJ",
+			"type": "file",
+			"file": "raw/roadmap-sh/spring-boot/spring-data@pvVLbFQoT50vz_VRK4VbJ.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 3040,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "6u08QN-pUeFm3o0h5Scfm",
+			"type": "file",
+			"file": "raw/roadmap-sh/spring-boot/spring-data-jpa@6u08QN-pUeFm3o0h5Scfm.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 2936,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "fy-TphbqkLpR1zvFcr7dg",
+			"type": "file",
+			"file": "raw/roadmap-sh/spring-boot/spring-data-mongodb@fy-TphbqkLpR1zvFcr7dg.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 3040,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "dd1A-MyzBs_kNOtVG7f1D",
+			"type": "file",
+			"file": "raw/roadmap-sh/spring-boot/spring-data-jdbc@dd1A-MyzBs_kNOtVG7f1D.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 3144,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etapa-05",
+			"type": "text",
+			"text": "## 5. Microservices",
+			"x": 0,
+			"y": 3464,
+			"width": 300,
+			"height": 110,
+			"color": "6"
+		},
+		{
+			"id": "jU_KHoPUSU_HoIKk0ZpRF",
+			"type": "file",
+			"file": "raw/roadmap-sh/spring-boot/microservices@jU_KHoPUSU_HoIKk0ZpRF.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 3724,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "VWNDYSw83Vzi2UPQprJ5z",
+			"type": "file",
+			"file": "raw/roadmap-sh/spring-boot/spring-cloud@VWNDYSw83Vzi2UPQprJ5z.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 3724,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "f-i0NX2KOzCh3JwkaSPFo",
+			"type": "file",
+			"file": "raw/roadmap-sh/spring-boot/spring-cloud-gateway@f-i0NX2KOzCh3JwkaSPFo.md",
+			"color": "#FFE599",
+			"x": 1280,
+			"y": 3464,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "9hG3CB8r41bUb_s8-0u73",
+			"type": "file",
+			"file": "raw/roadmap-sh/spring-boot/cloud-config@9hG3CB8r41bUb_s8-0u73.md",
+			"color": "#FFE599",
+			"x": 1280,
+			"y": 3568,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "kqpSlO--X9-xYxfq1KFVe",
+			"type": "file",
+			"file": "raw/roadmap-sh/spring-boot/spring-cloud-circuit-breaker@kqpSlO--X9-xYxfq1KFVe.md",
+			"color": "#FFE599",
+			"x": 1280,
+			"y": 3672,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "EKSXTMSN2xdaleJ4wOV1A",
+			"type": "file",
+			"file": "raw/roadmap-sh/spring-boot/spring-cloud-open-feign@EKSXTMSN2xdaleJ4wOV1A.md",
+			"color": "#FFE599",
+			"x": 1280,
+			"y": 3776,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "GsmBGRohWbJ6XOaALFZ8o",
+			"type": "file",
+			"file": "raw/roadmap-sh/spring-boot/micrometer@GsmBGRohWbJ6XOaALFZ8o.md",
+			"color": "#FFE599",
+			"x": 1280,
+			"y": 3880,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "6sLE6gb5Y477SmO2GhQIG",
+			"type": "file",
+			"file": "raw/roadmap-sh/spring-boot/eureka@6sLE6gb5Y477SmO2GhQIG.md",
+			"color": "#FFE599",
+			"x": 1280,
+			"y": 3984,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etapa-06",
+			"type": "text",
+			"text": "## 6. Spring MVC",
+			"x": 0,
+			"y": 4304,
+			"width": 300,
+			"height": 110,
+			"color": "6"
+		},
+		{
+			"id": "S-BbOoRD7anvoJrprjoKF",
+			"type": "file",
+			"file": "raw/roadmap-sh/spring-boot/spring-mvc@S-BbOoRD7anvoJrprjoKF.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 4460,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "35NTx2eO1j02sjy4m6DPq",
+			"type": "file",
+			"file": "raw/roadmap-sh/spring-boot/servlet@35NTx2eO1j02sjy4m6DPq.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 4304,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "Lz0GPMiYzb30iFJdv1dL6",
+			"type": "file",
+			"file": "raw/roadmap-sh/spring-boot/jsp-files@Lz0GPMiYzb30iFJdv1dL6.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 4408,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "_vS_zdJZegZS6MIKAFyg8",
+			"type": "file",
+			"file": "raw/roadmap-sh/spring-boot/architecture@_vS_zdJZegZS6MIKAFyg8.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 4512,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "sgA06Tu9Y4cEHtfI8CyLL",
+			"type": "file",
+			"file": "raw/roadmap-sh/spring-boot/components@sgA06Tu9Y4cEHtfI8CyLL.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 4616,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etapa-07",
+			"type": "text",
+			"text": "## 7. Testing",
+			"x": 0,
+			"y": 4936,
+			"width": 300,
+			"height": 110,
+			"color": "6"
+		},
+		{
+			"id": "7Qqrh_Rz_7uAD49g9sDzi",
+			"type": "file",
+			"file": "raw/roadmap-sh/spring-boot/testing@7Qqrh_Rz_7uAD49g9sDzi.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 5092,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "Nhx2QiSD_4pVWD17lsCbu",
+			"type": "file",
+			"file": "raw/roadmap-sh/spring-boot/jpa-test@Nhx2QiSD_4pVWD17lsCbu.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 4936,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "5d1BERqTKNJMKiBcqa8Ie",
+			"type": "file",
+			"file": "raw/roadmap-sh/spring-boot/mock-mvc@5d1BERqTKNJMKiBcqa8Ie.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 5040,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "p91CaVPh5GMzFU0yEU_hl",
+			"type": "file",
+			"file": "raw/roadmap-sh/spring-boot/springboottest-annotation@p91CaVPh5GMzFU0yEU_hl.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 5144,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "i77NTa0hpGGBjmql9u_CT",
+			"type": "file",
+			"file": "raw/roadmap-sh/spring-boot/mockbean-annotation@i77NTa0hpGGBjmql9u_CT.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 5248,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "siguientes",
+			"type": "text",
+			"x": 0,
+			"y": 5568,
+			"width": 420,
+			"height": 200,
+			"color": "#4136D6",
+			"text": "**For ecosystem and more, check these other roadmaps**\n\n- [Frontend Roadmap](https://roadmap.sh/java) *(en roadmap.sh este botón apunta a /java)*\n- [Backend Roadmap](https://roadmap.sh/backend)"
+		}
+	],
+	"edges": [
+		{
+			"id": "e-titulo-procedencia",
+			"fromNode": "titulo",
+			"fromSide": "right",
+			"toNode": "procedencia",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-procedencia-leyenda",
+			"fromNode": "procedencia",
+			"fromSide": "right",
+			"toNode": "leyenda",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-leyenda-relacionados",
+			"fromNode": "leyenda",
+			"fromSide": "right",
+			"toNode": "relacionados",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-relacionados-faq",
+			"fromNode": "relacionados",
+			"fromSide": "right",
+			"toNode": "faq",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-001",
+			"fromNode": "jy2heDVZuM6ASCXlI1TDn",
+			"fromSide": "right",
+			"toNode": "WrUCyVfFNUpHB8jyjjKna",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-002",
+			"fromNode": "jy2heDVZuM6ASCXlI1TDn",
+			"fromSide": "right",
+			"toNode": "yuXN-rD4AyyPYUYOR50L_",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-003",
+			"fromNode": "jy2heDVZuM6ASCXlI1TDn",
+			"fromSide": "right",
+			"toNode": "WGf3W6bdWL0rK0o6O28G2",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-004",
+			"fromNode": "jy2heDVZuM6ASCXlI1TDn",
+			"fromSide": "right",
+			"toNode": "OB--nMudscm0p6RqqfA7T",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-005",
+			"fromNode": "jy2heDVZuM6ASCXlI1TDn",
+			"fromSide": "right",
+			"toNode": "C2EQ5J1aJYF9e9Rr2KysT",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-006",
+			"fromNode": "jy2heDVZuM6ASCXlI1TDn",
+			"fromSide": "right",
+			"toNode": "PlUU_vzFQ3Xx6Z5XREIYP",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-007",
+			"fromNode": "jy2heDVZuM6ASCXlI1TDn",
+			"fromSide": "right",
+			"toNode": "wV1_I_4czMIxpBionvLs4",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-008",
+			"fromNode": "jy2heDVZuM6ASCXlI1TDn",
+			"fromSide": "right",
+			"toNode": "QiNWE4sMTao3cVzjt3yPp",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-009",
+			"fromNode": "jy2heDVZuM6ASCXlI1TDn",
+			"fromSide": "right",
+			"toNode": "HdCpfGMrMaXxk5QrtYn3X",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-010",
+			"fromNode": "jy2heDVZuM6ASCXlI1TDn",
+			"fromSide": "right",
+			"toNode": "KdN62IpNgPFMndXfLaYa1",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-012",
+			"fromNode": "jy2heDVZuM6ASCXlI1TDn",
+			"fromSide": "right",
+			"toNode": "enlace-011",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-013",
+			"fromNode": "etapa-01",
+			"fromSide": "right",
+			"toNode": "jy2heDVZuM6ASCXlI1TDn",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "ruta-01",
+			"fromNode": "titulo",
+			"fromSide": "bottom",
+			"toNode": "etapa-01",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "e-014",
+			"fromNode": "KaUdyVWEiZa6lUDRBlOKt",
+			"fromSide": "right",
+			"toNode": "ssdk2iAt4avhc8B5tnIzQ",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-015",
+			"fromNode": "KaUdyVWEiZa6lUDRBlOKt",
+			"fromSide": "right",
+			"toNode": "c7w7Z3Coa81FKa_yAKTse",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-016",
+			"fromNode": "KaUdyVWEiZa6lUDRBlOKt",
+			"fromSide": "right",
+			"toNode": "p7t3RlIIm9U08GFC6azff",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-017",
+			"fromNode": "KaUdyVWEiZa6lUDRBlOKt",
+			"fromSide": "right",
+			"toNode": "1My7mbdwAbRcJoiA50pWW",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-018",
+			"fromNode": "etapa-02",
+			"fromSide": "right",
+			"toNode": "KaUdyVWEiZa6lUDRBlOKt",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "ruta-02",
+			"fromNode": "etapa-01",
+			"fromSide": "bottom",
+			"toNode": "etapa-02",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "e-020",
+			"fromNode": "etiqueta-019",
+			"fromSide": "right",
+			"toNode": "JrH2hiu27PhIO1VtrArMa",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-021",
+			"fromNode": "etiqueta-019",
+			"fromSide": "right",
+			"toNode": "88-h3d7kb-VmUBsnUUXW_",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-022",
+			"fromNode": "etiqueta-019",
+			"fromSide": "right",
+			"toNode": "N7hd3d_XQtvOgnCqdCFt3",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-023",
+			"fromNode": "etiqueta-019",
+			"fromSide": "right",
+			"toNode": "ONb0VnSUMY8JBeW3G2mTp",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-024",
+			"fromNode": "etapa-03",
+			"fromSide": "right",
+			"toNode": "etiqueta-019",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "ruta-03",
+			"fromNode": "etapa-02",
+			"fromSide": "bottom",
+			"toNode": "etapa-03",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "e-025",
+			"fromNode": "h5-HnycxfbJgwalSdXTAz",
+			"fromSide": "right",
+			"toNode": "H9Z0EvKT_148vD0mR-dUf",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-026",
+			"fromNode": "h5-HnycxfbJgwalSdXTAz",
+			"fromSide": "right",
+			"toNode": "D4ybyh0ydvl9W2_xUcvZ_",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-027",
+			"fromNode": "h5-HnycxfbJgwalSdXTAz",
+			"fromSide": "right",
+			"toNode": "Ijmy0J3VyaeTGXtu2VkkQ",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-028",
+			"fromNode": "etapa-04",
+			"fromSide": "right",
+			"toNode": "h5-HnycxfbJgwalSdXTAz",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-029",
+			"fromNode": "pvVLbFQoT50vz_VRK4VbJ",
+			"fromSide": "right",
+			"toNode": "6u08QN-pUeFm3o0h5Scfm",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-030",
+			"fromNode": "pvVLbFQoT50vz_VRK4VbJ",
+			"fromSide": "right",
+			"toNode": "fy-TphbqkLpR1zvFcr7dg",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-031",
+			"fromNode": "pvVLbFQoT50vz_VRK4VbJ",
+			"fromSide": "right",
+			"toNode": "dd1A-MyzBs_kNOtVG7f1D",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-032",
+			"fromNode": "etapa-04",
+			"fromSide": "right",
+			"toNode": "pvVLbFQoT50vz_VRK4VbJ",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "ruta-04",
+			"fromNode": "etapa-03",
+			"fromSide": "bottom",
+			"toNode": "etapa-04",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "e-033",
+			"fromNode": "VWNDYSw83Vzi2UPQprJ5z",
+			"fromSide": "right",
+			"toNode": "f-i0NX2KOzCh3JwkaSPFo",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-034",
+			"fromNode": "VWNDYSw83Vzi2UPQprJ5z",
+			"fromSide": "right",
+			"toNode": "9hG3CB8r41bUb_s8-0u73",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-035",
+			"fromNode": "VWNDYSw83Vzi2UPQprJ5z",
+			"fromSide": "right",
+			"toNode": "kqpSlO--X9-xYxfq1KFVe",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-036",
+			"fromNode": "VWNDYSw83Vzi2UPQprJ5z",
+			"fromSide": "right",
+			"toNode": "EKSXTMSN2xdaleJ4wOV1A",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-037",
+			"fromNode": "VWNDYSw83Vzi2UPQprJ5z",
+			"fromSide": "right",
+			"toNode": "GsmBGRohWbJ6XOaALFZ8o",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-038",
+			"fromNode": "VWNDYSw83Vzi2UPQprJ5z",
+			"fromSide": "right",
+			"toNode": "6sLE6gb5Y477SmO2GhQIG",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-039",
+			"fromNode": "jU_KHoPUSU_HoIKk0ZpRF",
+			"fromSide": "right",
+			"toNode": "VWNDYSw83Vzi2UPQprJ5z",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-040",
+			"fromNode": "etapa-05",
+			"fromSide": "right",
+			"toNode": "jU_KHoPUSU_HoIKk0ZpRF",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "ruta-05",
+			"fromNode": "etapa-04",
+			"fromSide": "bottom",
+			"toNode": "etapa-05",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "e-041",
+			"fromNode": "S-BbOoRD7anvoJrprjoKF",
+			"fromSide": "right",
+			"toNode": "35NTx2eO1j02sjy4m6DPq",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-042",
+			"fromNode": "S-BbOoRD7anvoJrprjoKF",
+			"fromSide": "right",
+			"toNode": "Lz0GPMiYzb30iFJdv1dL6",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-043",
+			"fromNode": "S-BbOoRD7anvoJrprjoKF",
+			"fromSide": "right",
+			"toNode": "_vS_zdJZegZS6MIKAFyg8",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-044",
+			"fromNode": "S-BbOoRD7anvoJrprjoKF",
+			"fromSide": "right",
+			"toNode": "sgA06Tu9Y4cEHtfI8CyLL",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-045",
+			"fromNode": "etapa-06",
+			"fromSide": "right",
+			"toNode": "S-BbOoRD7anvoJrprjoKF",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "ruta-06",
+			"fromNode": "etapa-05",
+			"fromSide": "bottom",
+			"toNode": "etapa-06",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "e-046",
+			"fromNode": "7Qqrh_Rz_7uAD49g9sDzi",
+			"fromSide": "right",
+			"toNode": "Nhx2QiSD_4pVWD17lsCbu",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-047",
+			"fromNode": "7Qqrh_Rz_7uAD49g9sDzi",
+			"fromSide": "right",
+			"toNode": "5d1BERqTKNJMKiBcqa8Ie",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-048",
+			"fromNode": "7Qqrh_Rz_7uAD49g9sDzi",
+			"fromSide": "right",
+			"toNode": "p91CaVPh5GMzFU0yEU_hl",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-049",
+			"fromNode": "7Qqrh_Rz_7uAD49g9sDzi",
+			"fromSide": "right",
+			"toNode": "i77NTa0hpGGBjmql9u_CT",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-050",
+			"fromNode": "etapa-07",
+			"fromSide": "right",
+			"toNode": "7Qqrh_Rz_7uAD49g9sDzi",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "ruta-07",
+			"fromNode": "etapa-06",
+			"fromSide": "bottom",
+			"toNode": "etapa-07",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "ruta-fin",
+			"fromNode": "etapa-07",
+			"fromSide": "bottom",
+			"toNode": "siguientes",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "rel-051",
+			"fromNode": "QiNWE4sMTao3cVzjt3yPp",
+			"fromSide": "right",
+			"toNode": "S-BbOoRD7anvoJrprjoKF",
+			"toSide": "right",
+			"toEnd": "arrow",
+			"color": "2",
+			"label": "mismo tema"
+		},
+		{
+			"id": "extra-052",
+			"toEnd": "arrow",
+			"fromNode": "yuXN-rD4AyyPYUYOR50L_",
+			"fromSide": "right",
+			"toNode": "_vS_zdJZegZS6MIKAFyg8",
+			"toSide": "right",
+			"color": "2",
+			"label": "relacionado"
+		},
+		{
+			"id": "extra-053",
+			"toEnd": "arrow",
+			"fromNode": "ONb0VnSUMY8JBeW3G2mTp",
+			"fromSide": "right",
+			"toNode": "35NTx2eO1j02sjy4m6DPq",
+			"toSide": "right",
+			"color": "2",
+			"label": "relacionado"
+		},
+		{
+			"id": "extra-054",
+			"toEnd": "arrow",
+			"fromNode": "N7hd3d_XQtvOgnCqdCFt3",
+			"fromSide": "right",
+			"toNode": "GsmBGRohWbJ6XOaALFZ8o",
+			"toSide": "right",
+			"color": "2",
+			"label": "relacionado"
+		},
+		{
+			"id": "extra-055",
+			"toEnd": "arrow",
+			"fromNode": "6u08QN-pUeFm3o0h5Scfm",
+			"fromSide": "right",
+			"toNode": "Nhx2QiSD_4pVWD17lsCbu",
+			"toSide": "right",
+			"color": "2",
+			"label": "relacionado"
+		},
+		{
+			"id": "extra-056",
+			"toEnd": "arrow",
+			"fromNode": "S-BbOoRD7anvoJrprjoKF",
+			"fromSide": "right",
+			"toNode": "5d1BERqTKNJMKiBcqa8Ie",
+			"toSide": "right",
+			"color": "2",
+			"label": "relacionado"
+		}
+	]
+}

@@ -1,0 +1,1891 @@
+{
+	"nodes": [
+		{
+			"id": "grupo-01",
+			"type": "group",
+			"label": "1. 1 · Mathematics",
+			"x": 420,
+			"y": -40,
+			"width": 1160,
+			"height": 264
+		},
+		{
+			"id": "grupo-02",
+			"type": "group",
+			"label": "2. 2 · Statistics",
+			"x": 420,
+			"y": 384,
+			"width": 1160,
+			"height": 1168
+		},
+		{
+			"id": "grupo-03",
+			"type": "group",
+			"label": "3. 3 · Econometrics",
+			"x": 420,
+			"y": 1712,
+			"width": 1160,
+			"height": 800
+		},
+		{
+			"id": "grupo-04",
+			"type": "group",
+			"label": "4. 4 · Coding",
+			"x": 420,
+			"y": 2672,
+			"width": 1160,
+			"height": 560
+		},
+		{
+			"id": "grupo-05",
+			"type": "group",
+			"label": "5. 5 · Exploratory Data Analysis",
+			"x": 420,
+			"y": 3392,
+			"width": 1160,
+			"height": 216
+		},
+		{
+			"id": "grupo-06",
+			"type": "group",
+			"label": "6. 6 · Machine Learning",
+			"x": 420,
+			"y": 3768,
+			"width": 1160,
+			"height": 376
+		},
+		{
+			"id": "grupo-07",
+			"type": "group",
+			"label": "7. 7 · Deep Learning",
+			"x": 420,
+			"y": 4304,
+			"width": 1160,
+			"height": 376
+		},
+		{
+			"id": "grupo-08",
+			"type": "group",
+			"label": "8. 8 · MLOps",
+			"x": 420,
+			"y": 4840,
+			"width": 1160,
+			"height": 160
+		},
+		{
+			"id": "grupo-09",
+			"type": "group",
+			"label": "9. 9 · AI Engineering",
+			"x": 420,
+			"y": 5190,
+			"width": 1160,
+			"height": 376
+		},
+		{
+			"id": "grupo-10",
+			"type": "group",
+			"label": "10. 10 · Vibe Coding",
+			"x": 420,
+			"y": 5726,
+			"width": 1160,
+			"height": 296
+		},
+		{
+			"id": "titulo",
+			"type": "text",
+			"text": "# AI and Data Scientist\n\nStep by step roadmap guide to becoming an AI and Data Scientist.",
+			"x": 0,
+			"y": -460,
+			"width": 300,
+			"height": 260,
+			"color": "1"
+		},
+		{
+			"id": "procedencia",
+			"type": "file",
+			"file": "raw/roadmap-sh/ai-data-scientist/_procedencia.md",
+			"width": 420,
+			"x": 380,
+			"y": -460,
+			"height": 260
+		},
+		{
+			"id": "leyenda",
+			"type": "text",
+			"width": 500,
+			"text": "### Leyenda\n\n- Etapas numeradas 1–10 como en roadmap.sh\n- Amarillo intenso: tema (su nota) · amarillo claro con texto: tema del roadmap sin nota en raw/\n- Verde ☐: punto de la checklist del roadmap\n- Morado: recurso enlazado por roadmap.sh · flechas grises: ruta de etapas\n- Naranja *relacionado*: añadido, no está en roadmap.sh",
+			"x": 840,
+			"y": -460,
+			"height": 260
+		},
+		{
+			"id": "relacionados",
+			"type": "text",
+			"width": 380,
+			"color": "#4136D6",
+			"text": "**Related Roadmaps**\n\n- [Data Analyst Roadmap](https://roadmap.sh/data-analyst)\n- [AI Engineer Roadmap](https://roadmap.sh/ai-engineer)\n- [Python for Data Analysis Roadmap](https://roadmap.sh/python-data-analysis)\n- [R Programming Roadmap](https://roadmap.sh/r-programming)",
+			"x": 1380,
+			"y": -460,
+			"height": 260
+		},
+		{
+			"id": "faq",
+			"type": "text",
+			"width": 720,
+			"color": "4",
+			"text": "### Preguntas frecuentes (FAQ de roadmap.sh)\n\n#### What is a data scientist?\n\nA data scientist is a person who extracts actionable insights from data by using programming, statistics, machine learning, and domain knowledge.\n\nThat is a very generic description, however, the field of data science is so broad that it's tough to define the role without going into the specifics.\n\nTo give you an example of what a data scientist can do, take a closer look at the last selfie you took. Look at your face; what emotion are you showing? Are you happy? Sad? Crying? Laughing? All at the same time? For you, answering those questions is trivially simple; however, getting a computer to do it is a whole different problem.\n\nAnd that's where data scientists come into play.\n\nData scientists take unstructured data (like video, photos, text files, etc) and structured data (like database rows, spreadsheets, etc) and figure out what it all means. By analyzing this data (some call it \"big data\"), they help companies make better decisions, such as understanding what customers want, how they feel about their products, or even predicting future trends.\n\nThey help find the hidden answers in the data, which is what makes this profession so appealing to some.\n\nWhat does a data scientist do?Most data scientists collect, organize, and study data to uncover useful insights. At a high level, here's a simple way to break that process down:\n\n**Collecting Data:** They gather information from various sources, like websites, databases, or devices. Depending on the project, the sources of information might be very different, but the point is that once the data enters the domains of the data scientist, it's all 1's and 0's for them to process.\n\n**Cleaning Data:** Before being able to use the data, they need to ensure the data is formatted correctly, doesn't have any holes, and that the values actually make sense within the context of their source (i.e., that there are not too many \"outliers\"). They fix these mistakes and make sure the data is ready to use.\n\n**Analyzing Data:** They use tools and techniques, like exploratory data analysis, charts, or algorithms, to find patterns and trends.\n\n**Sharing Insights:** Once they're done with their analysis, the last step is sharing the results. Data scientists explain their findings in easy-to-understand ways, often with visuals, so that others can take action based on the data.\n\nFor example, using these steps, a data scientist might help a company predict which products will sell best next month based on historical sales data and customer trends.\n\nHow do you become a data scientist?There is no single way to become a data scientist, however, the journey usually involves these steps:\n\n**#1. Learn the Basics:** Start with math (like statistics) and programming (Python or R) to understand and process data efficiently.\n\n**#2. Practice with Data:** Begin with small projects, like analyzing trends or creating charts, and gradually tackle more complex goals.\n\n**#3. Take Courses:** Use online classes and tutorials to learn Data Science step by step.\n\n**#4. Build a Portfolio:** Solve real-world problems and share your work to showcase your skills and attract opportunities.\n\n**#5. Get Experience:** Seek internships or entry-level roles to apply and grow your skills.\n\nIn the end, you have to keep in mind that this is a marathon, not a race. Rushing through knowledge or cutting corners for the sake of speed will only limit your options and your understanding by the time you actually do get the job.\n\nWith curiosity and practice, anyone can start exploring the world of Data Science.\n\n#### What degree do you need to become a data scientist?\n\nYou don't need a specific degree to become a data scientist, but fields like Computer Science, Mathematics, Statistics, or Engineering are helpful for their focus on programming, algorithms, and databases.\n\nDegrees in Physics, Economics, or Social Sciences also provide critical thinking and research skills valuable for analyzing data.\n\nRecently, many have transitioned into Data Science through bootcamps or online courses, highlighting the importance of practical skills over formal degrees.\n\n#### Is becoming a data scientist a good career path?\n\nYes, [becoming a data scientist is a good career path](https://roadmap.sh/ai-data-scientist/career-path) for many reasons, although all of them stem from the same one: technology is generating more and more data every day, and making sense of it is crucial for any business. The main derived reasons validating data science as a great career choice are:\n\n**High Demand:** Companies in almost every industry need data scientists to help them make sense of their data. This creates plenty of job opportunities.\n\n**Competitive Salaries:** Data Science is one of the highest-paying fields in tech, making it financially rewarding.\n\n**Diverse Applications:** Getting bored in the field of data science is quite a challenge. If you think about it, data science skills can be applied in healthcare, finance, marketing, sports, and more, offering flexibility in choosing industries.\n\n**Continuous Learning:** The field evolves quickly, which makes it exciting for those who love learning and staying up-to-date with new tools and techniques.\n\n**Impactful Work:** Data scientists solve real-world problems, like predicting diseases, optimizing business processes, or making products more user-friendly.\n\nWhile the path requires dedication and learning, the rewards—both professional and personal—make it a worthwhile choice for those who enjoy working with data and solving problems.\n\n#### What are data scientist salaries like?\n\nData scientist salaries vary based on factors such as location, experience, and industry, making them very hard to average and provide values that are useful to everyone around the globe.\n\nHere's an overview of average annual salaries for entry-level data scientists in various regions based on information gathered from Glassdoor and Indeed:\n\nIn the United States, according to Glassdoor, the average salary for an entry-level data scientist is approximately $110k per year. Indeed, on the other hand, reports an average salary of around $54,313 per year for entry-level data scientists.\n\nFor European countries, like Spain, for example, the average salary for an entry-level data scientist is about $40k per year. In the **United Kingdom**, while there aren't a lot of details for entry-level positions, reports show that the average salary for a data scientist in London is £50k per year, suggesting that entry-level positions may start lower.\n\nFinally, in **Canada**, the average salary for entry-level data scientists is around CAD 88k.\n\nRemember that all these figures are averages and can vary based on individual qualifications, specific job roles, the employing organization, and even your ability to negotiate your salary.\n\nHowever, generally speaking, Data Science is considered a well-compensated field with opportunities for growth and advancement.\n\n#### What skills does a data scientist need?\n\nThe most important [data science skills](https://roadmap.sh/ai-data-scientist/skills) a data scientist needs to possess are all listed in this roadmap.\n\nAt a high level, a data scientist needs a mix of technical and soft skills to succeed. Here are some of the key skills:\n\n**Programming:** Knowing Python, R, or [SQL](https://roadmap.sh/sql) is a big plus, as relying on others to deploy your work can be limiting.\n\n**Statistics & Math:** Essential for interpreting and modeling data, focusing on statistics, probability, and linear algebra.\n\n**Data Visualization:** Master creating charts, graphs, and dashboards to effectively share your findings.\n\n**Machine Learning:** Understand algorithms and models for predicting and classifying data.\n\n**Big Data Tools:** Basic knowledge of Hadoop or Spark helps in handling large datasets and collaborating with data engineers.\n\n**Data Wrangling:** Cleaning and prepping messy data is a must-have skill.\n\n**Critical Thinking:** Asking the right questions and solving novel problems is key.\n\n**Communication:** Simplify complex findings for stakeholders.\n\n**Domain Knowledge:** Knowing your industry (e.g., finance or healthcare) helps you choose the right tools and approaches.\n\nThese skills combined will help data scientists extract actionable insights from data and drive decision-making in organizations. Test your current knowledge with [these top data science interview questions](https://roadmap.sh/questions/data-science).\n\n#### What tools do data scientists use?\n\nThe [tools used by data scientists](https://roadmap.sh/ai-data-scientist/tools) vary quite a lot depending on the projects they're working on, the industry they're in, and even on their focus (whether they're purely theoretical data scientists or if they're also writing production-ready code).\n\nThat said, here are some of the most common tools used in the data science field:\n\n**Programming Languages:** **Python** is one of the most popular programming languages for data analysis, machine learning, and visualization. It is also ideal for developing microservices that make your ML models available to the public. On the other hand, something like R would be perfect for statistical computing and data visualization. Finally, **SQL** is used to query and manage databases.\n\n**Data Manipulation and Analysis Tools:** Libraries like **Pandas** and **NumPy** are industry standards for data manipulation in Python. If you're using R instead, check out Dplyr and Tidyr; they're both great for data manipulation in that language. Both quantitative and qualitative data are processed and analyzed using tools like Pandas, NumPy, Dplyr, and Tidyr.\n\n**Data Visualization Tools:** Tableau and Power BI are some of the most used tools for creating interactive dashboards. If, on the other hand, you require more control and customization, you might want to look at Matplotlib and Seaborn; they are Python libraries for generating graphs and plots.\n\n**Machine Learning Frameworks:** In this case, there aren't that many options; the industry is currently focusing on Scikit-learn, a Python library for machine learning, TensorFlow, and PyTorch, which focus more on deep learning applications.\n\n**Big Data Tools:** Hadoop and Spark are de facto standards at this point for handling and processing large datasets.\n\n**Databases:** If you're looking into SQL, MySQL, and [PostgreSQL](https://roadmap.sh/postgresql-dba), they are your best bets. For NoSQL, a great starting point is MongoDB.\n\n**Cloud Platforms:** In this category, nothing beats the 3 big ones: **AWS**, **Google Cloud**, and **Azure**. If you're looking for scalable storage, processing, and machine learning services, you've found your answers.\n\n**Version Control:** In terms of industry standards, **Git** is pretty much alone here.\n\n**Collaboration Tools:** **Jupyter Notebooks** and **RStudio** are designed for sharing code and analysis in an interactive format.\n\n#### What is the Data Science Lifecycle?\n\nThe [Data Science Lifecycle](https://roadmap.sh/ai-data-scientist/lifecycle) is the process data scientists follow to complete a data science project.\n\nIt consists of several stages:\n\n**Problem Definition:** Clearly define the problem you want to solve and understand the objectives.\n\n**Data Collection:** Gather relevant data from various sources, such as databases, APIs, or external datasets.\n\n**Data Preparation:** Clean, organize, and preprocess the data to ensure it's ready for analysis. This includes handling missing values, removing duplicates, and formatting data correctly.\n\n**Exploratory Data Analysis (EDA):** Analyze the data to identify patterns, trends, and relationships. Use visualization tools to gain insights.\n\n**Model Building:** Develop and train machine learning models or statistical algorithms to solve the problem.\n\n**Model Evaluation:** Test the model's performance using metrics like accuracy, precision, recall, or F1 score to ensure it meets the objectives.\n\n**Deployment:** Integrate the model into production systems so it can be used in real-world applications.\n\n**Monitoring and Maintenance:** Continuously monitor the model's performance and update it as needed to adapt to new data or changing requirements.\n\nWith these steps, data scientists ensure that they cover all the basics when working on a project, from ideation to production release.\n\n#### How are data scientists different from AI Engineers?\n\nData scientists are different from [AI Engineers](https://roadmap.sh/ai-engineer), however, they're often confused due to overlapping skills.\n\nFor **data scientists**, the focus is to analyze data and uncover insights, while in the case of **AI Engineers**, their focus is on building, deploying, and maintaining AI systems. **Data scientists** tend to be great at data manipulation (Python, R, SQL) and statistical analysis, while **AI Engineers** are quite skilled in software engineering, programming, and machine learning frameworks.\n\nIn the end, **data scientists** will provide insights, reports, and predictive models. While **AI Engineers** will deliver AI-powered applications, APIs, and scalable systems.\n\nMore on this topic here: [Data Science vs AI](https://roadmap.sh/ai-data-scientist/vs-ai).\n\n#### What is the difference between Data Science and Data Analytics?\n\nThe difference between [data science and data analytics](https://roadmap.sh/ai-data-scientist/vs-data-analytics) might not be obvious at first sight, but it's a big one once you look closer into both roles. Data science involves creating predictive models, applying statistical methods, and exploring data to uncover insights. It usually includes advanced techniques such as machine learning. Data analysts, on the other hand, focus on analyzing current and historical data to answer specific questions and generate reports or dashboards, often with less emphasis on predictive modeling or advanced algorithms.\n\n#### What is the difference between Data Science and Statistics?\n\nThe difference between [data science vs statistics](https://roadmap.sh/ai-data-scientist/vs-statistics) is that the first one is an interdisciplinary field that not only relies on statistical methods but also incorporates programming, data engineering, and domain expertise.\n\nIt usually works with large-scale, unstructured data (sometimes) and uses techniques such as machine learning and data visualization to derive insights and drive decisions.\n\nStatistics, on the other hand, is centered mainly on mathematical theories and probability, used to analyze controlled datasets. It traditionally emphasizes hypothesis testing, model fitting, and drawing conclusions from sample data.\n\n#### What is the difference between Data Science and Business Analytics?\n\nThe [difference between data science and business analytics](https://roadmap.sh/ai-data-scientist/vs-business-analytics) is that data science focuses on extracting insights from massive and diverse datasets by developing predictive models and leveraging advanced algorithms.\n\nBusiness Analytics, on the other hand, is more concerned with analyzing historical data and generating reports to support immediate data-driven decision making.\n\nIn a data science vs business analytics scenario, you're confronting development and insight discovery vs historical data analysis.\n\n#### What is the difference between Data Science and Machine Learning?\n\nThe [difference between data science and machine learning](https://roadmap.sh/ai-data-scientist/vs-machine-learning) is actually not that clear; in fact, many developers confuse them as being the same thing. Machine learning can be seen as a subset of data science that specifically deals with creating and refining algorithms capable of learning from data.\n\nIts primary goal is to make predictions or classify data based on learned patterns. Data science, however, encompasses a wider spectrum—from data collection and cleaning to analysis and communication of insights—using a variety of tools, including machine learning techniques, to trigger decision-making.\n\n#### What is the difference between Data Science and Computer Science?\n\nThe [difference between data science and computer science](https://roadmap.sh/ai-data-scientist/vs-computer-science) is that data science applies statistical and computational methods to solve real-world problems using data, while computer science is a broader discipline that covers theory, algorithms, programming languages, and system design.\n\nYou could even say that the question of data science vs computer science makes no sense because the latter is just an umbrella term that encompasses the first one and many other disciplines.\n\n#### What is the difference between Data Science and Cyber Security?\n\nThe [difference between data science and cyber security](https://roadmap.sh/ai-data-scientist/vs-cyber-security) is that while the first one is centered on analyzing and interpreting data to generate actionable insights, the latter is focused on protecting systems, networks, and data from unauthorized access and cyber threats.\n\nIn other words, the question of data science vs cyber security could be answered shortly by saying that data science seeks to leverage data for better decision-making, and cyber security is dedicated to safeguarding information and ensuring system integrity.\n\n#### What is the difference between Data Science and Software Engineering?\n\nThe [difference between data science and software engineering](https://roadmap.sh/ai-data-scientist/vs-software-engineering) is that data science focuses on extracting insights from data through statistical analysis, machine learning, and data visualization. Software Engineering, on the other hand, is centered on designing, building, and maintaining software systems.\n\nWhile both fields require programming skills, data scientists primarily manipulate and analyze data to support decision-making, and software engineers focus more on building the architecture and systems that allow for the creation of a specific software functionality.\n\n#### What is the difference between Data Science and Data Engineering?\n\nThe main [difference between data science and data engineering](https://roadmap.sh/ai-data-scientist/vs-data-engineering) is their focus.\n\nData Science focuses on analyzing and modeling data to extract insights and make predictions. It emphasizes statistics, machine learning, and visualization. Data engineering involves building and maintaining the infrastructure and pipelines needed to collect, store, and process data efficiently from multiple data sources. Data engineers ensure that data scientists have clean, accessible, and reliable data for their analyses.\n\n#### How long does it take to become a data scientist?\n\nBecoming a data scientist can take between 1 to 3 years, on average, considering a focused approach. Of course, keep in mind that this answer will highly depend on your approach to becoming a data scientist and your prior experience. And if you're aiming for a position as a senior data scientist, the time to get there will increase significantly if you haven't started yet.\n\nA strong foundation in programming, statistics, and ML is essential for this to happen. Many achieve this through a combination of formal education, such as a degree or certification program, and hands-on projects to build practical skills.",
+			"x": 1800,
+			"y": -460,
+			"height": 260
+		},
+		{
+			"id": "etapa-01",
+			"type": "text",
+			"text": "## 1. 1 · Mathematics",
+			"x": 0,
+			"y": 0,
+			"width": 300,
+			"height": 110,
+			"color": "6"
+		},
+		{
+			"id": "aStaDENn5PhEa-cFvNzXa",
+			"type": "file",
+			"file": "raw/roadmap-sh/ai-data-scientist/mathematics@aStaDENn5PhEa-cFvNzXa.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 52,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "todo-gWMvD83hVXeTmCuHGIiOL",
+			"type": "text",
+			"text": "☐ **Linear Algebra, Calculus, Mathematical Analysis**",
+			"color": "4",
+			"x": 870,
+			"y": 0,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "enlace-001",
+			"type": "text",
+			"text": "↗ [Mathematics for Machine Learning](https://imp.i384100.net/baqMYv)",
+			"color": "#4136D6",
+			"x": 1280,
+			"y": 0,
+			"width": 260,
+			"height": 56
+		},
+		{
+			"id": "todo-mwPJh33MEUQ4Co_LiVEOb",
+			"type": "text",
+			"text": "☐ **Differential Calculus**",
+			"color": "4",
+			"x": 870,
+			"y": 104,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "enlace-004",
+			"type": "text",
+			"text": "↗ [Coursera: Algebra and Differential Calculus](https://imp.i384100.net/LX5M7M)",
+			"color": "#4136D6",
+			"x": 1280,
+			"y": 104,
+			"width": 260,
+			"height": 56
+		},
+		{
+			"id": "etapa-02",
+			"type": "text",
+			"text": "## 2. 2 · Statistics",
+			"x": 0,
+			"y": 424,
+			"width": 300,
+			"height": 110,
+			"color": "6"
+		},
+		{
+			"id": "4WZL_fzJ3cZdWLLDoWN8D",
+			"type": "file",
+			"file": "raw/roadmap-sh/ai-data-scientist/statistics@4WZL_fzJ3cZdWLLDoWN8D.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 928,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "todo-Y9YJdARIRqqCBCy3GVYdA",
+			"type": "text",
+			"text": "☐ **Statistics, CLT**",
+			"color": "4",
+			"x": 870,
+			"y": 424,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "enlace-008",
+			"type": "text",
+			"text": "↗ [Coursera: Introduction to Statistics](https://imp.i384100.net/3eRv4v)",
+			"color": "#4136D6",
+			"x": 1280,
+			"y": 424,
+			"width": 260,
+			"height": 56
+		},
+		{
+			"id": "todo-XJXIkWVDIrPJ-bVIvX0ZO",
+			"type": "text",
+			"text": "☐ **Hypothesis Testing**",
+			"color": "4",
+			"x": 870,
+			"y": 528,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "enlace-011",
+			"type": "text",
+			"text": "↗ [Coursera: Hypothesis Testing](https://imp.i384100.net/vN0JAA)",
+			"color": "#4136D6",
+			"x": 1280,
+			"y": 528,
+			"width": 260,
+			"height": 56
+		},
+		{
+			"id": "todo-jxJtwbiCvxHqmkWkE7zdx",
+			"type": "text",
+			"text": "☐ **Probability and Sampling**",
+			"color": "4",
+			"x": 870,
+			"y": 632,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "enlace-014",
+			"type": "text",
+			"text": "↗ [Coursera: Probability and Statistics](https://imp.i384100.net/daDM6Q)",
+			"color": "#4136D6",
+			"x": 1280,
+			"y": 632,
+			"width": 260,
+			"height": 56
+		},
+		{
+			"id": "todo-mJq9b50MJM9o9dLhx40iN",
+			"type": "text",
+			"text": "☐ **AB Testing**",
+			"color": "4",
+			"x": 870,
+			"y": 764,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "enlace-017",
+			"type": "text",
+			"text": "↗ [Practitioner's Guide to Statistical Tests](https://vkteam.medium.com/practitioners-guide-to-statistical-tests-ed2d580ef04f#1e3b)",
+			"color": "#4136D6",
+			"x": 1280,
+			"y": 736,
+			"width": 260,
+			"height": 56
+		},
+		{
+			"id": "enlace-019",
+			"type": "text",
+			"text": "↗ [Experiment Design Article](https://towardsdatascience.com/step-by-step-for-planning-an-a-b-test-ef3c93143c0b)",
+			"color": "#4136D6",
+			"x": 1280,
+			"y": 816,
+			"width": 260,
+			"height": 56
+		},
+		{
+			"id": "todo-v68nwX914qCwHDSwY_ZhG",
+			"type": "text",
+			"text": "☐ **Increasing Test Sensitivity**",
+			"color": "4",
+			"x": 870,
+			"y": 1084,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "enlace-022",
+			"type": "text",
+			"text": "↗ [Minimum Detectable Effect](https://splitmetrics.com/resources/minimum-detectable-effect-mde/)",
+			"color": "#4136D6",
+			"x": 1280,
+			"y": 896,
+			"width": 260,
+			"height": 56
+		},
+		{
+			"id": "enlace-024",
+			"type": "text",
+			"text": "↗ [Paper: Improving Test Sensitivity](https://kdd.org/kdd2016/papers/files/adp0945-xieA.pdf)",
+			"color": "#4136D6",
+			"x": 1280,
+			"y": 976,
+			"width": 260,
+			"height": 56
+		},
+		{
+			"id": "enlace-026",
+			"type": "text",
+			"text": "↗ [Paper: Improving Sensitivity (CUPED)](https://exp-platform.com/Documents/2013-02-CUPED-ImprovingSensitivityOfControlledExperiments.pdf)",
+			"color": "#4136D6",
+			"x": 1280,
+			"y": 1056,
+			"width": 260,
+			"height": 56
+		},
+		{
+			"id": "enlace-028",
+			"type": "text",
+			"text": "↗ [CUPED at Booking.com](https://booking.ai/how-booking-com-increases-the-power-of-online-experiments-with-cuped-995d186fff1d)",
+			"color": "#4136D6",
+			"x": 1280,
+			"y": 1136,
+			"width": 260,
+			"height": 56
+		},
+		{
+			"id": "enlace-030",
+			"type": "text",
+			"text": "↗ [Doordash: CUPAC](https://doordash.engineering/2020/06/08/improving-experimental-power-through-control-using-predictions-as-covariate-cupac/)",
+			"color": "#4136D6",
+			"x": 1280,
+			"y": 1216,
+			"width": 260,
+			"height": 56
+		},
+		{
+			"id": "enlace-032",
+			"type": "text",
+			"text": "↗ [Netflix: Stratification](https://www.researchgate.net/publication/305997925_Improving_the_Sensitivity_of_Online_Controlled_Experiments_Case_Studies_at_Netflix)",
+			"color": "#4136D6",
+			"x": 1280,
+			"y": 1296,
+			"width": 260,
+			"height": 56
+		},
+		{
+			"id": "todo-n2JFGwFxTuOviW6kHO1Uv",
+			"type": "text",
+			"text": "☐ **Ratio Metrics**",
+			"color": "4",
+			"x": 870,
+			"y": 1404,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "enlace-035",
+			"type": "text",
+			"text": "↗ [Microsoft: Delta Method in Metric Analytics](https://arxiv.org/pdf/1803.06336)",
+			"color": "#4136D6",
+			"x": 1280,
+			"y": 1376,
+			"width": 260,
+			"height": 56
+		},
+		{
+			"id": "enlace-037",
+			"type": "text",
+			"text": "↗ [Paper: Ratio Metrics](https://stat.cmu.edu/~hseltman/files/ratio.pdf)",
+			"color": "#4136D6",
+			"x": 1280,
+			"y": 1456,
+			"width": 260,
+			"height": 56
+		},
+		{
+			"id": "etapa-03",
+			"type": "text",
+			"text": "## 3. 3 · Econometrics",
+			"x": 0,
+			"y": 1752,
+			"width": 300,
+			"height": 110,
+			"color": "6"
+		},
+		{
+			"id": "Gd2egqKZPnbPW1W2jw4j8",
+			"type": "file",
+			"file": "raw/roadmap-sh/ai-data-scientist/econometrics@Gd2egqKZPnbPW1W2jw4j8.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 2072,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "todo-y6xXsc-uSAmRDnNuyhqH2",
+			"type": "text",
+			"text": "☐ **Pre-requisites of Econometrics**",
+			"color": "4",
+			"x": 870,
+			"y": 1752,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "enlace-041",
+			"type": "text",
+			"text": "↗ [Fundamentals of Econometrics](https://bookdown.org/ts_robinson1994/10EconometricTheorems/)",
+			"color": "#4136D6",
+			"x": 1280,
+			"y": 1752,
+			"width": 260,
+			"height": 56
+		},
+		{
+			"id": "todo-h19k9Fn5XPh3_pKEC8Ftp",
+			"type": "text",
+			"text": "☐ **Regression, Timeseries, Fitting Distributions**",
+			"color": "4",
+			"x": 870,
+			"y": 2124,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "enlace-044",
+			"type": "text",
+			"text": "↗ [Intro to Econometrics](https://academia.edu/33062577/Dougherty_Intro_to_Econometrics_4th_ed_small)",
+			"color": "#4136D6",
+			"x": 1280,
+			"y": 1856,
+			"width": 260,
+			"height": 56
+		},
+		{
+			"id": "enlace-046",
+			"type": "text",
+			"text": "↗ [Coursera: Econometrics](https://imp.i384100.net/k0krYL)",
+			"color": "#4136D6",
+			"x": 1280,
+			"y": 1936,
+			"width": 260,
+			"height": 56
+		},
+		{
+			"id": "enlace-048",
+			"type": "text",
+			"text": "↗ [Kaggle: Learn Time Series](https://www.kaggle.com/learn/time-series)",
+			"color": "#4136D6",
+			"x": 1280,
+			"y": 2016,
+			"width": 260,
+			"height": 56
+		},
+		{
+			"id": "enlace-050",
+			"type": "text",
+			"text": "↗ [Kaggle: Time Series Basics](https://kaggle.com/code/jagangupta/time-series-basics-exploring-traditional-ts#Hierarchical-time-series)",
+			"color": "#4136D6",
+			"x": 1280,
+			"y": 2096,
+			"width": 260,
+			"height": 56
+		},
+		{
+			"id": "enlace-052",
+			"type": "text",
+			"text": "↗ [ARIMA model for Time Series](https://machinelearningmastery.com/arima-for-time-series-forecasting-with-python)",
+			"color": "#4136D6",
+			"x": 1280,
+			"y": 2176,
+			"width": 260,
+			"height": 56
+		},
+		{
+			"id": "enlace-054",
+			"type": "text",
+			"text": "↗ [Time Series Models](https://machinelearningmastery.com/time-series-forecasting-methods-in-python-cheat-sheet/)",
+			"color": "#4136D6",
+			"x": 1280,
+			"y": 2256,
+			"width": 260,
+			"height": 56
+		},
+		{
+			"id": "enlace-056",
+			"type": "text",
+			"text": "↗ [Forecasting Task with Solution](https://github.com/stalkermustang/bcdc_ds_takehome)",
+			"color": "#4136D6",
+			"x": 1280,
+			"y": 2336,
+			"width": 260,
+			"height": 56
+		},
+		{
+			"id": "enlace-058",
+			"type": "text",
+			"text": "↗ [Coursera: Linear Regression](https://imp.i384100.net/9g97Ke)",
+			"color": "#4136D6",
+			"x": 1280,
+			"y": 2416,
+			"width": 260,
+			"height": 56
+		},
+		{
+			"id": "etapa-04",
+			"type": "text",
+			"text": "## 4. 4 · Coding",
+			"x": 0,
+			"y": 2712,
+			"width": 300,
+			"height": 110,
+			"color": "6"
+		},
+		{
+			"id": "XLDWuSt4tI4gnmqMFdpmy",
+			"type": "file",
+			"file": "raw/roadmap-sh/ai-data-scientist/coding@XLDWuSt4tI4gnmqMFdpmy.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 2912,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "todo-MVrAqizgkoAs2aghN8TgV",
+			"type": "text",
+			"text": "☐ **Learn Python Programming Language**",
+			"color": "4",
+			"x": 870,
+			"y": 2740,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "enlace-062",
+			"type": "text",
+			"text": "↗ [Learn Python: Kaggle](https://www.kaggle.com/learn/python)",
+			"color": "#4136D6",
+			"x": 1280,
+			"y": 2712,
+			"width": 260,
+			"height": 56
+		},
+		{
+			"id": "enlace-064",
+			"type": "text",
+			"text": "↗ [Google's Python Class](https://developers.google.com/edu/python)",
+			"color": "#4136D6",
+			"x": 1280,
+			"y": 2792,
+			"width": 260,
+			"height": 56
+		},
+		{
+			"id": "todo-StBCykpzpM4g9PRFeSNXa",
+			"type": "text",
+			"text": "☐ **Data Structures and Algorithms (Python)**",
+			"color": "4",
+			"x": 870,
+			"y": 2940,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "enlace-067",
+			"type": "text",
+			"text": "↗ [Algorithmic Exercises](https://leetcode.com/explore/learn/)",
+			"color": "#4136D6",
+			"x": 1280,
+			"y": 2872,
+			"width": 260,
+			"height": 56
+		},
+		{
+			"id": "enlace-069",
+			"type": "text",
+			"text": "↗ [Study Plans - Leetcode](https://leetcode.com/studyplan/)",
+			"color": "#4136D6",
+			"x": 1280,
+			"y": 2952,
+			"width": 260,
+			"height": 56
+		},
+		{
+			"id": "enlace-071",
+			"type": "text",
+			"text": "↗ [Algorithms Specialization](https://imp.i384100.net/5gqv4n)",
+			"color": "#4136D6",
+			"x": 1280,
+			"y": 3032,
+			"width": 260,
+			"height": 56
+		},
+		{
+			"id": "todo-Im0tXXn3GC-FUq2aMHgwm",
+			"type": "text",
+			"text": "☐ **Learn SQL**",
+			"color": "4",
+			"x": 870,
+			"y": 3112,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "enlace-074",
+			"type": "text",
+			"text": "↗ [SQL Tutorial](https://sqltutorial.org/)",
+			"color": "#4136D6",
+			"x": 1280,
+			"y": 3112,
+			"width": 260,
+			"height": 56
+		},
+		{
+			"id": "etapa-05",
+			"type": "text",
+			"text": "## 5. 5 · Exploratory Data Analysis",
+			"x": 0,
+			"y": 3432,
+			"width": 300,
+			"height": 110,
+			"color": "6"
+		},
+		{
+			"id": "l1027SBZxTHKzqWw98Ee-",
+			"type": "file",
+			"file": "raw/roadmap-sh/ai-data-scientist/exploratory-data-analysis@l1027SBZxTHKzqWw98Ee-.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 3460,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "todo-JaN8YhMeN3whAe2TCXvw9",
+			"type": "text",
+			"text": "☐ **Data understanding, Data Analysis and Visualization**",
+			"color": "4",
+			"x": 870,
+			"y": 3460,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "enlace-078",
+			"type": "text",
+			"text": "↗ [Exploratory Data Analysis with Python and Pandas](https://imp.i384100.net/AWAv4R)",
+			"color": "#4136D6",
+			"x": 1280,
+			"y": 3432,
+			"width": 260,
+			"height": 56
+		},
+		{
+			"id": "enlace-080",
+			"type": "text",
+			"text": "↗ [Exploratory Data Analysis for Machine Learning](https://imp.i384100.net/GmQMLE)",
+			"color": "#4136D6",
+			"x": 1280,
+			"y": 3512,
+			"width": 260,
+			"height": 56
+		},
+		{
+			"id": "etapa-06",
+			"type": "text",
+			"text": "## 6. 6 · Machine Learning",
+			"x": 0,
+			"y": 3808,
+			"width": 300,
+			"height": 110,
+			"color": "6"
+		},
+		{
+			"id": "kBdt_t2SvVsY3blfubWIz",
+			"type": "file",
+			"file": "raw/roadmap-sh/ai-data-scientist/machine-learning@kBdt_t2SvVsY3blfubWIz.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 3916,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "todo-FdBih8tlGPPy97YWq463y",
+			"type": "text",
+			"text": "☐ **Classic ML (Sup., Unsup.), Advanced ML (Ensembles, NNs)**",
+			"color": "4",
+			"x": 870,
+			"y": 3916,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "enlace-084",
+			"type": "text",
+			"text": "↗ [Open Machine Learning Course - Open Data Science](https://mlcourse.ai/book/topic01/topic01_intro.html)",
+			"color": "#4136D6",
+			"x": 1280,
+			"y": 3808,
+			"width": 260,
+			"height": 56
+		},
+		{
+			"id": "enlace-086",
+			"type": "text",
+			"text": "↗ [Machine Learning Specialization](https://imp.i384100.net/oqGkrg)",
+			"color": "#4136D6",
+			"x": 1280,
+			"y": 3888,
+			"width": 260,
+			"height": 56
+		},
+		{
+			"id": "enlace-088",
+			"type": "text",
+			"text": "↗ [Pattern Recognition & ML by Christopher m. Bishop](https://microsoft.com/en-us/research/uploads/prod/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf)",
+			"color": "#4136D6",
+			"x": 1280,
+			"y": 3968,
+			"width": 260,
+			"height": 56
+		},
+		{
+			"id": "enlace-090",
+			"type": "text",
+			"text": "↗ [GitHub repository with notes & code from the eBook above](https://github.com/gerdm/prml)",
+			"color": "#4136D6",
+			"x": 1280,
+			"y": 4048,
+			"width": 260,
+			"height": 56
+		},
+		{
+			"id": "etapa-07",
+			"type": "text",
+			"text": "## 7. 7 · Deep Learning",
+			"x": 0,
+			"y": 4344,
+			"width": 300,
+			"height": 110,
+			"color": "6"
+		},
+		{
+			"id": "cjvVLN0XjrKPn6o20oMmc",
+			"type": "file",
+			"file": "raw/roadmap-sh/ai-data-scientist/deep-learning@cjvVLN0XjrKPn6o20oMmc.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 4452,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "todo-eOFoGKveaHaBm_6ppJUtA",
+			"type": "text",
+			"text": "☐ **Fully Connected, CNN, RNN, LSTM, Transformers, TL**",
+			"color": "4",
+			"x": 870,
+			"y": 4452,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "enlace-094",
+			"type": "text",
+			"text": "↗ [Deep Learning Specialization](https://imp.i384100.net/Wq9MV3)",
+			"color": "#4136D6",
+			"x": 1280,
+			"y": 4344,
+			"width": 260,
+			"height": 56
+		},
+		{
+			"id": "enlace-096",
+			"type": "text",
+			"text": "↗ [Deep Learning Book](https://www.deeplearningbook.org/)",
+			"color": "#4136D6",
+			"x": 1280,
+			"y": 4424,
+			"width": 260,
+			"height": 56
+		},
+		{
+			"id": "enlace-098",
+			"type": "text",
+			"text": "↗ [Attention is all you need](https://arxiv.org/pdf/1706.03762)",
+			"color": "#4136D6",
+			"x": 1280,
+			"y": 4504,
+			"width": 260,
+			"height": 56
+		},
+		{
+			"id": "enlace-100",
+			"type": "text",
+			"text": "↗ [The Illustrated Transformer](https://jalammar.github.io/illustrated-transformer/)",
+			"color": "#4136D6",
+			"x": 1280,
+			"y": 4584,
+			"width": 260,
+			"height": 56
+		},
+		{
+			"id": "etapa-08",
+			"type": "text",
+			"text": "## 8. 8 · MLOps",
+			"x": 0,
+			"y": 4880,
+			"width": 300,
+			"height": 110,
+			"color": "6"
+		},
+		{
+			"id": "Qa85hEVe2kz62k9Pj4QCA",
+			"type": "file",
+			"file": "raw/roadmap-sh/ai-data-scientist/mlops@Qa85hEVe2kz62k9Pj4QCA.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 4880,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "todo-uPzzUpI0--7OWDfNeBIjt",
+			"type": "text",
+			"text": "☐ **Deployment Models, CI/CD**",
+			"color": "4",
+			"x": 870,
+			"y": 4880,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "enlace-104",
+			"type": "text",
+			"text": "↗ [MLOps Specialization](https://imp.i384100.net/nLA5mx)",
+			"color": "#4136D6",
+			"x": 1280,
+			"y": 4880,
+			"width": 260,
+			"height": 56
+		},
+		{
+			"id": "etapa-09",
+			"type": "text",
+			"text": "## 9. 9 · AI Engineering",
+			"x": 0,
+			"y": 5230,
+			"width": 300,
+			"height": 110,
+			"color": "6"
+		},
+		{
+			"id": "sin-nota-108",
+			"type": "text",
+			"color": "#FFE599",
+			"text": "**AI Engineering**\n\n*Nodo del roadmap sin nota en raw/*",
+			"x": 460,
+			"y": 5338,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "todo-u7jmgvZYpKSzu9t7e0ACh",
+			"type": "text",
+			"text": "☐ **Prompt Engineering, LLMs, RAG, Agents, Fine-tuning**",
+			"color": "4",
+			"x": 870,
+			"y": 5338,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "enlace-109",
+			"type": "text",
+			"text": "↗ [Google AI Courses](https://grow.google/ai-coursera)",
+			"color": "#4136D6",
+			"x": 1280,
+			"y": 5230,
+			"width": 260,
+			"height": 56
+		},
+		{
+			"id": "enlace-111",
+			"type": "text",
+			"text": "↗ [Hugging Face NLP](https://huggingface.co/learn/llm-course/chapter1/1)",
+			"color": "#4136D6",
+			"x": 1280,
+			"y": 5310,
+			"width": 260,
+			"height": 56
+		},
+		{
+			"id": "enlace-113",
+			"type": "text",
+			"text": "↗ [Prompt Engineering Guide](https://www.promptingguide.ai/)",
+			"color": "#4136D6",
+			"x": 1280,
+			"y": 5390,
+			"width": 260,
+			"height": 56
+		},
+		{
+			"id": "enlace-115",
+			"type": "text",
+			"text": "↗ [RAG for Knowledge - Intensive NLP Tasks](https://arxiv.org/abs/2005.11401)",
+			"color": "#4136D6",
+			"x": 1280,
+			"y": 5470,
+			"width": 260,
+			"height": 56
+		},
+		{
+			"id": "etapa-10",
+			"type": "text",
+			"text": "## 10. 10 · Vibe Coding",
+			"x": 0,
+			"y": 5766,
+			"width": 300,
+			"height": 110,
+			"color": "6"
+		},
+		{
+			"id": "sin-nota-119",
+			"type": "text",
+			"color": "#FFE599",
+			"text": "**Vibe Coding**\n\n*Nodo del roadmap sin nota en raw/*",
+			"x": 460,
+			"y": 5834,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "todo-zX4rhaEsjEuRAWWY83Sae",
+			"type": "text",
+			"text": "☐ **AI Coding Assitants, AI App Builders**",
+			"color": "4",
+			"x": 870,
+			"y": 5834,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "enlace-120",
+			"type": "text",
+			"text": "↗ [Vibe Coding Fundamentals](https://www.coursera.org/learn/vibe-coding-fundamentals)",
+			"color": "#4136D6",
+			"x": 1280,
+			"y": 5766,
+			"width": 260,
+			"height": 56
+		},
+		{
+			"id": "enlace-122",
+			"type": "text",
+			"text": "↗ [Claude Code](https://docs.anthropic.com/en/docs/claude-code)",
+			"color": "#4136D6",
+			"x": 1280,
+			"y": 5846,
+			"width": 260,
+			"height": 56
+		},
+		{
+			"id": "enlace-124",
+			"type": "text",
+			"text": "↗ [Agentic Coding Handbook](https://tweag.github.io/agentic-coding-handbook/)",
+			"color": "#4136D6",
+			"x": 1280,
+			"y": 5926,
+			"width": 260,
+			"height": 56
+		},
+		{
+			"id": "siguientes",
+			"type": "text",
+			"x": 0,
+			"y": 6222,
+			"width": 420,
+			"height": 200,
+			"color": "#4136D6",
+			"text": "**Continue Learning with following relevant tracks**\n\n- [Claude Code](https://roadmap.sh/claude-code)\n- [AI Engineer](https://roadmap.sh/ai-engineer)\n- [Data Analyst](https://roadmap.sh/data-analyst)"
+		}
+	],
+	"edges": [
+		{
+			"id": "e-titulo-procedencia",
+			"fromNode": "titulo",
+			"fromSide": "right",
+			"toNode": "procedencia",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-procedencia-leyenda",
+			"fromNode": "procedencia",
+			"fromSide": "right",
+			"toNode": "leyenda",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-leyenda-relacionados",
+			"fromNode": "leyenda",
+			"fromSide": "right",
+			"toNode": "relacionados",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-relacionados-faq",
+			"fromNode": "relacionados",
+			"fromSide": "right",
+			"toNode": "faq",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-002",
+			"fromNode": "todo-gWMvD83hVXeTmCuHGIiOL",
+			"fromSide": "right",
+			"toNode": "enlace-001",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-003",
+			"fromNode": "aStaDENn5PhEa-cFvNzXa",
+			"fromSide": "right",
+			"toNode": "todo-gWMvD83hVXeTmCuHGIiOL",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-005",
+			"fromNode": "todo-mwPJh33MEUQ4Co_LiVEOb",
+			"fromSide": "right",
+			"toNode": "enlace-004",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-006",
+			"fromNode": "aStaDENn5PhEa-cFvNzXa",
+			"fromSide": "right",
+			"toNode": "todo-mwPJh33MEUQ4Co_LiVEOb",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-007",
+			"fromNode": "etapa-01",
+			"fromSide": "right",
+			"toNode": "aStaDENn5PhEa-cFvNzXa",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "ruta-01",
+			"fromNode": "titulo",
+			"fromSide": "bottom",
+			"toNode": "etapa-01",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "e-009",
+			"fromNode": "todo-Y9YJdARIRqqCBCy3GVYdA",
+			"fromSide": "right",
+			"toNode": "enlace-008",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-010",
+			"fromNode": "4WZL_fzJ3cZdWLLDoWN8D",
+			"fromSide": "right",
+			"toNode": "todo-Y9YJdARIRqqCBCy3GVYdA",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-012",
+			"fromNode": "todo-XJXIkWVDIrPJ-bVIvX0ZO",
+			"fromSide": "right",
+			"toNode": "enlace-011",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-013",
+			"fromNode": "4WZL_fzJ3cZdWLLDoWN8D",
+			"fromSide": "right",
+			"toNode": "todo-XJXIkWVDIrPJ-bVIvX0ZO",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-015",
+			"fromNode": "todo-jxJtwbiCvxHqmkWkE7zdx",
+			"fromSide": "right",
+			"toNode": "enlace-014",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-016",
+			"fromNode": "4WZL_fzJ3cZdWLLDoWN8D",
+			"fromSide": "right",
+			"toNode": "todo-jxJtwbiCvxHqmkWkE7zdx",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-018",
+			"fromNode": "todo-mJq9b50MJM9o9dLhx40iN",
+			"fromSide": "right",
+			"toNode": "enlace-017",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-020",
+			"fromNode": "todo-mJq9b50MJM9o9dLhx40iN",
+			"fromSide": "right",
+			"toNode": "enlace-019",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-021",
+			"fromNode": "4WZL_fzJ3cZdWLLDoWN8D",
+			"fromSide": "right",
+			"toNode": "todo-mJq9b50MJM9o9dLhx40iN",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-023",
+			"fromNode": "todo-v68nwX914qCwHDSwY_ZhG",
+			"fromSide": "right",
+			"toNode": "enlace-022",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-025",
+			"fromNode": "todo-v68nwX914qCwHDSwY_ZhG",
+			"fromSide": "right",
+			"toNode": "enlace-024",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-027",
+			"fromNode": "todo-v68nwX914qCwHDSwY_ZhG",
+			"fromSide": "right",
+			"toNode": "enlace-026",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-029",
+			"fromNode": "todo-v68nwX914qCwHDSwY_ZhG",
+			"fromSide": "right",
+			"toNode": "enlace-028",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-031",
+			"fromNode": "todo-v68nwX914qCwHDSwY_ZhG",
+			"fromSide": "right",
+			"toNode": "enlace-030",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-033",
+			"fromNode": "todo-v68nwX914qCwHDSwY_ZhG",
+			"fromSide": "right",
+			"toNode": "enlace-032",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-034",
+			"fromNode": "4WZL_fzJ3cZdWLLDoWN8D",
+			"fromSide": "right",
+			"toNode": "todo-v68nwX914qCwHDSwY_ZhG",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-036",
+			"fromNode": "todo-n2JFGwFxTuOviW6kHO1Uv",
+			"fromSide": "right",
+			"toNode": "enlace-035",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-038",
+			"fromNode": "todo-n2JFGwFxTuOviW6kHO1Uv",
+			"fromSide": "right",
+			"toNode": "enlace-037",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-039",
+			"fromNode": "4WZL_fzJ3cZdWLLDoWN8D",
+			"fromSide": "right",
+			"toNode": "todo-n2JFGwFxTuOviW6kHO1Uv",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-040",
+			"fromNode": "etapa-02",
+			"fromSide": "right",
+			"toNode": "4WZL_fzJ3cZdWLLDoWN8D",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "ruta-02",
+			"fromNode": "etapa-01",
+			"fromSide": "bottom",
+			"toNode": "etapa-02",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "e-042",
+			"fromNode": "todo-y6xXsc-uSAmRDnNuyhqH2",
+			"fromSide": "right",
+			"toNode": "enlace-041",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-043",
+			"fromNode": "Gd2egqKZPnbPW1W2jw4j8",
+			"fromSide": "right",
+			"toNode": "todo-y6xXsc-uSAmRDnNuyhqH2",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-045",
+			"fromNode": "todo-h19k9Fn5XPh3_pKEC8Ftp",
+			"fromSide": "right",
+			"toNode": "enlace-044",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-047",
+			"fromNode": "todo-h19k9Fn5XPh3_pKEC8Ftp",
+			"fromSide": "right",
+			"toNode": "enlace-046",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-049",
+			"fromNode": "todo-h19k9Fn5XPh3_pKEC8Ftp",
+			"fromSide": "right",
+			"toNode": "enlace-048",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-051",
+			"fromNode": "todo-h19k9Fn5XPh3_pKEC8Ftp",
+			"fromSide": "right",
+			"toNode": "enlace-050",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-053",
+			"fromNode": "todo-h19k9Fn5XPh3_pKEC8Ftp",
+			"fromSide": "right",
+			"toNode": "enlace-052",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-055",
+			"fromNode": "todo-h19k9Fn5XPh3_pKEC8Ftp",
+			"fromSide": "right",
+			"toNode": "enlace-054",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-057",
+			"fromNode": "todo-h19k9Fn5XPh3_pKEC8Ftp",
+			"fromSide": "right",
+			"toNode": "enlace-056",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-059",
+			"fromNode": "todo-h19k9Fn5XPh3_pKEC8Ftp",
+			"fromSide": "right",
+			"toNode": "enlace-058",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-060",
+			"fromNode": "Gd2egqKZPnbPW1W2jw4j8",
+			"fromSide": "right",
+			"toNode": "todo-h19k9Fn5XPh3_pKEC8Ftp",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-061",
+			"fromNode": "etapa-03",
+			"fromSide": "right",
+			"toNode": "Gd2egqKZPnbPW1W2jw4j8",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "ruta-03",
+			"fromNode": "etapa-02",
+			"fromSide": "bottom",
+			"toNode": "etapa-03",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "e-063",
+			"fromNode": "todo-MVrAqizgkoAs2aghN8TgV",
+			"fromSide": "right",
+			"toNode": "enlace-062",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-065",
+			"fromNode": "todo-MVrAqizgkoAs2aghN8TgV",
+			"fromSide": "right",
+			"toNode": "enlace-064",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-066",
+			"fromNode": "XLDWuSt4tI4gnmqMFdpmy",
+			"fromSide": "right",
+			"toNode": "todo-MVrAqizgkoAs2aghN8TgV",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-068",
+			"fromNode": "todo-StBCykpzpM4g9PRFeSNXa",
+			"fromSide": "right",
+			"toNode": "enlace-067",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-070",
+			"fromNode": "todo-StBCykpzpM4g9PRFeSNXa",
+			"fromSide": "right",
+			"toNode": "enlace-069",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-072",
+			"fromNode": "todo-StBCykpzpM4g9PRFeSNXa",
+			"fromSide": "right",
+			"toNode": "enlace-071",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-073",
+			"fromNode": "XLDWuSt4tI4gnmqMFdpmy",
+			"fromSide": "right",
+			"toNode": "todo-StBCykpzpM4g9PRFeSNXa",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-075",
+			"fromNode": "todo-Im0tXXn3GC-FUq2aMHgwm",
+			"fromSide": "right",
+			"toNode": "enlace-074",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-076",
+			"fromNode": "XLDWuSt4tI4gnmqMFdpmy",
+			"fromSide": "right",
+			"toNode": "todo-Im0tXXn3GC-FUq2aMHgwm",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-077",
+			"fromNode": "etapa-04",
+			"fromSide": "right",
+			"toNode": "XLDWuSt4tI4gnmqMFdpmy",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "ruta-04",
+			"fromNode": "etapa-03",
+			"fromSide": "bottom",
+			"toNode": "etapa-04",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "e-079",
+			"fromNode": "todo-JaN8YhMeN3whAe2TCXvw9",
+			"fromSide": "right",
+			"toNode": "enlace-078",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-081",
+			"fromNode": "todo-JaN8YhMeN3whAe2TCXvw9",
+			"fromSide": "right",
+			"toNode": "enlace-080",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-082",
+			"fromNode": "l1027SBZxTHKzqWw98Ee-",
+			"fromSide": "right",
+			"toNode": "todo-JaN8YhMeN3whAe2TCXvw9",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-083",
+			"fromNode": "etapa-05",
+			"fromSide": "right",
+			"toNode": "l1027SBZxTHKzqWw98Ee-",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "ruta-05",
+			"fromNode": "etapa-04",
+			"fromSide": "bottom",
+			"toNode": "etapa-05",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "e-085",
+			"fromNode": "todo-FdBih8tlGPPy97YWq463y",
+			"fromSide": "right",
+			"toNode": "enlace-084",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-087",
+			"fromNode": "todo-FdBih8tlGPPy97YWq463y",
+			"fromSide": "right",
+			"toNode": "enlace-086",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-089",
+			"fromNode": "todo-FdBih8tlGPPy97YWq463y",
+			"fromSide": "right",
+			"toNode": "enlace-088",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-091",
+			"fromNode": "todo-FdBih8tlGPPy97YWq463y",
+			"fromSide": "right",
+			"toNode": "enlace-090",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-092",
+			"fromNode": "kBdt_t2SvVsY3blfubWIz",
+			"fromSide": "right",
+			"toNode": "todo-FdBih8tlGPPy97YWq463y",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-093",
+			"fromNode": "etapa-06",
+			"fromSide": "right",
+			"toNode": "kBdt_t2SvVsY3blfubWIz",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "ruta-06",
+			"fromNode": "etapa-05",
+			"fromSide": "bottom",
+			"toNode": "etapa-06",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "e-095",
+			"fromNode": "todo-eOFoGKveaHaBm_6ppJUtA",
+			"fromSide": "right",
+			"toNode": "enlace-094",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-097",
+			"fromNode": "todo-eOFoGKveaHaBm_6ppJUtA",
+			"fromSide": "right",
+			"toNode": "enlace-096",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-099",
+			"fromNode": "todo-eOFoGKveaHaBm_6ppJUtA",
+			"fromSide": "right",
+			"toNode": "enlace-098",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-101",
+			"fromNode": "todo-eOFoGKveaHaBm_6ppJUtA",
+			"fromSide": "right",
+			"toNode": "enlace-100",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-102",
+			"fromNode": "cjvVLN0XjrKPn6o20oMmc",
+			"fromSide": "right",
+			"toNode": "todo-eOFoGKveaHaBm_6ppJUtA",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-103",
+			"fromNode": "etapa-07",
+			"fromSide": "right",
+			"toNode": "cjvVLN0XjrKPn6o20oMmc",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "ruta-07",
+			"fromNode": "etapa-06",
+			"fromSide": "bottom",
+			"toNode": "etapa-07",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "e-105",
+			"fromNode": "todo-uPzzUpI0--7OWDfNeBIjt",
+			"fromSide": "right",
+			"toNode": "enlace-104",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-106",
+			"fromNode": "Qa85hEVe2kz62k9Pj4QCA",
+			"fromSide": "right",
+			"toNode": "todo-uPzzUpI0--7OWDfNeBIjt",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-107",
+			"fromNode": "etapa-08",
+			"fromSide": "right",
+			"toNode": "Qa85hEVe2kz62k9Pj4QCA",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "ruta-08",
+			"fromNode": "etapa-07",
+			"fromSide": "bottom",
+			"toNode": "etapa-08",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "e-110",
+			"fromNode": "todo-u7jmgvZYpKSzu9t7e0ACh",
+			"fromSide": "right",
+			"toNode": "enlace-109",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-112",
+			"fromNode": "todo-u7jmgvZYpKSzu9t7e0ACh",
+			"fromSide": "right",
+			"toNode": "enlace-111",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-114",
+			"fromNode": "todo-u7jmgvZYpKSzu9t7e0ACh",
+			"fromSide": "right",
+			"toNode": "enlace-113",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-116",
+			"fromNode": "todo-u7jmgvZYpKSzu9t7e0ACh",
+			"fromSide": "right",
+			"toNode": "enlace-115",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-117",
+			"fromNode": "sin-nota-108",
+			"fromSide": "right",
+			"toNode": "todo-u7jmgvZYpKSzu9t7e0ACh",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-118",
+			"fromNode": "etapa-09",
+			"fromSide": "right",
+			"toNode": "sin-nota-108",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "ruta-09",
+			"fromNode": "etapa-08",
+			"fromSide": "bottom",
+			"toNode": "etapa-09",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "e-121",
+			"fromNode": "todo-zX4rhaEsjEuRAWWY83Sae",
+			"fromSide": "right",
+			"toNode": "enlace-120",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-123",
+			"fromNode": "todo-zX4rhaEsjEuRAWWY83Sae",
+			"fromSide": "right",
+			"toNode": "enlace-122",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-125",
+			"fromNode": "todo-zX4rhaEsjEuRAWWY83Sae",
+			"fromSide": "right",
+			"toNode": "enlace-124",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-126",
+			"fromNode": "sin-nota-119",
+			"fromSide": "right",
+			"toNode": "todo-zX4rhaEsjEuRAWWY83Sae",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-127",
+			"fromNode": "etapa-10",
+			"fromSide": "right",
+			"toNode": "sin-nota-119",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "ruta-10",
+			"fromNode": "etapa-09",
+			"fromSide": "bottom",
+			"toNode": "etapa-10",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "ruta-fin",
+			"fromNode": "etapa-10",
+			"fromSide": "bottom",
+			"toNode": "siguientes",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "extra-128",
+			"toEnd": "arrow",
+			"fromNode": "aStaDENn5PhEa-cFvNzXa",
+			"fromSide": "right",
+			"toNode": "kBdt_t2SvVsY3blfubWIz",
+			"toSide": "right",
+			"color": "2",
+			"label": "relacionado"
+		},
+		{
+			"id": "extra-129",
+			"toEnd": "arrow",
+			"fromNode": "4WZL_fzJ3cZdWLLDoWN8D",
+			"fromSide": "right",
+			"toNode": "Gd2egqKZPnbPW1W2jw4j8",
+			"toSide": "right",
+			"color": "2",
+			"label": "relacionado"
+		},
+		{
+			"id": "extra-130",
+			"toEnd": "arrow",
+			"fromNode": "XLDWuSt4tI4gnmqMFdpmy",
+			"fromSide": "right",
+			"toNode": "l1027SBZxTHKzqWw98Ee-",
+			"toSide": "right",
+			"color": "2",
+			"label": "relacionado"
+		},
+		{
+			"id": "extra-131",
+			"toEnd": "arrow",
+			"fromNode": "kBdt_t2SvVsY3blfubWIz",
+			"fromSide": "right",
+			"toNode": "cjvVLN0XjrKPn6o20oMmc",
+			"toSide": "right",
+			"color": "2",
+			"label": "relacionado"
+		},
+		{
+			"id": "extra-132",
+			"toEnd": "arrow",
+			"fromNode": "cjvVLN0XjrKPn6o20oMmc",
+			"fromSide": "right",
+			"toNode": "Qa85hEVe2kz62k9Pj4QCA",
+			"toSide": "right",
+			"color": "2",
+			"label": "relacionado"
+		}
+	]
+}

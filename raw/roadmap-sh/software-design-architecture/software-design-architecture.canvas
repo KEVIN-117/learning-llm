@@ -1,0 +1,2401 @@
+{
+	"nodes": [
+		{
+			"id": "grupo-01",
+			"type": "group",
+			"label": "1. Minimap of Topics",
+			"x": 420,
+			"y": -40,
+			"width": 750,
+			"height": 992
+		},
+		{
+			"id": "grupo-02",
+			"type": "group",
+			"label": "2. Clean Code Principles",
+			"x": 420,
+			"y": 1112,
+			"width": 810,
+			"height": 1408
+		},
+		{
+			"id": "grupo-03",
+			"type": "group",
+			"label": "3. Programming Paradigms",
+			"x": 420,
+			"y": 2680,
+			"width": 810,
+			"height": 368
+		},
+		{
+			"id": "grupo-04",
+			"type": "group",
+			"label": "4. Object Oriented Programming",
+			"x": 420,
+			"y": 3208,
+			"width": 1160,
+			"height": 1432
+		},
+		{
+			"id": "grupo-05",
+			"type": "group",
+			"label": "5. Design Principles and Design Patterns",
+			"x": 420,
+			"y": 4800,
+			"width": 810,
+			"height": 1224
+		},
+		{
+			"id": "grupo-06",
+			"type": "group",
+			"label": "6. Architectural Styles",
+			"x": 420,
+			"y": 6184,
+			"width": 1220,
+			"height": 784
+		},
+		{
+			"id": "grupo-07",
+			"type": "group",
+			"label": "7. Architectural Principles",
+			"x": 420,
+			"y": 7128,
+			"width": 810,
+			"height": 472
+		},
+		{
+			"id": "grupo-08",
+			"type": "group",
+			"label": "8. Architectural Patterns",
+			"x": 420,
+			"y": 7760,
+			"width": 810,
+			"height": 1096
+		},
+		{
+			"id": "grupo-09",
+			"type": "group",
+			"label": "9. Enterprise Patterns",
+			"x": 420,
+			"y": 9016,
+			"width": 810,
+			"height": 1200
+		},
+		{
+			"id": "titulo",
+			"type": "text",
+			"text": "# Software Design & Architecture\n\nStep by step guide to learn software design and architecture.",
+			"x": 0,
+			"y": -460,
+			"width": 300,
+			"height": 260,
+			"color": "1"
+		},
+		{
+			"id": "procedencia",
+			"type": "file",
+			"file": "raw/roadmap-sh/software-design-architecture/_procedencia.md",
+			"width": 420,
+			"x": 380,
+			"y": -460,
+			"height": 260
+		},
+		{
+			"id": "leyenda",
+			"type": "text",
+			"width": 500,
+			"text": "### Leyenda\n\n- Amarillo intenso: *topic* · amarillo claro: *subtopic* (cada tarjeta es su nota)\n- Negrita sin color: agrupador de roadmap.sh (sin nota propia)\n- Etapa 1, *Minimap of Topics*: resumen de roadmap.sh; cada nota apunta con *mismo tema* al tema que resume\n- Morado: enlace · flechas grises: ruta de etapas\n- Naranja *mismo tema* / *relacionado*: añadido, no está en roadmap.sh",
+			"x": 840,
+			"y": -460,
+			"height": 260
+		},
+		{
+			"id": "guia",
+			"type": "text",
+			"width": 380,
+			"color": "#4136D6",
+			"text": "Also visit Khalil's guide covering how to learn software design and architecture\n\n↗ [Software Design and Architecture](https://khalilstemmler.com/articles/software-design-architecture/full-stack-software-design/)",
+			"x": 1380,
+			"y": -460,
+			"height": 260
+		},
+		{
+			"id": "backend",
+			"type": "text",
+			"width": 300,
+			"color": "#4136D6",
+			"text": "Backend Developer Roadmap\n\n↗ [Backend](https://roadmap.sh/backend)",
+			"x": 1800,
+			"y": -460,
+			"height": 260
+		},
+		{
+			"id": "etapa-01",
+			"type": "text",
+			"text": "## 1. Minimap of Topics",
+			"x": 0,
+			"y": 0,
+			"width": 300,
+			"height": 110,
+			"color": "6"
+		},
+		{
+			"id": "etiqueta-001",
+			"type": "text",
+			"text": "**Minimap of Topics**",
+			"x": 460,
+			"y": 428,
+			"width": 260,
+			"height": 56
+		},
+		{
+			"id": "TJZgsxpfOmltUUChMzlEM",
+			"type": "file",
+			"file": "raw/roadmap-sh/software-design-architecture/clean-code@TJZgsxpfOmltUUChMzlEM.md",
+			"color": "#FFE599",
+			"x": 810,
+			"y": 0,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "RgYq3YOJhPGSf5in1Rcdp",
+			"type": "file",
+			"file": "raw/roadmap-sh/software-design-architecture/programming-paradigms@RgYq3YOJhPGSf5in1Rcdp.md",
+			"color": "#FFE599",
+			"x": 810,
+			"y": 104,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "qZQDOe2MHBh8wNcmvkLQm",
+			"type": "file",
+			"file": "raw/roadmap-sh/software-design-architecture/object-oriented-programming@qZQDOe2MHBh8wNcmvkLQm.md",
+			"color": "#FFE599",
+			"x": 810,
+			"y": 208,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "p96fNXv0Z4rEEXJR9hAYX",
+			"type": "file",
+			"file": "raw/roadmap-sh/software-design-architecture/design-principles@p96fNXv0Z4rEEXJR9hAYX.md",
+			"color": "#FFE599",
+			"x": 810,
+			"y": 312,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "gyQw885dvupmkohzJPg3a",
+			"type": "file",
+			"file": "raw/roadmap-sh/software-design-architecture/design-patterns@gyQw885dvupmkohzJPg3a.md",
+			"color": "#FFE599",
+			"x": 810,
+			"y": 416,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "XBCxWdpvQyK2iIG2eEA1K",
+			"type": "file",
+			"file": "raw/roadmap-sh/software-design-architecture/architectural-principles@XBCxWdpvQyK2iIG2eEA1K.md",
+			"color": "#FFE599",
+			"x": 810,
+			"y": 520,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "En_hvwRvY6k_itsNCQBYE",
+			"type": "file",
+			"file": "raw/roadmap-sh/software-design-architecture/architectural-styles@En_hvwRvY6k_itsNCQBYE.md",
+			"color": "#FFE599",
+			"x": 810,
+			"y": 624,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "jq916t7svaMw5sFOcqZSi",
+			"type": "file",
+			"file": "raw/roadmap-sh/software-design-architecture/architectural-patterns@jq916t7svaMw5sFOcqZSi.md",
+			"color": "#FFE599",
+			"x": 810,
+			"y": 728,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "WrzsvLgo7cf2KjvJhtJEC",
+			"type": "file",
+			"file": "raw/roadmap-sh/software-design-architecture/enterprise-patterns@WrzsvLgo7cf2KjvJhtJEC.md",
+			"color": "#FFE599",
+			"x": 810,
+			"y": 832,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etapa-02",
+			"type": "text",
+			"text": "## 2. Clean Code Principles",
+			"x": 0,
+			"y": 1152,
+			"width": 300,
+			"height": 110,
+			"color": "6"
+		},
+		{
+			"id": "08qKtgnhJ3tlb5JKfTDf5",
+			"type": "file",
+			"file": "raw/roadmap-sh/software-design-architecture/clean-code-principles@08qKtgnhJ3tlb5JKfTDf5.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 1776,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "2SOZvuEcy8Cy8ymN7x4L-",
+			"type": "file",
+			"file": "raw/roadmap-sh/software-design-architecture/be-consistent@2SOZvuEcy8Cy8ymN7x4L-.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 1152,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "6Cd1BbGsmPJs_5jKhumyV",
+			"type": "file",
+			"file": "raw/roadmap-sh/software-design-architecture/meaningful-names-over-comments@6Cd1BbGsmPJs_5jKhumyV.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 1256,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "81WOL1nxb56ZbAOvxJ7NK",
+			"type": "file",
+			"file": "raw/roadmap-sh/software-design-architecture/indentation-and-code-style@81WOL1nxb56ZbAOvxJ7NK.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 1360,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "XEwC6Fyf2DNNHQsoGTrQj",
+			"type": "file",
+			"file": "raw/roadmap-sh/software-design-architecture/keep-methods--classes--files-small@XEwC6Fyf2DNNHQsoGTrQj.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 1464,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "5S5A5wCJUCNPLlHJ5fRjU",
+			"type": "file",
+			"file": "raw/roadmap-sh/software-design-architecture/pure-functions@5S5A5wCJUCNPLlHJ5fRjU.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 1568,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "qZzl0hAD2LkShsPql1IlZ",
+			"type": "file",
+			"file": "raw/roadmap-sh/software-design-architecture/minimize-cyclomatic-complexity@qZzl0hAD2LkShsPql1IlZ.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 1672,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "yyKvmutbxu3iVHTuqr5q4",
+			"type": "file",
+			"file": "raw/roadmap-sh/software-design-architecture/avoid-passing-nulls-booleans@yyKvmutbxu3iVHTuqr5q4.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 1776,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "OoCCy-3W5y7bUcKz_iyBw",
+			"type": "file",
+			"file": "raw/roadmap-sh/software-design-architecture/keep-framework-code-distant@OoCCy-3W5y7bUcKz_iyBw.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 1880,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "S1m7ty7Qrzu1rr4Jl-WgM",
+			"type": "file",
+			"file": "raw/roadmap-sh/software-design-architecture/use-correct-constructs@S1m7ty7Qrzu1rr4Jl-WgM.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 1984,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "mzt7fvx6ab3tmG1R1NcLO",
+			"type": "file",
+			"file": "raw/roadmap-sh/software-design-architecture/tests-should-be-fast-and-independent@mzt7fvx6ab3tmG1R1NcLO.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 2088,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "kp86Vc3uue3IxTN9B9p59",
+			"type": "file",
+			"file": "raw/roadmap-sh/software-design-architecture/organize-code-by-actor-it-belongs-to@kp86Vc3uue3IxTN9B9p59.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 2192,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "tLbckKmfVxgn59j_dlh8b",
+			"type": "file",
+			"file": "raw/roadmap-sh/software-design-architecture/command-query-separation@tLbckKmfVxgn59j_dlh8b.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 2296,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "9naCfoHF1LW1OEsVZGi8v",
+			"type": "file",
+			"file": "raw/roadmap-sh/software-design-architecture/keep-it-simple-and-refactor-often@9naCfoHF1LW1OEsVZGi8v.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 2400,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etapa-03",
+			"type": "text",
+			"text": "## 3. Programming Paradigms",
+			"x": 0,
+			"y": 2720,
+			"width": 300,
+			"height": 110,
+			"color": "6"
+		},
+		{
+			"id": "TDhTYdEyBuOnDKcQJzTAk",
+			"type": "file",
+			"file": "raw/roadmap-sh/software-design-architecture/programming-paradigms@TDhTYdEyBuOnDKcQJzTAk.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 2824,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "VhSEH_RoWFt1z2lial7xZ",
+			"type": "file",
+			"file": "raw/roadmap-sh/software-design-architecture/structured-programming@VhSEH_RoWFt1z2lial7xZ.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 2720,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "YswaOqZNYcmDwly2IXrTT",
+			"type": "file",
+			"file": "raw/roadmap-sh/software-design-architecture/functional-programming@YswaOqZNYcmDwly2IXrTT.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 2824,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "VZrERRRYhmqDx4slnZtdc",
+			"type": "file",
+			"file": "raw/roadmap-sh/software-design-architecture/object-oriented-programming@VZrERRRYhmqDx4slnZtdc.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 2928,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etapa-04",
+			"type": "text",
+			"text": "## 4. Object Oriented Programming",
+			"x": 0,
+			"y": 3248,
+			"width": 300,
+			"height": 110,
+			"color": "6"
+		},
+		{
+			"id": "HhYdURE4X-a9GVwJhAyE0",
+			"type": "file",
+			"file": "raw/roadmap-sh/software-design-architecture/object-oriented-programming@HhYdURE4X-a9GVwJhAyE0.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 3612,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etiqueta-030",
+			"type": "text",
+			"text": "**Primary Principles**",
+			"x": 870,
+			"y": 3416,
+			"width": 260,
+			"height": 56
+		},
+		{
+			"id": "Dj36yLBShoazj7SAw6a_A",
+			"type": "file",
+			"file": "raw/roadmap-sh/software-design-architecture/inheritance@Dj36yLBShoazj7SAw6a_A.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 3248,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "4DVW4teisMz8-58XttMGt",
+			"type": "file",
+			"file": "raw/roadmap-sh/software-design-architecture/polymorphism@4DVW4teisMz8-58XttMGt.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 3352,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "VA8FMrhF4non9x-J3urY8",
+			"type": "file",
+			"file": "raw/roadmap-sh/software-design-architecture/abstraction@VA8FMrhF4non9x-J3urY8.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 3456,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "GJxfVjhiLuuc36hatx9dP",
+			"type": "file",
+			"file": "raw/roadmap-sh/software-design-architecture/encapsulation@GJxfVjhiLuuc36hatx9dP.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 3560,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etiqueta-036",
+			"type": "text",
+			"text": "**Paradigm Features**",
+			"x": 870,
+			"y": 3832,
+			"width": 260,
+			"height": 56
+		},
+		{
+			"id": "RMkEE7c0jdVFqZ4fmjL6Y",
+			"type": "file",
+			"file": "raw/roadmap-sh/software-design-architecture/abstract-classes@RMkEE7c0jdVFqZ4fmjL6Y.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 3664,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "hd6GJ-H4p9I4aaiRTni57",
+			"type": "file",
+			"file": "raw/roadmap-sh/software-design-architecture/concrete-classes@hd6GJ-H4p9I4aaiRTni57.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 3768,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "b-YIbw-r-nESVt_PUFQeq",
+			"type": "file",
+			"file": "raw/roadmap-sh/software-design-architecture/scope--visibility@b-YIbw-r-nESVt_PUFQeq.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 3872,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "SrcPhS4F7aT80qNjbv54f",
+			"type": "file",
+			"file": "raw/roadmap-sh/software-design-architecture/interfaces@SrcPhS4F7aT80qNjbv54f.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 3976,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "0VO_-1g-TS29y0Ji2yCjc",
+			"type": "file",
+			"file": "raw/roadmap-sh/software-design-architecture/model-driven-design@0VO_-1g-TS29y0Ji2yCjc.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 4312,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "I25ghe8xYWpZ-9pRcHfOh",
+			"type": "file",
+			"file": "raw/roadmap-sh/software-design-architecture/domain-models@I25ghe8xYWpZ-9pRcHfOh.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 4104,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "nVaoI4IDPVEsdtFcjGNRw",
+			"type": "file",
+			"file": "raw/roadmap-sh/software-design-architecture/anemic-models@nVaoI4IDPVEsdtFcjGNRw.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 4208,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "kWNQd3paQrhMHMJzM35w8",
+			"type": "file",
+			"file": "raw/roadmap-sh/software-design-architecture/domain-language@kWNQd3paQrhMHMJzM35w8.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 4312,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "c6n-wOHylTbzpxqgoXtdw",
+			"type": "file",
+			"file": "raw/roadmap-sh/software-design-architecture/class-variants@c6n-wOHylTbzpxqgoXtdw.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 4416,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "HN160YgryBBtVGjnWxNie",
+			"type": "file",
+			"file": "raw/roadmap-sh/software-design-architecture/layered-architectures@HN160YgryBBtVGjnWxNie.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 4520,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etapa-05",
+			"type": "text",
+			"text": "## 5. Design Principles and Design Patterns",
+			"x": 0,
+			"y": 4840,
+			"width": 300,
+			"height": 110,
+			"color": "6"
+		},
+		{
+			"id": "9dMbo4Q1_Sd9wW6-HSCA9",
+			"type": "file",
+			"file": "raw/roadmap-sh/software-design-architecture/design-principles@9dMbo4Q1_Sd9wW6-HSCA9.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 5256,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "3XckqZA--knUb8IYKOeVy",
+			"type": "file",
+			"file": "raw/roadmap-sh/software-design-architecture/solid@3XckqZA--knUb8IYKOeVy.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 4840,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "ltBnVWZ3UMAuUvDkU6o4P",
+			"type": "file",
+			"file": "raw/roadmap-sh/software-design-architecture/dry@ltBnVWZ3UMAuUvDkU6o4P.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 4944,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "eEO-WeNIyjErBE53n8JsD",
+			"type": "file",
+			"file": "raw/roadmap-sh/software-design-architecture/yagni@eEO-WeNIyjErBE53n8JsD.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 5048,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "vnLhItObDgp_XaDmplBsJ",
+			"type": "file",
+			"file": "raw/roadmap-sh/software-design-architecture/law-of-demeter@vnLhItObDgp_XaDmplBsJ.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 5152,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "0rGdh72HjqPZa2bCbY9Gz",
+			"type": "file",
+			"file": "raw/roadmap-sh/software-design-architecture/tell-dont-ask@0rGdh72HjqPZa2bCbY9Gz.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 5256,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "WzUhKlmFB9alTlAyV-MWJ",
+			"type": "file",
+			"file": "raw/roadmap-sh/software-design-architecture/hollywood-principle@WzUhKlmFB9alTlAyV-MWJ.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 5360,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "Izno7xX7wDvwPEg7f_d1Y",
+			"type": "file",
+			"file": "raw/roadmap-sh/software-design-architecture/composition-over-inheritance@Izno7xX7wDvwPEg7f_d1Y.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 5464,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "DlefJ9JuJ1LdQYC4WSx6y",
+			"type": "file",
+			"file": "raw/roadmap-sh/software-design-architecture/encapsulate-what-varies@DlefJ9JuJ1LdQYC4WSx6y.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 5568,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "UZeY36dABmULhsHPhlzn_",
+			"type": "file",
+			"file": "raw/roadmap-sh/software-design-architecture/program-against-abstractions@UZeY36dABmULhsHPhlzn_.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 5672,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "Jd79KXxZavpnp3mtE1q0n",
+			"type": "file",
+			"file": "raw/roadmap-sh/software-design-architecture/design-patterns@Jd79KXxZavpnp3mtE1q0n.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 5852,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "hlHl00ELlK9YdnzHDGnEW",
+			"type": "file",
+			"file": "raw/roadmap-sh/software-design-architecture/gof-design-patterns@hlHl00ELlK9YdnzHDGnEW.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 5800,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "6VoDGFOPHj5p_gvaZ8kTt",
+			"type": "file",
+			"file": "raw/roadmap-sh/software-design-architecture/posa-patterns@6VoDGFOPHj5p_gvaZ8kTt.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 5904,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etapa-06",
+			"type": "text",
+			"text": "## 6. Architectural Styles",
+			"x": 0,
+			"y": 6224,
+			"width": 300,
+			"height": 110,
+			"color": "6"
+		},
+		{
+			"id": "37xWxG2D9lVuDsHUgLfzP",
+			"type": "file",
+			"file": "raw/roadmap-sh/software-design-architecture/architectural-styles@37xWxG2D9lVuDsHUgLfzP.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 6536,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "j9j45Auf60kIskyEMUGE3",
+			"type": "file",
+			"file": "raw/roadmap-sh/software-design-architecture/messaging@j9j45Auf60kIskyEMUGE3.md",
+			"color": "#FDFF00",
+			"x": 870,
+			"y": 6276,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "KtzcJBb6-EcIoXnwYvE7a",
+			"type": "file",
+			"file": "raw/roadmap-sh/software-design-architecture/event-driven@KtzcJBb6-EcIoXnwYvE7a.md",
+			"color": "#FFE599",
+			"x": 1280,
+			"y": 6224,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "SX4vOVJY9slOXGwX_q1au",
+			"type": "file",
+			"file": "raw/roadmap-sh/software-design-architecture/publish-subscribe@SX4vOVJY9slOXGwX_q1au.md",
+			"color": "#FFE599",
+			"x": 1280,
+			"y": 6328,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "3V74lLPlcOXFB-QRTUA5j",
+			"type": "file",
+			"file": "raw/roadmap-sh/software-design-architecture/distributed@3V74lLPlcOXFB-QRTUA5j.md",
+			"color": "#FDFF00",
+			"x": 870,
+			"y": 6484,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "ZGIMUaNfBwE5b6O1yexSz",
+			"type": "file",
+			"file": "raw/roadmap-sh/software-design-architecture/client-server@ZGIMUaNfBwE5b6O1yexSz.md",
+			"color": "#FFE599",
+			"x": 1280,
+			"y": 6432,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "Cf9Z2wxBcbnNg_q9PA6xA",
+			"type": "file",
+			"file": "raw/roadmap-sh/software-design-architecture/peer-to-peer@Cf9Z2wxBcbnNg_q9PA6xA.md",
+			"color": "#FFE599",
+			"x": 1280,
+			"y": 6536,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "86Jw9kMBD7YP5nTV5jTz-",
+			"type": "file",
+			"file": "raw/roadmap-sh/software-design-architecture/structural@86Jw9kMBD7YP5nTV5jTz-.md",
+			"color": "#FDFF00",
+			"x": 870,
+			"y": 6744,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "a0geFJWl-vi3mYytTjYdb",
+			"type": "file",
+			"file": "raw/roadmap-sh/software-design-architecture/component-based@a0geFJWl-vi3mYytTjYdb.md",
+			"color": "#FFE599",
+			"x": 1280,
+			"y": 6640,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "xYPR_X1KhBwdpqYzNJiuT",
+			"type": "file",
+			"file": "raw/roadmap-sh/software-design-architecture/monolithic@xYPR_X1KhBwdpqYzNJiuT.md",
+			"color": "#FFE599",
+			"x": 1280,
+			"y": 6744,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "IELEJcKYdZ6VN-UIq-Wln",
+			"type": "file",
+			"file": "raw/roadmap-sh/software-design-architecture/layered@IELEJcKYdZ6VN-UIq-Wln.md",
+			"color": "#FFE599",
+			"x": 1280,
+			"y": 6848,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etapa-07",
+			"type": "text",
+			"text": "## 7. Architectural Principles",
+			"x": 0,
+			"y": 7168,
+			"width": 300,
+			"height": 110,
+			"color": "6"
+		},
+		{
+			"id": "dBq7ni-of5v1kxpdmh227",
+			"type": "file",
+			"file": "raw/roadmap-sh/software-design-architecture/architectural-principles@dBq7ni-of5v1kxpdmh227.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 7324,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "8Bm0sRhUg6wZtnvtTmpgY",
+			"type": "file",
+			"file": "raw/roadmap-sh/software-design-architecture/component-principles@8Bm0sRhUg6wZtnvtTmpgY.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 7168,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "b_PvjjL2ZpEKETa5_bd0v",
+			"type": "file",
+			"file": "raw/roadmap-sh/software-design-architecture/policy-vs-detail@b_PvjjL2ZpEKETa5_bd0v.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 7272,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "TXus3R5vVQDBeBag6B5qs",
+			"type": "file",
+			"file": "raw/roadmap-sh/software-design-architecture/coupling-and-cohesion@TXus3R5vVQDBeBag6B5qs.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 7376,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "-Kw8hJhgQH2qInUFj2TUe",
+			"type": "file",
+			"file": "raw/roadmap-sh/software-design-architecture/boundaries@-Kw8hJhgQH2qInUFj2TUe.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 7480,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etapa-08",
+			"type": "text",
+			"text": "## 8. Architectural Patterns",
+			"x": 0,
+			"y": 7800,
+			"width": 300,
+			"height": 110,
+			"color": "6"
+		},
+		{
+			"id": "gJYff_qD6XS3dg3I-jJFK",
+			"type": "file",
+			"file": "raw/roadmap-sh/software-design-architecture/architectural-patterns@gJYff_qD6XS3dg3I-jJFK.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 8268,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "CD20zA6k9FxUpMgHnNYRJ",
+			"type": "file",
+			"file": "raw/roadmap-sh/software-design-architecture/domain-driven-design@CD20zA6k9FxUpMgHnNYRJ.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 7800,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "-arChRC9zG2DBmuSTHW0J",
+			"type": "file",
+			"file": "raw/roadmap-sh/software-design-architecture/model-view-controller@-arChRC9zG2DBmuSTHW0J.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 7904,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "eJsCCURZAURCKnOK-XeQe",
+			"type": "file",
+			"file": "raw/roadmap-sh/software-design-architecture/microservices@eJsCCURZAURCKnOK-XeQe.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 8008,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "Kk7u2B67Fdg2sU8E_PGqr",
+			"type": "file",
+			"file": "raw/roadmap-sh/software-design-architecture/blackboard-pattern@Kk7u2B67Fdg2sU8E_PGqr.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 8112,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "r-Yeca-gpdFM8iq7f0lYQ",
+			"type": "file",
+			"file": "raw/roadmap-sh/software-design-architecture/microkernel@r-Yeca-gpdFM8iq7f0lYQ.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 8216,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "5WSvAA3h3lmelL53UJSMy",
+			"type": "file",
+			"file": "raw/roadmap-sh/software-design-architecture/serverless-architecture@5WSvAA3h3lmelL53UJSMy.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 8320,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "GAs6NHBkUgxan3hyPvVs7",
+			"type": "file",
+			"file": "raw/roadmap-sh/software-design-architecture/message-queues--streams@GAs6NHBkUgxan3hyPvVs7.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 8424,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "K8X_-bsiy7gboInPzbiEb",
+			"type": "file",
+			"file": "raw/roadmap-sh/software-design-architecture/event-sourcing@K8X_-bsiy7gboInPzbiEb.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 8528,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "FysFru2FJN4d4gj11gv--",
+			"type": "file",
+			"file": "raw/roadmap-sh/software-design-architecture/soa@FysFru2FJN4d4gj11gv--.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 8632,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "IU86cGkLPMXUJKvTBywPu",
+			"type": "file",
+			"file": "raw/roadmap-sh/software-design-architecture/cqrs@IU86cGkLPMXUJKvTBywPu.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 8736,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etapa-09",
+			"type": "text",
+			"text": "## 9. Enterprise Patterns",
+			"x": 0,
+			"y": 9056,
+			"width": 300,
+			"height": 110,
+			"color": "6"
+		},
+		{
+			"id": "h0aeBhQRkDxNeFwDxT4Tf",
+			"type": "file",
+			"file": "raw/roadmap-sh/software-design-architecture/enterprise-patterns@h0aeBhQRkDxNeFwDxT4Tf.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 9576,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "y_Qj7KITSB8aUWHwiZ2It",
+			"type": "file",
+			"file": "raw/roadmap-sh/software-design-architecture/dtos@y_Qj7KITSB8aUWHwiZ2It.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 9056,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "tb0X1HtuiGwz7YhQ5xPsV",
+			"type": "file",
+			"file": "raw/roadmap-sh/software-design-architecture/identity-maps@tb0X1HtuiGwz7YhQ5xPsV.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 9160,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "gQ7Xj8tsl6IlCcyJgSz46",
+			"type": "file",
+			"file": "raw/roadmap-sh/software-design-architecture/usecases@gQ7Xj8tsl6IlCcyJgSz46.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 9264,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "8y0ot5sbplUIUyXe9gvc8",
+			"type": "file",
+			"file": "raw/roadmap-sh/software-design-architecture/repositories@8y0ot5sbplUIUyXe9gvc8.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 9368,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "ndUTgl2YBzOdu1MQKJocu",
+			"type": "file",
+			"file": "raw/roadmap-sh/software-design-architecture/mappers@ndUTgl2YBzOdu1MQKJocu.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 9472,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "tyReIY4iO8kmyc_LPafp1",
+			"type": "file",
+			"file": "raw/roadmap-sh/software-design-architecture/transaction-script@tyReIY4iO8kmyc_LPafp1.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 9576,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "j_SUD3SxpKYZstN9LSP82",
+			"type": "file",
+			"file": "raw/roadmap-sh/software-design-architecture/commands--queries@j_SUD3SxpKYZstN9LSP82.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 9680,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "Ks6njbfxOHiZ_TrJDnVtk",
+			"type": "file",
+			"file": "raw/roadmap-sh/software-design-architecture/value-objects@Ks6njbfxOHiZ_TrJDnVtk.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 9784,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "NpSfbzYtGebmfrifkKsUf",
+			"type": "file",
+			"file": "raw/roadmap-sh/software-design-architecture/domain-models@NpSfbzYtGebmfrifkKsUf.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 9888,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "VnW_7dl5G0IFL9W3YF_W3",
+			"type": "file",
+			"file": "raw/roadmap-sh/software-design-architecture/entities@VnW_7dl5G0IFL9W3YF_W3.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 9992,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "SYYulHfDceIyDkDT5fcqj",
+			"type": "file",
+			"file": "raw/roadmap-sh/software-design-architecture/orms@SYYulHfDceIyDkDT5fcqj.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 10096,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "siguientes",
+			"type": "text",
+			"x": 0,
+			"y": 10416,
+			"width": 420,
+			"height": 200,
+			"color": "#4136D6",
+			"text": "**Continue learning with following roadmaps**\n\n- [Backend](https://roadmap.sh/backend)\n- [System Design](https://roadmap.sh/system-design)"
+		}
+	],
+	"edges": [
+		{
+			"id": "e-titulo-procedencia",
+			"fromNode": "titulo",
+			"fromSide": "right",
+			"toNode": "procedencia",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-procedencia-leyenda",
+			"fromNode": "procedencia",
+			"fromSide": "right",
+			"toNode": "leyenda",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-leyenda-guia",
+			"fromNode": "leyenda",
+			"fromSide": "right",
+			"toNode": "guia",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-guia-backend",
+			"fromNode": "guia",
+			"fromSide": "right",
+			"toNode": "backend",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-002",
+			"fromNode": "etiqueta-001",
+			"fromSide": "right",
+			"toNode": "TJZgsxpfOmltUUChMzlEM",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-003",
+			"fromNode": "etiqueta-001",
+			"fromSide": "right",
+			"toNode": "RgYq3YOJhPGSf5in1Rcdp",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-004",
+			"fromNode": "etiqueta-001",
+			"fromSide": "right",
+			"toNode": "qZQDOe2MHBh8wNcmvkLQm",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-005",
+			"fromNode": "etiqueta-001",
+			"fromSide": "right",
+			"toNode": "p96fNXv0Z4rEEXJR9hAYX",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-006",
+			"fromNode": "etiqueta-001",
+			"fromSide": "right",
+			"toNode": "gyQw885dvupmkohzJPg3a",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-007",
+			"fromNode": "etiqueta-001",
+			"fromSide": "right",
+			"toNode": "XBCxWdpvQyK2iIG2eEA1K",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-008",
+			"fromNode": "etiqueta-001",
+			"fromSide": "right",
+			"toNode": "En_hvwRvY6k_itsNCQBYE",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-009",
+			"fromNode": "etiqueta-001",
+			"fromSide": "right",
+			"toNode": "jq916t7svaMw5sFOcqZSi",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-010",
+			"fromNode": "etiqueta-001",
+			"fromSide": "right",
+			"toNode": "WrzsvLgo7cf2KjvJhtJEC",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-011",
+			"fromNode": "etapa-01",
+			"fromSide": "right",
+			"toNode": "etiqueta-001",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "ruta-01",
+			"fromNode": "titulo",
+			"fromSide": "bottom",
+			"toNode": "etapa-01",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "e-012",
+			"fromNode": "08qKtgnhJ3tlb5JKfTDf5",
+			"fromSide": "right",
+			"toNode": "2SOZvuEcy8Cy8ymN7x4L-",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-013",
+			"fromNode": "08qKtgnhJ3tlb5JKfTDf5",
+			"fromSide": "right",
+			"toNode": "6Cd1BbGsmPJs_5jKhumyV",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-014",
+			"fromNode": "08qKtgnhJ3tlb5JKfTDf5",
+			"fromSide": "right",
+			"toNode": "81WOL1nxb56ZbAOvxJ7NK",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-015",
+			"fromNode": "08qKtgnhJ3tlb5JKfTDf5",
+			"fromSide": "right",
+			"toNode": "XEwC6Fyf2DNNHQsoGTrQj",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-016",
+			"fromNode": "08qKtgnhJ3tlb5JKfTDf5",
+			"fromSide": "right",
+			"toNode": "5S5A5wCJUCNPLlHJ5fRjU",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-017",
+			"fromNode": "08qKtgnhJ3tlb5JKfTDf5",
+			"fromSide": "right",
+			"toNode": "qZzl0hAD2LkShsPql1IlZ",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-018",
+			"fromNode": "08qKtgnhJ3tlb5JKfTDf5",
+			"fromSide": "right",
+			"toNode": "yyKvmutbxu3iVHTuqr5q4",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-019",
+			"fromNode": "08qKtgnhJ3tlb5JKfTDf5",
+			"fromSide": "right",
+			"toNode": "OoCCy-3W5y7bUcKz_iyBw",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-020",
+			"fromNode": "08qKtgnhJ3tlb5JKfTDf5",
+			"fromSide": "right",
+			"toNode": "S1m7ty7Qrzu1rr4Jl-WgM",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-021",
+			"fromNode": "08qKtgnhJ3tlb5JKfTDf5",
+			"fromSide": "right",
+			"toNode": "mzt7fvx6ab3tmG1R1NcLO",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-022",
+			"fromNode": "08qKtgnhJ3tlb5JKfTDf5",
+			"fromSide": "right",
+			"toNode": "kp86Vc3uue3IxTN9B9p59",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-023",
+			"fromNode": "08qKtgnhJ3tlb5JKfTDf5",
+			"fromSide": "right",
+			"toNode": "tLbckKmfVxgn59j_dlh8b",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-024",
+			"fromNode": "08qKtgnhJ3tlb5JKfTDf5",
+			"fromSide": "right",
+			"toNode": "9naCfoHF1LW1OEsVZGi8v",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-025",
+			"fromNode": "etapa-02",
+			"fromSide": "right",
+			"toNode": "08qKtgnhJ3tlb5JKfTDf5",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "ruta-02",
+			"fromNode": "etapa-01",
+			"fromSide": "bottom",
+			"toNode": "etapa-02",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "e-026",
+			"fromNode": "TDhTYdEyBuOnDKcQJzTAk",
+			"fromSide": "right",
+			"toNode": "VhSEH_RoWFt1z2lial7xZ",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-027",
+			"fromNode": "TDhTYdEyBuOnDKcQJzTAk",
+			"fromSide": "right",
+			"toNode": "YswaOqZNYcmDwly2IXrTT",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-028",
+			"fromNode": "TDhTYdEyBuOnDKcQJzTAk",
+			"fromSide": "right",
+			"toNode": "VZrERRRYhmqDx4slnZtdc",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-029",
+			"fromNode": "etapa-03",
+			"fromSide": "right",
+			"toNode": "TDhTYdEyBuOnDKcQJzTAk",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "ruta-03",
+			"fromNode": "etapa-02",
+			"fromSide": "bottom",
+			"toNode": "etapa-03",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "e-031",
+			"fromNode": "etiqueta-030",
+			"fromSide": "right",
+			"toNode": "Dj36yLBShoazj7SAw6a_A",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-032",
+			"fromNode": "etiqueta-030",
+			"fromSide": "right",
+			"toNode": "4DVW4teisMz8-58XttMGt",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-033",
+			"fromNode": "etiqueta-030",
+			"fromSide": "right",
+			"toNode": "VA8FMrhF4non9x-J3urY8",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-034",
+			"fromNode": "etiqueta-030",
+			"fromSide": "right",
+			"toNode": "GJxfVjhiLuuc36hatx9dP",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-035",
+			"fromNode": "HhYdURE4X-a9GVwJhAyE0",
+			"fromSide": "right",
+			"toNode": "etiqueta-030",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-037",
+			"fromNode": "etiqueta-036",
+			"fromSide": "right",
+			"toNode": "RMkEE7c0jdVFqZ4fmjL6Y",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-038",
+			"fromNode": "etiqueta-036",
+			"fromSide": "right",
+			"toNode": "hd6GJ-H4p9I4aaiRTni57",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-039",
+			"fromNode": "etiqueta-036",
+			"fromSide": "right",
+			"toNode": "b-YIbw-r-nESVt_PUFQeq",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-040",
+			"fromNode": "etiqueta-036",
+			"fromSide": "right",
+			"toNode": "SrcPhS4F7aT80qNjbv54f",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-041",
+			"fromNode": "HhYdURE4X-a9GVwJhAyE0",
+			"fromSide": "right",
+			"toNode": "etiqueta-036",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-042",
+			"fromNode": "etapa-04",
+			"fromSide": "right",
+			"toNode": "HhYdURE4X-a9GVwJhAyE0",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-043",
+			"fromNode": "0VO_-1g-TS29y0Ji2yCjc",
+			"fromSide": "right",
+			"toNode": "I25ghe8xYWpZ-9pRcHfOh",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-044",
+			"fromNode": "0VO_-1g-TS29y0Ji2yCjc",
+			"fromSide": "right",
+			"toNode": "nVaoI4IDPVEsdtFcjGNRw",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-045",
+			"fromNode": "0VO_-1g-TS29y0Ji2yCjc",
+			"fromSide": "right",
+			"toNode": "kWNQd3paQrhMHMJzM35w8",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-046",
+			"fromNode": "0VO_-1g-TS29y0Ji2yCjc",
+			"fromSide": "right",
+			"toNode": "c6n-wOHylTbzpxqgoXtdw",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-047",
+			"fromNode": "0VO_-1g-TS29y0Ji2yCjc",
+			"fromSide": "right",
+			"toNode": "HN160YgryBBtVGjnWxNie",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-048",
+			"fromNode": "etapa-04",
+			"fromSide": "right",
+			"toNode": "0VO_-1g-TS29y0Ji2yCjc",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "ruta-04",
+			"fromNode": "etapa-03",
+			"fromSide": "bottom",
+			"toNode": "etapa-04",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "e-049",
+			"fromNode": "9dMbo4Q1_Sd9wW6-HSCA9",
+			"fromSide": "right",
+			"toNode": "3XckqZA--knUb8IYKOeVy",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-050",
+			"fromNode": "9dMbo4Q1_Sd9wW6-HSCA9",
+			"fromSide": "right",
+			"toNode": "ltBnVWZ3UMAuUvDkU6o4P",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-051",
+			"fromNode": "9dMbo4Q1_Sd9wW6-HSCA9",
+			"fromSide": "right",
+			"toNode": "eEO-WeNIyjErBE53n8JsD",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-052",
+			"fromNode": "9dMbo4Q1_Sd9wW6-HSCA9",
+			"fromSide": "right",
+			"toNode": "vnLhItObDgp_XaDmplBsJ",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-053",
+			"fromNode": "9dMbo4Q1_Sd9wW6-HSCA9",
+			"fromSide": "right",
+			"toNode": "0rGdh72HjqPZa2bCbY9Gz",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-054",
+			"fromNode": "9dMbo4Q1_Sd9wW6-HSCA9",
+			"fromSide": "right",
+			"toNode": "WzUhKlmFB9alTlAyV-MWJ",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-055",
+			"fromNode": "9dMbo4Q1_Sd9wW6-HSCA9",
+			"fromSide": "right",
+			"toNode": "Izno7xX7wDvwPEg7f_d1Y",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-056",
+			"fromNode": "9dMbo4Q1_Sd9wW6-HSCA9",
+			"fromSide": "right",
+			"toNode": "DlefJ9JuJ1LdQYC4WSx6y",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-057",
+			"fromNode": "9dMbo4Q1_Sd9wW6-HSCA9",
+			"fromSide": "right",
+			"toNode": "UZeY36dABmULhsHPhlzn_",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-058",
+			"fromNode": "etapa-05",
+			"fromSide": "right",
+			"toNode": "9dMbo4Q1_Sd9wW6-HSCA9",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-059",
+			"fromNode": "Jd79KXxZavpnp3mtE1q0n",
+			"fromSide": "right",
+			"toNode": "hlHl00ELlK9YdnzHDGnEW",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-060",
+			"fromNode": "Jd79KXxZavpnp3mtE1q0n",
+			"fromSide": "right",
+			"toNode": "6VoDGFOPHj5p_gvaZ8kTt",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-061",
+			"fromNode": "etapa-05",
+			"fromSide": "right",
+			"toNode": "Jd79KXxZavpnp3mtE1q0n",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "ruta-05",
+			"fromNode": "etapa-04",
+			"fromSide": "bottom",
+			"toNode": "etapa-05",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "e-062",
+			"fromNode": "j9j45Auf60kIskyEMUGE3",
+			"fromSide": "right",
+			"toNode": "KtzcJBb6-EcIoXnwYvE7a",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-063",
+			"fromNode": "j9j45Auf60kIskyEMUGE3",
+			"fromSide": "right",
+			"toNode": "SX4vOVJY9slOXGwX_q1au",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-064",
+			"fromNode": "37xWxG2D9lVuDsHUgLfzP",
+			"fromSide": "right",
+			"toNode": "j9j45Auf60kIskyEMUGE3",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-065",
+			"fromNode": "3V74lLPlcOXFB-QRTUA5j",
+			"fromSide": "right",
+			"toNode": "ZGIMUaNfBwE5b6O1yexSz",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-066",
+			"fromNode": "3V74lLPlcOXFB-QRTUA5j",
+			"fromSide": "right",
+			"toNode": "Cf9Z2wxBcbnNg_q9PA6xA",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-067",
+			"fromNode": "37xWxG2D9lVuDsHUgLfzP",
+			"fromSide": "right",
+			"toNode": "3V74lLPlcOXFB-QRTUA5j",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-068",
+			"fromNode": "86Jw9kMBD7YP5nTV5jTz-",
+			"fromSide": "right",
+			"toNode": "a0geFJWl-vi3mYytTjYdb",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-069",
+			"fromNode": "86Jw9kMBD7YP5nTV5jTz-",
+			"fromSide": "right",
+			"toNode": "xYPR_X1KhBwdpqYzNJiuT",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-070",
+			"fromNode": "86Jw9kMBD7YP5nTV5jTz-",
+			"fromSide": "right",
+			"toNode": "IELEJcKYdZ6VN-UIq-Wln",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-071",
+			"fromNode": "37xWxG2D9lVuDsHUgLfzP",
+			"fromSide": "right",
+			"toNode": "86Jw9kMBD7YP5nTV5jTz-",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-072",
+			"fromNode": "etapa-06",
+			"fromSide": "right",
+			"toNode": "37xWxG2D9lVuDsHUgLfzP",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "ruta-06",
+			"fromNode": "etapa-05",
+			"fromSide": "bottom",
+			"toNode": "etapa-06",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "e-073",
+			"fromNode": "dBq7ni-of5v1kxpdmh227",
+			"fromSide": "right",
+			"toNode": "8Bm0sRhUg6wZtnvtTmpgY",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-074",
+			"fromNode": "dBq7ni-of5v1kxpdmh227",
+			"fromSide": "right",
+			"toNode": "b_PvjjL2ZpEKETa5_bd0v",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-075",
+			"fromNode": "dBq7ni-of5v1kxpdmh227",
+			"fromSide": "right",
+			"toNode": "TXus3R5vVQDBeBag6B5qs",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-076",
+			"fromNode": "dBq7ni-of5v1kxpdmh227",
+			"fromSide": "right",
+			"toNode": "-Kw8hJhgQH2qInUFj2TUe",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-077",
+			"fromNode": "etapa-07",
+			"fromSide": "right",
+			"toNode": "dBq7ni-of5v1kxpdmh227",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "ruta-07",
+			"fromNode": "etapa-06",
+			"fromSide": "bottom",
+			"toNode": "etapa-07",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "e-078",
+			"fromNode": "gJYff_qD6XS3dg3I-jJFK",
+			"fromSide": "right",
+			"toNode": "CD20zA6k9FxUpMgHnNYRJ",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-079",
+			"fromNode": "gJYff_qD6XS3dg3I-jJFK",
+			"fromSide": "right",
+			"toNode": "-arChRC9zG2DBmuSTHW0J",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-080",
+			"fromNode": "gJYff_qD6XS3dg3I-jJFK",
+			"fromSide": "right",
+			"toNode": "eJsCCURZAURCKnOK-XeQe",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-081",
+			"fromNode": "gJYff_qD6XS3dg3I-jJFK",
+			"fromSide": "right",
+			"toNode": "Kk7u2B67Fdg2sU8E_PGqr",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-082",
+			"fromNode": "gJYff_qD6XS3dg3I-jJFK",
+			"fromSide": "right",
+			"toNode": "r-Yeca-gpdFM8iq7f0lYQ",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-083",
+			"fromNode": "gJYff_qD6XS3dg3I-jJFK",
+			"fromSide": "right",
+			"toNode": "5WSvAA3h3lmelL53UJSMy",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-084",
+			"fromNode": "gJYff_qD6XS3dg3I-jJFK",
+			"fromSide": "right",
+			"toNode": "GAs6NHBkUgxan3hyPvVs7",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-085",
+			"fromNode": "gJYff_qD6XS3dg3I-jJFK",
+			"fromSide": "right",
+			"toNode": "K8X_-bsiy7gboInPzbiEb",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-086",
+			"fromNode": "gJYff_qD6XS3dg3I-jJFK",
+			"fromSide": "right",
+			"toNode": "FysFru2FJN4d4gj11gv--",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-087",
+			"fromNode": "gJYff_qD6XS3dg3I-jJFK",
+			"fromSide": "right",
+			"toNode": "IU86cGkLPMXUJKvTBywPu",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-088",
+			"fromNode": "etapa-08",
+			"fromSide": "right",
+			"toNode": "gJYff_qD6XS3dg3I-jJFK",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "ruta-08",
+			"fromNode": "etapa-07",
+			"fromSide": "bottom",
+			"toNode": "etapa-08",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "e-089",
+			"fromNode": "h0aeBhQRkDxNeFwDxT4Tf",
+			"fromSide": "right",
+			"toNode": "y_Qj7KITSB8aUWHwiZ2It",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-090",
+			"fromNode": "h0aeBhQRkDxNeFwDxT4Tf",
+			"fromSide": "right",
+			"toNode": "tb0X1HtuiGwz7YhQ5xPsV",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-091",
+			"fromNode": "h0aeBhQRkDxNeFwDxT4Tf",
+			"fromSide": "right",
+			"toNode": "gQ7Xj8tsl6IlCcyJgSz46",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-092",
+			"fromNode": "h0aeBhQRkDxNeFwDxT4Tf",
+			"fromSide": "right",
+			"toNode": "8y0ot5sbplUIUyXe9gvc8",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-093",
+			"fromNode": "h0aeBhQRkDxNeFwDxT4Tf",
+			"fromSide": "right",
+			"toNode": "ndUTgl2YBzOdu1MQKJocu",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-094",
+			"fromNode": "h0aeBhQRkDxNeFwDxT4Tf",
+			"fromSide": "right",
+			"toNode": "tyReIY4iO8kmyc_LPafp1",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-095",
+			"fromNode": "h0aeBhQRkDxNeFwDxT4Tf",
+			"fromSide": "right",
+			"toNode": "j_SUD3SxpKYZstN9LSP82",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-096",
+			"fromNode": "h0aeBhQRkDxNeFwDxT4Tf",
+			"fromSide": "right",
+			"toNode": "Ks6njbfxOHiZ_TrJDnVtk",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-097",
+			"fromNode": "h0aeBhQRkDxNeFwDxT4Tf",
+			"fromSide": "right",
+			"toNode": "NpSfbzYtGebmfrifkKsUf",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-098",
+			"fromNode": "h0aeBhQRkDxNeFwDxT4Tf",
+			"fromSide": "right",
+			"toNode": "VnW_7dl5G0IFL9W3YF_W3",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-099",
+			"fromNode": "h0aeBhQRkDxNeFwDxT4Tf",
+			"fromSide": "right",
+			"toNode": "SYYulHfDceIyDkDT5fcqj",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-100",
+			"fromNode": "etapa-09",
+			"fromSide": "right",
+			"toNode": "h0aeBhQRkDxNeFwDxT4Tf",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "ruta-09",
+			"fromNode": "etapa-08",
+			"fromSide": "bottom",
+			"toNode": "etapa-09",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "ruta-fin",
+			"fromNode": "etapa-09",
+			"fromSide": "bottom",
+			"toNode": "siguientes",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "rel-101",
+			"fromNode": "TJZgsxpfOmltUUChMzlEM",
+			"fromSide": "right",
+			"toNode": "08qKtgnhJ3tlb5JKfTDf5",
+			"toSide": "right",
+			"toEnd": "arrow",
+			"color": "2",
+			"label": "mismo tema"
+		},
+		{
+			"id": "rel-102",
+			"fromNode": "RgYq3YOJhPGSf5in1Rcdp",
+			"fromSide": "right",
+			"toNode": "TDhTYdEyBuOnDKcQJzTAk",
+			"toSide": "right",
+			"toEnd": "arrow",
+			"color": "2",
+			"label": "mismo tema"
+		},
+		{
+			"id": "rel-103",
+			"fromNode": "qZQDOe2MHBh8wNcmvkLQm",
+			"fromSide": "right",
+			"toNode": "HhYdURE4X-a9GVwJhAyE0",
+			"toSide": "right",
+			"toEnd": "arrow",
+			"color": "2",
+			"label": "mismo tema"
+		},
+		{
+			"id": "rel-104",
+			"fromNode": "p96fNXv0Z4rEEXJR9hAYX",
+			"fromSide": "right",
+			"toNode": "9dMbo4Q1_Sd9wW6-HSCA9",
+			"toSide": "right",
+			"toEnd": "arrow",
+			"color": "2",
+			"label": "mismo tema"
+		},
+		{
+			"id": "rel-105",
+			"fromNode": "gyQw885dvupmkohzJPg3a",
+			"fromSide": "right",
+			"toNode": "Jd79KXxZavpnp3mtE1q0n",
+			"toSide": "right",
+			"toEnd": "arrow",
+			"color": "2",
+			"label": "mismo tema"
+		},
+		{
+			"id": "rel-106",
+			"fromNode": "XBCxWdpvQyK2iIG2eEA1K",
+			"fromSide": "right",
+			"toNode": "dBq7ni-of5v1kxpdmh227",
+			"toSide": "right",
+			"toEnd": "arrow",
+			"color": "2",
+			"label": "mismo tema"
+		},
+		{
+			"id": "rel-107",
+			"fromNode": "En_hvwRvY6k_itsNCQBYE",
+			"fromSide": "right",
+			"toNode": "37xWxG2D9lVuDsHUgLfzP",
+			"toSide": "right",
+			"toEnd": "arrow",
+			"color": "2",
+			"label": "mismo tema"
+		},
+		{
+			"id": "rel-108",
+			"fromNode": "jq916t7svaMw5sFOcqZSi",
+			"fromSide": "right",
+			"toNode": "gJYff_qD6XS3dg3I-jJFK",
+			"toSide": "right",
+			"toEnd": "arrow",
+			"color": "2",
+			"label": "mismo tema"
+		},
+		{
+			"id": "rel-109",
+			"fromNode": "WrzsvLgo7cf2KjvJhtJEC",
+			"fromSide": "right",
+			"toNode": "h0aeBhQRkDxNeFwDxT4Tf",
+			"toSide": "right",
+			"toEnd": "arrow",
+			"color": "2",
+			"label": "mismo tema"
+		},
+		{
+			"id": "rel-110",
+			"fromNode": "VZrERRRYhmqDx4slnZtdc",
+			"fromSide": "right",
+			"toNode": "HhYdURE4X-a9GVwJhAyE0",
+			"toSide": "right",
+			"toEnd": "arrow",
+			"color": "2",
+			"label": "mismo tema"
+		},
+		{
+			"id": "rel-111",
+			"fromNode": "I25ghe8xYWpZ-9pRcHfOh",
+			"fromSide": "right",
+			"toNode": "NpSfbzYtGebmfrifkKsUf",
+			"toSide": "right",
+			"toEnd": "arrow",
+			"color": "2",
+			"label": "mismo tema"
+		},
+		{
+			"id": "extra-112",
+			"toEnd": "arrow",
+			"fromNode": "HN160YgryBBtVGjnWxNie",
+			"fromSide": "right",
+			"toNode": "IELEJcKYdZ6VN-UIq-Wln",
+			"toSide": "right",
+			"color": "2",
+			"label": "relacionado"
+		},
+		{
+			"id": "extra-113",
+			"toEnd": "arrow",
+			"fromNode": "tLbckKmfVxgn59j_dlh8b",
+			"fromSide": "right",
+			"toNode": "IU86cGkLPMXUJKvTBywPu",
+			"toSide": "right",
+			"color": "2",
+			"label": "relacionado"
+		},
+		{
+			"id": "extra-114",
+			"toEnd": "arrow",
+			"fromNode": "j_SUD3SxpKYZstN9LSP82",
+			"fromSide": "right",
+			"toNode": "IU86cGkLPMXUJKvTBywPu",
+			"toSide": "right",
+			"color": "2",
+			"label": "relacionado"
+		},
+		{
+			"id": "extra-115",
+			"toEnd": "arrow",
+			"fromNode": "0VO_-1g-TS29y0Ji2yCjc",
+			"fromSide": "right",
+			"toNode": "CD20zA6k9FxUpMgHnNYRJ",
+			"toSide": "right",
+			"color": "2",
+			"label": "relacionado"
+		},
+		{
+			"id": "extra-116",
+			"toEnd": "arrow",
+			"fromNode": "kWNQd3paQrhMHMJzM35w8",
+			"fromSide": "right",
+			"toNode": "CD20zA6k9FxUpMgHnNYRJ",
+			"toSide": "right",
+			"color": "2",
+			"label": "relacionado"
+		},
+		{
+			"id": "extra-117",
+			"toEnd": "arrow",
+			"fromNode": "KtzcJBb6-EcIoXnwYvE7a",
+			"fromSide": "right",
+			"toNode": "K8X_-bsiy7gboInPzbiEb",
+			"toSide": "right",
+			"color": "2",
+			"label": "relacionado"
+		},
+		{
+			"id": "extra-118",
+			"toEnd": "arrow",
+			"fromNode": "SX4vOVJY9slOXGwX_q1au",
+			"fromSide": "right",
+			"toNode": "GAs6NHBkUgxan3hyPvVs7",
+			"toSide": "right",
+			"color": "2",
+			"label": "relacionado"
+		},
+		{
+			"id": "extra-119",
+			"toEnd": "arrow",
+			"fromNode": "5S5A5wCJUCNPLlHJ5fRjU",
+			"fromSide": "right",
+			"toNode": "YswaOqZNYcmDwly2IXrTT",
+			"toSide": "right",
+			"color": "2",
+			"label": "relacionado"
+		},
+		{
+			"id": "extra-120",
+			"toEnd": "arrow",
+			"fromNode": "Izno7xX7wDvwPEg7f_d1Y",
+			"fromSide": "right",
+			"toNode": "Dj36yLBShoazj7SAw6a_A",
+			"toSide": "right",
+			"color": "2",
+			"label": "relacionado"
+		},
+		{
+			"id": "extra-121",
+			"toEnd": "arrow",
+			"fromNode": "UZeY36dABmULhsHPhlzn_",
+			"fromSide": "right",
+			"toNode": "SrcPhS4F7aT80qNjbv54f",
+			"toSide": "right",
+			"color": "2",
+			"label": "relacionado"
+		}
+	]
+}

@@ -1,0 +1,1668 @@
+{
+	"nodes": [
+		{
+			"id": "grupo-01",
+			"type": "group",
+			"label": "1. What is MLOps?",
+			"x": 420,
+			"y": -40,
+			"width": 1220,
+			"height": 968
+		},
+		{
+			"id": "grupo-02",
+			"type": "group",
+			"label": "2. Programming Basics",
+			"x": 420,
+			"y": 1088,
+			"width": 810,
+			"height": 472
+		},
+		{
+			"id": "grupo-03",
+			"type": "group",
+			"label": "3. Version Control Systems and CI/CD",
+			"x": 420,
+			"y": 1720,
+			"width": 810,
+			"height": 888
+		},
+		{
+			"id": "grupo-04",
+			"type": "group",
+			"label": "4. ML Fundamentals",
+			"x": 420,
+			"y": 2768,
+			"width": 810,
+			"height": 968
+		},
+		{
+			"id": "grupo-05",
+			"type": "group",
+			"label": "5. Cloud Computing and Containerization",
+			"x": 420,
+			"y": 3896,
+			"width": 810,
+			"height": 496
+		},
+		{
+			"id": "grupo-06",
+			"type": "group",
+			"label": "6. Data Engineering Basics",
+			"x": 420,
+			"y": 4552,
+			"width": 810,
+			"height": 680
+		},
+		{
+			"id": "grupo-07",
+			"type": "group",
+			"label": "7. Infrastructure as Code, Orchestration and Monitoring",
+			"x": 420,
+			"y": 5392,
+			"width": 810,
+			"height": 728
+		},
+		{
+			"id": "grupo-08",
+			"type": "group",
+			"label": "8. Edge AI and Explainable AI",
+			"x": 420,
+			"y": 6280,
+			"width": 810,
+			"height": 600
+		},
+		{
+			"id": "titulo",
+			"type": "text",
+			"text": "# MLOps\n\nStep by step guide to learn MLOps.",
+			"x": 0,
+			"y": -460,
+			"width": 300,
+			"height": 260,
+			"color": "1"
+		},
+		{
+			"id": "procedencia",
+			"type": "file",
+			"file": "raw/roadmap-sh/mlops/_procedencia.md",
+			"width": 420,
+			"x": 380,
+			"y": -460,
+			"height": 260
+		},
+		{
+			"id": "leyenda",
+			"type": "text",
+			"width": 480,
+			"text": "### Leyenda\n\n- Amarillo intenso: *topic* · amarillo claro: *subtopic* (cada tarjeta es su nota)\n- Morado: enlace a otro roadmap · flechas grises: ruta de etapas\n- Naranja *mismo tema* / *relacionado*: añadido, no está en roadmap.sh",
+			"x": 840,
+			"y": -460,
+			"height": 260
+		},
+		{
+			"id": "creditos",
+			"type": "text",
+			"width": 360,
+			"text": "Shout out to Maria Vechtomova who helped make this roadmap.\n\n↗ [LinkedIn Profile](https://www.linkedin.com/in/maria-vechtomova/)",
+			"x": 1360,
+			"y": -460,
+			"height": 260
+		},
+		{
+			"id": "relacionados",
+			"type": "text",
+			"width": 360,
+			"color": "#4136D6",
+			"text": "**Related Roadmaps**\n\n- [DevOps](https://roadmap.sh/devops)\n- [Backend](https://roadmap.sh/backend)\n- [Machine Learning](https://roadmap.sh/machine-learning)\n- [Python](https://roadmap.sh/python)\n- [Shell/Bash](https://roadmap.sh/shell-bash)\n- [Cloud Computing](https://roadmap.sh/cloud-computing)\n- [Inference Engineering](https://roadmap.sh/inference-engineering)",
+			"x": 1760,
+			"y": -460,
+			"height": 260
+		},
+		{
+			"id": "etapa-01",
+			"type": "text",
+			"text": "## 1. What is MLOps?",
+			"x": 0,
+			"y": 0,
+			"width": 300,
+			"height": 110,
+			"color": "6"
+		},
+		{
+			"id": "IghGpwAFVB067uOosmoDC",
+			"type": "file",
+			"file": "raw/roadmap-sh/mlops/what-is-mlops@IghGpwAFVB067uOosmoDC.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 404,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "enlace-001",
+			"type": "text",
+			"text": "↗ [DevOps Roadmap](https://roadmap.sh/devops)",
+			"color": "#4136D6",
+			"x": 870,
+			"y": 0,
+			"width": 260,
+			"height": 56
+		},
+		{
+			"id": "iTsEHVCo6KGq7H2HMgy5S",
+			"type": "file",
+			"file": "raw/roadmap-sh/mlops/mlops-principles@iTsEHVCo6KGq7H2HMgy5S.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 80,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "l1xasxQy2vAY34NWaqKEe",
+			"type": "file",
+			"file": "raw/roadmap-sh/mlops/mlops-components@l1xasxQy2vAY34NWaqKEe.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 496,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "kHDSwlSq8WkLey4EJIQSR",
+			"type": "file",
+			"file": "raw/roadmap-sh/mlops/version-control@kHDSwlSq8WkLey4EJIQSR.md",
+			"color": "#FFE599",
+			"x": 1280,
+			"y": 184,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "a6vawajw7BpL6plH_nuAz",
+			"type": "file",
+			"file": "raw/roadmap-sh/mlops/cicd@a6vawajw7BpL6plH_nuAz.md",
+			"color": "#FFE599",
+			"x": 1280,
+			"y": 288,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "fes7M--Y8i08_zeP98tVV",
+			"type": "file",
+			"file": "raw/roadmap-sh/mlops/orchestration@fes7M--Y8i08_zeP98tVV.md",
+			"color": "#FFE599",
+			"x": 1280,
+			"y": 392,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "fGGWKmAJ50Ke6wWJBEgby",
+			"type": "file",
+			"file": "raw/roadmap-sh/mlops/experiment-tracking@fGGWKmAJ50Ke6wWJBEgby.md",
+			"color": "#FFE599",
+			"x": 1280,
+			"y": 496,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "6XgP_2NLuiw654zvTyueT",
+			"type": "file",
+			"file": "raw/roadmap-sh/mlops/data-lineage@6XgP_2NLuiw654zvTyueT.md",
+			"color": "#FFE599",
+			"x": 1280,
+			"y": 600,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "zsW1NRb0dMgS-KzWsI0QU",
+			"type": "file",
+			"file": "raw/roadmap-sh/mlops/model-training--serving@zsW1NRb0dMgS-KzWsI0QU.md",
+			"color": "#FFE599",
+			"x": 1280,
+			"y": 704,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "r4fbUwD83uYumEO1X8f09",
+			"type": "file",
+			"file": "raw/roadmap-sh/mlops/monitoring--observability@r4fbUwD83uYumEO1X8f09.md",
+			"color": "#FFE599",
+			"x": 1280,
+			"y": 808,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etapa-02",
+			"type": "text",
+			"text": "## 2. Programming Basics",
+			"x": 0,
+			"y": 1128,
+			"width": 300,
+			"height": 110,
+			"color": "6"
+		},
+		{
+			"id": "_7uvOebQUI4xaSwtMjpEd",
+			"type": "file",
+			"file": "raw/roadmap-sh/mlops/programming-basics@_7uvOebQUI4xaSwtMjpEd.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 1284,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "mMzqJF2KQ49TDEk5F3VAI",
+			"type": "file",
+			"file": "raw/roadmap-sh/mlops/bash@mMzqJF2KQ49TDEk5F3VAI.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 1128,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "Vh81GnOUOZvDOlOyI5PwT",
+			"type": "file",
+			"file": "raw/roadmap-sh/mlops/python@Vh81GnOUOZvDOlOyI5PwT.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 1232,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "51x_5z0pHTE_yZoyvFUBy",
+			"type": "file",
+			"file": "raw/roadmap-sh/mlops/sql@51x_5z0pHTE_yZoyvFUBy.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 1336,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "vdVq3RQvQF3mF8PQc6DMg",
+			"type": "file",
+			"file": "raw/roadmap-sh/mlops/go@vdVq3RQvQF3mF8PQc6DMg.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 1440,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etapa-03",
+			"type": "text",
+			"text": "## 3. Version Control Systems and CI/CD",
+			"x": 0,
+			"y": 1760,
+			"width": 300,
+			"height": 110,
+			"color": "6"
+		},
+		{
+			"id": "_NPGsGEjcLekjGisdDFWt",
+			"type": "file",
+			"file": "raw/roadmap-sh/mlops/version-control-systems@_NPGsGEjcLekjGisdDFWt.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 1904,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "06T5CbZAGJU6fJhCmqCC8",
+			"type": "file",
+			"file": "raw/roadmap-sh/mlops/git@06T5CbZAGJU6fJhCmqCC8.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 1760,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "7t7jSb3YgyWlhgCe8Se1I",
+			"type": "file",
+			"file": "raw/roadmap-sh/mlops/github@7t7jSb3YgyWlhgCe8Se1I.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 1864,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "qLKM1zGUhuyBwh_uXSyJJ",
+			"type": "file",
+			"file": "raw/roadmap-sh/mlops/dvc@qLKM1zGUhuyBwh_uXSyJJ.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 1968,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "enlace-021",
+			"type": "text",
+			"text": "↗ [Git & GitHub](https://roadmap.sh/git-github)",
+			"color": "#4136D6",
+			"x": 870,
+			"y": 2072,
+			"width": 260,
+			"height": 56
+		},
+		{
+			"id": "oUhlUoWQQ1txx_sepD5ev",
+			"type": "file",
+			"file": "raw/roadmap-sh/mlops/cicd@oUhlUoWQQ1txx_sepD5ev.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 2332,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "mu56TlVkhhgVzzESDRobc",
+			"type": "file",
+			"file": "raw/roadmap-sh/mlops/gitlab@mu56TlVkhhgVzzESDRobc.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 2176,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "75mlW2JoUqSNFK2IDfqFP",
+			"type": "file",
+			"file": "raw/roadmap-sh/mlops/jenkins@75mlW2JoUqSNFK2IDfqFP.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 2280,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "SCn-6w1UEQwoLQ_dOPpL5",
+			"type": "file",
+			"file": "raw/roadmap-sh/mlops/github-actions@SCn-6w1UEQwoLQ_dOPpL5.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 2384,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "MLob7b468ZgNX7-cURqmJ",
+			"type": "file",
+			"file": "raw/roadmap-sh/mlops/cml@MLob7b468ZgNX7-cURqmJ.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 2488,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etapa-04",
+			"type": "text",
+			"text": "## 4. ML Fundamentals",
+			"x": 0,
+			"y": 2808,
+			"width": 300,
+			"height": 110,
+			"color": "6"
+		},
+		{
+			"id": "ulka7VEVjz6ls5SnI6a6z",
+			"type": "file",
+			"file": "raw/roadmap-sh/mlops/ml-fundamentals@ulka7VEVjz6ls5SnI6a6z.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 3212,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "C4KbkZ7c8TspXa3RBOCug",
+			"type": "file",
+			"file": "raw/roadmap-sh/mlops/maths--statistics@C4KbkZ7c8TspXa3RBOCug.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 2808,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "6uGYeXZn5fW2qPfSb8GJb",
+			"type": "file",
+			"file": "raw/roadmap-sh/mlops/machine-learning@6uGYeXZn5fW2qPfSb8GJb.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 2912,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "1kk8KDWH-LrPt8SjkpTcX",
+			"type": "file",
+			"file": "raw/roadmap-sh/mlops/deep-learning@1kk8KDWH-LrPt8SjkpTcX.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 3016,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "nS4igSghzVFwamhVOwCjm",
+			"type": "file",
+			"file": "raw/roadmap-sh/mlops/model-evaluation@nS4igSghzVFwamhVOwCjm.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 3120,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "T-pybEZVvvXopCTbDykR-",
+			"type": "file",
+			"file": "raw/roadmap-sh/mlops/scikit-learn@T-pybEZVvvXopCTbDykR-.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 3224,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "so5IQDxKibaZlgoCh8tpQ",
+			"type": "file",
+			"file": "raw/roadmap-sh/mlops/tensorflow@so5IQDxKibaZlgoCh8tpQ.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 3328,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "Zh7AfH6hJ6MMXiqSnQn7G",
+			"type": "file",
+			"file": "raw/roadmap-sh/mlops/pytorch@Zh7AfH6hJ6MMXiqSnQn7G.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 3432,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "93MPXEulKgPnuRlp7F-Nj",
+			"type": "file",
+			"file": "raw/roadmap-sh/mlops/mlflow@93MPXEulKgPnuRlp7F-Nj.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 3536,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "enlace-037",
+			"type": "text",
+			"text": "↗ [Machine Learning](https://roadmap.sh/machine-learning)",
+			"color": "#4136D6",
+			"x": 870,
+			"y": 3640,
+			"width": 260,
+			"height": 56
+		},
+		{
+			"id": "etapa-05",
+			"type": "text",
+			"text": "## 5. Cloud Computing and Containerization",
+			"x": 0,
+			"y": 3936,
+			"width": 300,
+			"height": 110,
+			"color": "6"
+		},
+		{
+			"id": "00GZcwe25QYi7rDzaOoMt",
+			"type": "file",
+			"file": "raw/roadmap-sh/mlops/cloud-computing@00GZcwe25QYi7rDzaOoMt.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 3988,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "kbfucfIO5KCsuv3jKbHTa",
+			"type": "file",
+			"file": "raw/roadmap-sh/mlops/cloud-native-ml-services@kbfucfIO5KCsuv3jKbHTa.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 3936,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "u3E7FGW4Iwdsu61KYFxCX",
+			"type": "file",
+			"file": "raw/roadmap-sh/mlops/aws--azure--gcp@u3E7FGW4Iwdsu61KYFxCX.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 4040,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "tKeejLv8Q7QX40UtOjpav",
+			"type": "file",
+			"file": "raw/roadmap-sh/mlops/containerization@tKeejLv8Q7QX40UtOjpav.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 4220,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "XIdCvT-4HyyglHJLRrHlz",
+			"type": "file",
+			"file": "raw/roadmap-sh/mlops/docker@XIdCvT-4HyyglHJLRrHlz.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 4168,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "XQoK9l-xtN2J8ZV8dw53X",
+			"type": "file",
+			"file": "raw/roadmap-sh/mlops/kubernetes@XQoK9l-xtN2J8ZV8dw53X.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 4272,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etapa-06",
+			"type": "text",
+			"text": "## 6. Data Engineering Basics",
+			"x": 0,
+			"y": 4592,
+			"width": 300,
+			"height": 110,
+			"color": "6"
+		},
+		{
+			"id": "VykbCu7LWIx8fQpqKzoA7",
+			"type": "file",
+			"file": "raw/roadmap-sh/mlops/data-engineering-basics@VykbCu7LWIx8fQpqKzoA7.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 4852,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "cOg3ejZRYE-u-M0c89IjM",
+			"type": "file",
+			"file": "raw/roadmap-sh/mlops/data-pipelines@cOg3ejZRYE-u-M0c89IjM.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 4592,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "wOogVDV4FIDLXVPwFqJ8C",
+			"type": "file",
+			"file": "raw/roadmap-sh/mlops/data-lakes--warehouses@wOogVDV4FIDLXVPwFqJ8C.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 4696,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "Berd78HvnulNEGOsHCf8n",
+			"type": "file",
+			"file": "raw/roadmap-sh/mlops/data-ingestion-arch@Berd78HvnulNEGOsHCf8n.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 4800,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "UljuqA89_SlCSDWWMD_C_",
+			"type": "file",
+			"file": "raw/roadmap-sh/mlops/spark@UljuqA89_SlCSDWWMD_C_.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 4904,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "fMNwzhgLgHlAZJ9NvKikR",
+			"type": "file",
+			"file": "raw/roadmap-sh/mlops/kafka@fMNwzhgLgHlAZJ9NvKikR.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 5008,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "o6GQ3-8DgDtHzdX6yeg1w",
+			"type": "file",
+			"file": "raw/roadmap-sh/mlops/flink@o6GQ3-8DgDtHzdX6yeg1w.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 5112,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etapa-07",
+			"type": "text",
+			"text": "## 7. Infrastructure as Code, Orchestration and Monitoring",
+			"x": 0,
+			"y": 5432,
+			"width": 300,
+			"height": 110,
+			"color": "6"
+		},
+		{
+			"id": "sf67bSL7HAx6iN7S6MYKs",
+			"type": "file",
+			"file": "raw/roadmap-sh/mlops/infrastructure-as-code@sf67bSL7HAx6iN7S6MYKs.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 5484,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "dA9AE-3lTB6lN-X-_Byd2",
+			"type": "file",
+			"file": "raw/roadmap-sh/mlops/terraform@dA9AE-3lTB6lN-X-_Byd2.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 5432,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "-_obgPIUaZ4BVpg29xG_9",
+			"type": "file",
+			"file": "raw/roadmap-sh/mlops/ansible@-_obgPIUaZ4BVpg29xG_9.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 5536,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "5VuCUCfb4DEi0HKW11PIX",
+			"type": "file",
+			"file": "raw/roadmap-sh/mlops/orchestration@5VuCUCfb4DEi0HKW11PIX.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 5716,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "AjZHJcxUY29WZbCvr3zrs",
+			"type": "file",
+			"file": "raw/roadmap-sh/mlops/airflow@AjZHJcxUY29WZbCvr3zrs.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 5664,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "QEayqA8zYsJn0rQYz-4zv",
+			"type": "file",
+			"file": "raw/roadmap-sh/mlops/kubeflow@QEayqA8zYsJn0rQYz-4zv.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 5768,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "fR4Qr_ifoBLTpxdkJ50rB",
+			"type": "file",
+			"file": "raw/roadmap-sh/mlops/monitoring--observability@fR4Qr_ifoBLTpxdkJ50rB.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 5948,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "EIjo6iFrU8iDm36_ZtaW5",
+			"type": "file",
+			"file": "raw/roadmap-sh/mlops/prometheus@EIjo6iFrU8iDm36_ZtaW5.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 5896,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "YmRN43yAFF97c7MgNaiqs",
+			"type": "file",
+			"file": "raw/roadmap-sh/mlops/grafana@YmRN43yAFF97c7MgNaiqs.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 6000,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etapa-08",
+			"type": "text",
+			"text": "## 8. Edge AI and Explainable AI",
+			"x": 0,
+			"y": 6320,
+			"width": 300,
+			"height": 110,
+			"color": "6"
+		},
+		{
+			"id": "w8z91Hlqm0sPligYD3VCk",
+			"type": "file",
+			"file": "raw/roadmap-sh/mlops/edge-ai@w8z91Hlqm0sPligYD3VCk.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 6424,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "qyNOEqp7hW_P7-Isz_v4o",
+			"type": "file",
+			"file": "raw/roadmap-sh/mlops/pytorch-mobile@qyNOEqp7hW_P7-Isz_v4o.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 6320,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "Wpv_zRshtTFXNqp1S7m0F",
+			"type": "file",
+			"file": "raw/roadmap-sh/mlops/jetson@Wpv_zRshtTFXNqp1S7m0F.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 6424,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "YFo3NnwVst5EBTtLR-cJ1",
+			"type": "file",
+			"file": "raw/roadmap-sh/mlops/tflite@YFo3NnwVst5EBTtLR-cJ1.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 6528,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "qy37ppIWDT_we-duuHwgT",
+			"type": "file",
+			"file": "raw/roadmap-sh/mlops/explainable-ai@qy37ppIWDT_we-duuHwgT.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 6708,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "pVSlVHXIap0unFxLGM-lQ",
+			"type": "file",
+			"file": "raw/roadmap-sh/mlops/lime@pVSlVHXIap0unFxLGM-lQ.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 6656,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "JQKEWz0-vIJoLimLKvIzz",
+			"type": "file",
+			"file": "raw/roadmap-sh/mlops/shap@JQKEWz0-vIJoLimLKvIzz.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 6760,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "siguientes",
+			"type": "text",
+			"x": 0,
+			"y": 7080,
+			"width": 420,
+			"height": 200,
+			"color": "#4136D6",
+			"text": "**Visit the following roadmaps to keep learning**\n\n- [Cloud Computing](https://roadmap.sh/cloud-computing)\n- [DevOps](https://roadmap.sh/devops)\n- [Machine Learning](https://roadmap.sh/machine-learning)\n- [Inference Eng.](https://roadmap.sh/inference-engineering)"
+		}
+	],
+	"edges": [
+		{
+			"id": "e-titulo-procedencia",
+			"fromNode": "titulo",
+			"fromSide": "right",
+			"toNode": "procedencia",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-procedencia-leyenda",
+			"fromNode": "procedencia",
+			"fromSide": "right",
+			"toNode": "leyenda",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-leyenda-creditos",
+			"fromNode": "leyenda",
+			"fromSide": "right",
+			"toNode": "creditos",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-creditos-relacionados",
+			"fromNode": "creditos",
+			"fromSide": "right",
+			"toNode": "relacionados",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-002",
+			"fromNode": "IghGpwAFVB067uOosmoDC",
+			"fromSide": "right",
+			"toNode": "enlace-001",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-003",
+			"fromNode": "IghGpwAFVB067uOosmoDC",
+			"fromSide": "right",
+			"toNode": "iTsEHVCo6KGq7H2HMgy5S",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-004",
+			"fromNode": "l1xasxQy2vAY34NWaqKEe",
+			"fromSide": "right",
+			"toNode": "kHDSwlSq8WkLey4EJIQSR",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-005",
+			"fromNode": "l1xasxQy2vAY34NWaqKEe",
+			"fromSide": "right",
+			"toNode": "a6vawajw7BpL6plH_nuAz",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-006",
+			"fromNode": "l1xasxQy2vAY34NWaqKEe",
+			"fromSide": "right",
+			"toNode": "fes7M--Y8i08_zeP98tVV",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-007",
+			"fromNode": "l1xasxQy2vAY34NWaqKEe",
+			"fromSide": "right",
+			"toNode": "fGGWKmAJ50Ke6wWJBEgby",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-008",
+			"fromNode": "l1xasxQy2vAY34NWaqKEe",
+			"fromSide": "right",
+			"toNode": "6XgP_2NLuiw654zvTyueT",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-009",
+			"fromNode": "l1xasxQy2vAY34NWaqKEe",
+			"fromSide": "right",
+			"toNode": "zsW1NRb0dMgS-KzWsI0QU",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-010",
+			"fromNode": "l1xasxQy2vAY34NWaqKEe",
+			"fromSide": "right",
+			"toNode": "r4fbUwD83uYumEO1X8f09",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-011",
+			"fromNode": "IghGpwAFVB067uOosmoDC",
+			"fromSide": "right",
+			"toNode": "l1xasxQy2vAY34NWaqKEe",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-012",
+			"fromNode": "etapa-01",
+			"fromSide": "right",
+			"toNode": "IghGpwAFVB067uOosmoDC",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "ruta-01",
+			"fromNode": "titulo",
+			"fromSide": "bottom",
+			"toNode": "etapa-01",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "e-013",
+			"fromNode": "_7uvOebQUI4xaSwtMjpEd",
+			"fromSide": "right",
+			"toNode": "mMzqJF2KQ49TDEk5F3VAI",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-014",
+			"fromNode": "_7uvOebQUI4xaSwtMjpEd",
+			"fromSide": "right",
+			"toNode": "Vh81GnOUOZvDOlOyI5PwT",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-015",
+			"fromNode": "_7uvOebQUI4xaSwtMjpEd",
+			"fromSide": "right",
+			"toNode": "51x_5z0pHTE_yZoyvFUBy",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-016",
+			"fromNode": "_7uvOebQUI4xaSwtMjpEd",
+			"fromSide": "right",
+			"toNode": "vdVq3RQvQF3mF8PQc6DMg",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-017",
+			"fromNode": "etapa-02",
+			"fromSide": "right",
+			"toNode": "_7uvOebQUI4xaSwtMjpEd",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "ruta-02",
+			"fromNode": "etapa-01",
+			"fromSide": "bottom",
+			"toNode": "etapa-02",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "e-018",
+			"fromNode": "_NPGsGEjcLekjGisdDFWt",
+			"fromSide": "right",
+			"toNode": "06T5CbZAGJU6fJhCmqCC8",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-019",
+			"fromNode": "_NPGsGEjcLekjGisdDFWt",
+			"fromSide": "right",
+			"toNode": "7t7jSb3YgyWlhgCe8Se1I",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-020",
+			"fromNode": "_NPGsGEjcLekjGisdDFWt",
+			"fromSide": "right",
+			"toNode": "qLKM1zGUhuyBwh_uXSyJJ",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-022",
+			"fromNode": "_NPGsGEjcLekjGisdDFWt",
+			"fromSide": "right",
+			"toNode": "enlace-021",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-023",
+			"fromNode": "etapa-03",
+			"fromSide": "right",
+			"toNode": "_NPGsGEjcLekjGisdDFWt",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-024",
+			"fromNode": "oUhlUoWQQ1txx_sepD5ev",
+			"fromSide": "right",
+			"toNode": "mu56TlVkhhgVzzESDRobc",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-025",
+			"fromNode": "oUhlUoWQQ1txx_sepD5ev",
+			"fromSide": "right",
+			"toNode": "75mlW2JoUqSNFK2IDfqFP",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-026",
+			"fromNode": "oUhlUoWQQ1txx_sepD5ev",
+			"fromSide": "right",
+			"toNode": "SCn-6w1UEQwoLQ_dOPpL5",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-027",
+			"fromNode": "oUhlUoWQQ1txx_sepD5ev",
+			"fromSide": "right",
+			"toNode": "MLob7b468ZgNX7-cURqmJ",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-028",
+			"fromNode": "etapa-03",
+			"fromSide": "right",
+			"toNode": "oUhlUoWQQ1txx_sepD5ev",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "ruta-03",
+			"fromNode": "etapa-02",
+			"fromSide": "bottom",
+			"toNode": "etapa-03",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "e-029",
+			"fromNode": "ulka7VEVjz6ls5SnI6a6z",
+			"fromSide": "right",
+			"toNode": "C4KbkZ7c8TspXa3RBOCug",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-030",
+			"fromNode": "ulka7VEVjz6ls5SnI6a6z",
+			"fromSide": "right",
+			"toNode": "6uGYeXZn5fW2qPfSb8GJb",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-031",
+			"fromNode": "ulka7VEVjz6ls5SnI6a6z",
+			"fromSide": "right",
+			"toNode": "1kk8KDWH-LrPt8SjkpTcX",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-032",
+			"fromNode": "ulka7VEVjz6ls5SnI6a6z",
+			"fromSide": "right",
+			"toNode": "nS4igSghzVFwamhVOwCjm",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-033",
+			"fromNode": "ulka7VEVjz6ls5SnI6a6z",
+			"fromSide": "right",
+			"toNode": "T-pybEZVvvXopCTbDykR-",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-034",
+			"fromNode": "ulka7VEVjz6ls5SnI6a6z",
+			"fromSide": "right",
+			"toNode": "so5IQDxKibaZlgoCh8tpQ",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-035",
+			"fromNode": "ulka7VEVjz6ls5SnI6a6z",
+			"fromSide": "right",
+			"toNode": "Zh7AfH6hJ6MMXiqSnQn7G",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-036",
+			"fromNode": "ulka7VEVjz6ls5SnI6a6z",
+			"fromSide": "right",
+			"toNode": "93MPXEulKgPnuRlp7F-Nj",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-038",
+			"fromNode": "ulka7VEVjz6ls5SnI6a6z",
+			"fromSide": "right",
+			"toNode": "enlace-037",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-039",
+			"fromNode": "etapa-04",
+			"fromSide": "right",
+			"toNode": "ulka7VEVjz6ls5SnI6a6z",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "ruta-04",
+			"fromNode": "etapa-03",
+			"fromSide": "bottom",
+			"toNode": "etapa-04",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "e-040",
+			"fromNode": "00GZcwe25QYi7rDzaOoMt",
+			"fromSide": "right",
+			"toNode": "kbfucfIO5KCsuv3jKbHTa",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-041",
+			"fromNode": "00GZcwe25QYi7rDzaOoMt",
+			"fromSide": "right",
+			"toNode": "u3E7FGW4Iwdsu61KYFxCX",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-042",
+			"fromNode": "etapa-05",
+			"fromSide": "right",
+			"toNode": "00GZcwe25QYi7rDzaOoMt",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-043",
+			"fromNode": "tKeejLv8Q7QX40UtOjpav",
+			"fromSide": "right",
+			"toNode": "XIdCvT-4HyyglHJLRrHlz",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-044",
+			"fromNode": "tKeejLv8Q7QX40UtOjpav",
+			"fromSide": "right",
+			"toNode": "XQoK9l-xtN2J8ZV8dw53X",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-045",
+			"fromNode": "etapa-05",
+			"fromSide": "right",
+			"toNode": "tKeejLv8Q7QX40UtOjpav",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "ruta-05",
+			"fromNode": "etapa-04",
+			"fromSide": "bottom",
+			"toNode": "etapa-05",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "e-046",
+			"fromNode": "VykbCu7LWIx8fQpqKzoA7",
+			"fromSide": "right",
+			"toNode": "cOg3ejZRYE-u-M0c89IjM",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-047",
+			"fromNode": "VykbCu7LWIx8fQpqKzoA7",
+			"fromSide": "right",
+			"toNode": "wOogVDV4FIDLXVPwFqJ8C",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-048",
+			"fromNode": "VykbCu7LWIx8fQpqKzoA7",
+			"fromSide": "right",
+			"toNode": "Berd78HvnulNEGOsHCf8n",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-049",
+			"fromNode": "VykbCu7LWIx8fQpqKzoA7",
+			"fromSide": "right",
+			"toNode": "UljuqA89_SlCSDWWMD_C_",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-050",
+			"fromNode": "VykbCu7LWIx8fQpqKzoA7",
+			"fromSide": "right",
+			"toNode": "fMNwzhgLgHlAZJ9NvKikR",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-051",
+			"fromNode": "VykbCu7LWIx8fQpqKzoA7",
+			"fromSide": "right",
+			"toNode": "o6GQ3-8DgDtHzdX6yeg1w",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-052",
+			"fromNode": "etapa-06",
+			"fromSide": "right",
+			"toNode": "VykbCu7LWIx8fQpqKzoA7",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "ruta-06",
+			"fromNode": "etapa-05",
+			"fromSide": "bottom",
+			"toNode": "etapa-06",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "e-053",
+			"fromNode": "sf67bSL7HAx6iN7S6MYKs",
+			"fromSide": "right",
+			"toNode": "dA9AE-3lTB6lN-X-_Byd2",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-054",
+			"fromNode": "sf67bSL7HAx6iN7S6MYKs",
+			"fromSide": "right",
+			"toNode": "-_obgPIUaZ4BVpg29xG_9",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-055",
+			"fromNode": "etapa-07",
+			"fromSide": "right",
+			"toNode": "sf67bSL7HAx6iN7S6MYKs",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-056",
+			"fromNode": "5VuCUCfb4DEi0HKW11PIX",
+			"fromSide": "right",
+			"toNode": "AjZHJcxUY29WZbCvr3zrs",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-057",
+			"fromNode": "5VuCUCfb4DEi0HKW11PIX",
+			"fromSide": "right",
+			"toNode": "QEayqA8zYsJn0rQYz-4zv",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-058",
+			"fromNode": "etapa-07",
+			"fromSide": "right",
+			"toNode": "5VuCUCfb4DEi0HKW11PIX",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-059",
+			"fromNode": "fR4Qr_ifoBLTpxdkJ50rB",
+			"fromSide": "right",
+			"toNode": "EIjo6iFrU8iDm36_ZtaW5",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-060",
+			"fromNode": "fR4Qr_ifoBLTpxdkJ50rB",
+			"fromSide": "right",
+			"toNode": "YmRN43yAFF97c7MgNaiqs",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-061",
+			"fromNode": "etapa-07",
+			"fromSide": "right",
+			"toNode": "fR4Qr_ifoBLTpxdkJ50rB",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "ruta-07",
+			"fromNode": "etapa-06",
+			"fromSide": "bottom",
+			"toNode": "etapa-07",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "e-062",
+			"fromNode": "w8z91Hlqm0sPligYD3VCk",
+			"fromSide": "right",
+			"toNode": "qyNOEqp7hW_P7-Isz_v4o",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-063",
+			"fromNode": "w8z91Hlqm0sPligYD3VCk",
+			"fromSide": "right",
+			"toNode": "Wpv_zRshtTFXNqp1S7m0F",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-064",
+			"fromNode": "w8z91Hlqm0sPligYD3VCk",
+			"fromSide": "right",
+			"toNode": "YFo3NnwVst5EBTtLR-cJ1",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-065",
+			"fromNode": "etapa-08",
+			"fromSide": "right",
+			"toNode": "w8z91Hlqm0sPligYD3VCk",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-066",
+			"fromNode": "qy37ppIWDT_we-duuHwgT",
+			"fromSide": "right",
+			"toNode": "pVSlVHXIap0unFxLGM-lQ",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-067",
+			"fromNode": "qy37ppIWDT_we-duuHwgT",
+			"fromSide": "right",
+			"toNode": "JQKEWz0-vIJoLimLKvIzz",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-068",
+			"fromNode": "etapa-08",
+			"fromSide": "right",
+			"toNode": "qy37ppIWDT_we-duuHwgT",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "ruta-08",
+			"fromNode": "etapa-07",
+			"fromSide": "bottom",
+			"toNode": "etapa-08",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "ruta-fin",
+			"fromNode": "etapa-08",
+			"fromSide": "bottom",
+			"toNode": "siguientes",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "rel-069",
+			"fromNode": "kHDSwlSq8WkLey4EJIQSR",
+			"fromSide": "right",
+			"toNode": "_NPGsGEjcLekjGisdDFWt",
+			"toSide": "right",
+			"toEnd": "arrow",
+			"color": "2",
+			"label": "mismo tema"
+		},
+		{
+			"id": "rel-070",
+			"fromNode": "a6vawajw7BpL6plH_nuAz",
+			"fromSide": "right",
+			"toNode": "oUhlUoWQQ1txx_sepD5ev",
+			"toSide": "right",
+			"toEnd": "arrow",
+			"color": "2",
+			"label": "mismo tema"
+		},
+		{
+			"id": "rel-071",
+			"fromNode": "fes7M--Y8i08_zeP98tVV",
+			"fromSide": "right",
+			"toNode": "5VuCUCfb4DEi0HKW11PIX",
+			"toSide": "right",
+			"toEnd": "arrow",
+			"color": "2",
+			"label": "mismo tema"
+		},
+		{
+			"id": "rel-072",
+			"fromNode": "r4fbUwD83uYumEO1X8f09",
+			"fromSide": "right",
+			"toNode": "fR4Qr_ifoBLTpxdkJ50rB",
+			"toSide": "right",
+			"toEnd": "arrow",
+			"color": "2",
+			"label": "mismo tema"
+		},
+		{
+			"id": "extra-073",
+			"toEnd": "arrow",
+			"fromNode": "fGGWKmAJ50Ke6wWJBEgby",
+			"fromSide": "right",
+			"toNode": "93MPXEulKgPnuRlp7F-Nj",
+			"toSide": "right",
+			"color": "2",
+			"label": "relacionado"
+		},
+		{
+			"id": "extra-074",
+			"toEnd": "arrow",
+			"fromNode": "6XgP_2NLuiw654zvTyueT",
+			"fromSide": "right",
+			"toNode": "qLKM1zGUhuyBwh_uXSyJJ",
+			"toSide": "right",
+			"color": "2",
+			"label": "relacionado"
+		},
+		{
+			"id": "extra-075",
+			"toEnd": "arrow",
+			"fromNode": "zsW1NRb0dMgS-KzWsI0QU",
+			"fromSide": "right",
+			"toNode": "QEayqA8zYsJn0rQYz-4zv",
+			"toSide": "right",
+			"color": "2",
+			"label": "relacionado"
+		},
+		{
+			"id": "extra-076",
+			"toEnd": "arrow",
+			"fromNode": "XQoK9l-xtN2J8ZV8dw53X",
+			"fromSide": "right",
+			"toNode": "QEayqA8zYsJn0rQYz-4zv",
+			"toSide": "right",
+			"color": "2",
+			"label": "relacionado"
+		},
+		{
+			"id": "extra-077",
+			"toEnd": "arrow",
+			"fromNode": "Zh7AfH6hJ6MMXiqSnQn7G",
+			"fromSide": "right",
+			"toNode": "qyNOEqp7hW_P7-Isz_v4o",
+			"toSide": "right",
+			"color": "2",
+			"label": "relacionado"
+		},
+		{
+			"id": "extra-078",
+			"toEnd": "arrow",
+			"fromNode": "so5IQDxKibaZlgoCh8tpQ",
+			"fromSide": "right",
+			"toNode": "YFo3NnwVst5EBTtLR-cJ1",
+			"toSide": "right",
+			"color": "2",
+			"label": "relacionado"
+		},
+		{
+			"id": "extra-079",
+			"toEnd": "arrow",
+			"fromNode": "nS4igSghzVFwamhVOwCjm",
+			"fromSide": "right",
+			"toNode": "qy37ppIWDT_we-duuHwgT",
+			"toSide": "right",
+			"color": "2",
+			"label": "relacionado"
+		}
+	]
+}

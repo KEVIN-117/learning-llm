@@ -1,0 +1,1609 @@
+{
+	"nodes": [
+		{
+			"id": "grupo-01",
+			"type": "group",
+			"label": "1. Prerequisites",
+			"x": 420,
+			"y": -40,
+			"width": 750,
+			"height": 704
+		},
+		{
+			"id": "grupo-02",
+			"type": "group",
+			"label": "2. Introduction",
+			"x": 420,
+			"y": 824,
+			"width": 810,
+			"height": 472
+		},
+		{
+			"id": "grupo-03",
+			"type": "group",
+			"label": "3. Underlying Technologies",
+			"x": 420,
+			"y": 1456,
+			"width": 1160,
+			"height": 368
+		},
+		{
+			"id": "grupo-04",
+			"type": "group",
+			"label": "4. Installation and Basics",
+			"x": 420,
+			"y": 1984,
+			"width": 810,
+			"height": 392
+		},
+		{
+			"id": "grupo-05",
+			"type": "group",
+			"label": "5. Data Persistence",
+			"x": 420,
+			"y": 2536,
+			"width": 810,
+			"height": 368
+		},
+		{
+			"id": "grupo-06",
+			"type": "group",
+			"label": "6. Using 3rd Party Container Images",
+			"x": 420,
+			"y": 3064,
+			"width": 810,
+			"height": 264
+		},
+		{
+			"id": "grupo-07",
+			"type": "group",
+			"label": "7. Building and Distributing Images",
+			"x": 420,
+			"y": 3488,
+			"width": 810,
+			"height": 704
+		},
+		{
+			"id": "grupo-08",
+			"type": "group",
+			"label": "8. Running Containers",
+			"x": 420,
+			"y": 4352,
+			"width": 810,
+			"height": 368
+		},
+		{
+			"id": "grupo-09",
+			"type": "group",
+			"label": "9. Container Security",
+			"x": 420,
+			"y": 4880,
+			"width": 810,
+			"height": 264
+		},
+		{
+			"id": "grupo-10",
+			"type": "group",
+			"label": "10. Docker CLI and Networking",
+			"x": 420,
+			"y": 5304,
+			"width": 810,
+			"height": 600
+		},
+		{
+			"id": "grupo-11",
+			"type": "group",
+			"label": "11. Developer Experience",
+			"x": 420,
+			"y": 6064,
+			"width": 810,
+			"height": 472
+		},
+		{
+			"id": "grupo-12",
+			"type": "group",
+			"label": "12. Deploying Containers",
+			"x": 420,
+			"y": 6696,
+			"width": 810,
+			"height": 472
+		},
+		{
+			"id": "titulo",
+			"type": "text",
+			"text": "# Docker\n\nStep by step guide to learning Docker.",
+			"x": 0,
+			"y": -460,
+			"width": 300,
+			"height": 260,
+			"color": "1"
+		},
+		{
+			"id": "procedencia",
+			"type": "file",
+			"file": "raw/roadmap-sh/docker/_procedencia.md",
+			"width": 420,
+			"x": 380,
+			"y": -460,
+			"height": 260
+		},
+		{
+			"id": "leyenda",
+			"type": "text",
+			"width": 480,
+			"text": "### Leyenda\n\n- Amarillo intenso: *topic* · amarillo claro: *subtopic* (cada tarjeta es su nota)\n- Negrita sin color: agrupador o aviso de roadmap.sh (sin nota propia)\n- Amarillo claro con texto en cursiva: nodo del roadmap sin nota en raw/\n- Morado: enlace a otro roadmap o curso · flechas grises: ruta de etapas\n- Naranja *mismo tema* / *relacionado*: añadido, no está en roadmap.sh",
+			"x": 840,
+			"y": -460,
+			"height": 260
+		},
+		{
+			"id": "curso",
+			"type": "text",
+			"width": 380,
+			"color": "#4136D6",
+			"text": "Roadmap was made in partnership with Sid Palas. Checkout his free course covering Docker in Depth\n\n↗ [Docker Beginner to Pro](https://courses.devopsdirective.com/docker-beginner-to-pro/lessons/00-introduction/01-main)",
+			"x": 1360,
+			"y": -460,
+			"height": 260
+		},
+		{
+			"id": "relacionados",
+			"type": "text",
+			"width": 380,
+			"color": "#4136D6",
+			"text": "**Related Roadmaps**\n\n- [Kubernetes Roadmap](https://roadmap.sh/kubernetes)\n- [DevOps Roadmap](https://roadmap.sh/devops)\n- [Backend Roadmap](https://roadmap.sh/backend)\n- [Cloud Computing Roadmap](https://roadmap.sh/cloud-computing)",
+			"x": 1780,
+			"y": -460,
+			"height": 260
+		},
+		{
+			"id": "etapa-01",
+			"type": "text",
+			"text": "## 1. Prerequisites",
+			"x": 0,
+			"y": 0,
+			"width": 300,
+			"height": 110,
+			"color": "6"
+		},
+		{
+			"id": "etiqueta-001",
+			"type": "text",
+			"text": "**Linux Fundamentals**",
+			"x": 460,
+			"y": 168,
+			"width": 260,
+			"height": 56
+		},
+		{
+			"id": "mw-weCutd2ECKlx2DE_ZJ",
+			"type": "file",
+			"file": "raw/roadmap-sh/docker/package-managers@mw-weCutd2ECKlx2DE_ZJ.md",
+			"color": "#FFE599",
+			"x": 810,
+			"y": 0,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "uKjB2qntFTpPuYUT9sdxd",
+			"type": "file",
+			"file": "raw/roadmap-sh/docker/users--groups-permissions@uKjB2qntFTpPuYUT9sdxd.md",
+			"color": "#FFE599",
+			"x": 810,
+			"y": 104,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "W5kX5jn49hghRgkEw6_S3",
+			"type": "file",
+			"file": "raw/roadmap-sh/docker/shell-commands@W5kX5jn49hghRgkEw6_S3.md",
+			"color": "#FFE599",
+			"x": 810,
+			"y": 208,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "InlMtuaUJ9EXO-OD9x1jj",
+			"type": "file",
+			"file": "raw/roadmap-sh/docker/shell-scripting@InlMtuaUJ9EXO-OD9x1jj.md",
+			"color": "#FFE599",
+			"x": 810,
+			"y": 312,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etiqueta-007",
+			"type": "text",
+			"text": "**Web Development**",
+			"x": 460,
+			"y": 504,
+			"width": 260,
+			"height": 56
+		},
+		{
+			"id": "XxT9UUjbKW1ARyERSLH_W",
+			"type": "file",
+			"file": "raw/roadmap-sh/docker/programming-languages@XxT9UUjbKW1ARyERSLH_W.md",
+			"color": "#FFE599",
+			"x": 810,
+			"y": 440,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "EqYWfBL5l5OOquok_OvOW",
+			"type": "file",
+			"file": "raw/roadmap-sh/docker/application-architecture@EqYWfBL5l5OOquok_OvOW.md",
+			"color": "#FFE599",
+			"x": 810,
+			"y": 544,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etapa-02",
+			"type": "text",
+			"text": "## 2. Introduction",
+			"x": 0,
+			"y": 864,
+			"width": 300,
+			"height": 110,
+			"color": "6"
+		},
+		{
+			"id": "Py9nst2FDJ1_hoXeX_qSF",
+			"type": "file",
+			"file": "raw/roadmap-sh/docker/introduction@Py9nst2FDJ1_hoXeX_qSF.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 1020,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "74JxgfJ_1qmVNZ_QRp9Ne",
+			"type": "file",
+			"file": "raw/roadmap-sh/docker/what-are-containers@74JxgfJ_1qmVNZ_QRp9Ne.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 864,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "i4ijY3T5gLgNz0XqRipXe",
+			"type": "file",
+			"file": "raw/roadmap-sh/docker/why-do-we-need-containers@i4ijY3T5gLgNz0XqRipXe.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 968,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "3hatcMVLDbMuz73uTx-9P",
+			"type": "file",
+			"file": "raw/roadmap-sh/docker/bare-metal-vs-vms-vs-containers@3hatcMVLDbMuz73uTx-9P.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 1072,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "43drPbTwPqJQPyzwYUdBT",
+			"type": "file",
+			"file": "raw/roadmap-sh/docker/docker-and-oci@43drPbTwPqJQPyzwYUdBT.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 1176,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etapa-03",
+			"type": "text",
+			"text": "## 3. Underlying Technologies",
+			"x": 0,
+			"y": 1496,
+			"width": 300,
+			"height": 110,
+			"color": "6"
+		},
+		{
+			"id": "jrH1qE6EnFXL4fTyYU8gR",
+			"type": "file",
+			"file": "raw/roadmap-sh/docker/underlying-technologies@jrH1qE6EnFXL4fTyYU8gR.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 1600,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etiqueta-016",
+			"type": "text",
+			"text": "**Just get the basic idea of these**",
+			"x": 870,
+			"y": 1612,
+			"width": 260,
+			"height": 56
+		},
+		{
+			"id": "BvV8VCX39wRB-g8WvGF1g",
+			"type": "file",
+			"file": "raw/roadmap-sh/docker/namespaces@BvV8VCX39wRB-g8WvGF1g.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 1496,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "fRl4EfNwlBiidzn3IV34-",
+			"type": "file",
+			"file": "raw/roadmap-sh/docker/cgroups@fRl4EfNwlBiidzn3IV34-.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 1600,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "vEUfw_vobshuZI0-q8RZo",
+			"type": "file",
+			"file": "raw/roadmap-sh/docker/union-filesystems@vEUfw_vobshuZI0-q8RZo.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 1704,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etapa-04",
+			"type": "text",
+			"text": "## 4. Installation and Basics",
+			"x": 0,
+			"y": 2024,
+			"width": 300,
+			"height": 110,
+			"color": "6"
+		},
+		{
+			"id": "01nDXqxVdMv4SeXc0nYHH",
+			"type": "file",
+			"file": "raw/roadmap-sh/docker/installation--setup@01nDXqxVdMv4SeXc0nYHH.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 2076,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "NCdsPRhJy7UtQFNLo1J1f",
+			"type": "file",
+			"file": "raw/roadmap-sh/docker/docker-desktop-winmaclinux@NCdsPRhJy7UtQFNLo1J1f.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 2024,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "0NKqLUWtJMlXn-m6wpA6f",
+			"type": "file",
+			"file": "raw/roadmap-sh/docker/docker-engine--linux@0NKqLUWtJMlXn-m6wpA6f.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 2128,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "kIqx7Inf50mE9W0juwNBz",
+			"type": "file",
+			"file": "raw/roadmap-sh/docker/basics-of-docker@kIqx7Inf50mE9W0juwNBz.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 2256,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etapa-05",
+			"type": "text",
+			"text": "## 5. Data Persistence",
+			"x": 0,
+			"y": 2576,
+			"width": 300,
+			"height": 110,
+			"color": "6"
+		},
+		{
+			"id": "uUPYXmwu27SBPqKZx6U_q",
+			"type": "file",
+			"file": "raw/roadmap-sh/docker/data-persistence@uUPYXmwu27SBPqKZx6U_q.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 2680,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "086zZYjtzdCaDHm-MkSqg",
+			"type": "file",
+			"file": "raw/roadmap-sh/docker/ephemeral-container-filesystem@086zZYjtzdCaDHm-MkSqg.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 2576,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "woemCQmWTR-hIoWAci3d5",
+			"type": "file",
+			"file": "raw/roadmap-sh/docker/volume-mounts@woemCQmWTR-hIoWAci3d5.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 2680,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "wZcCW1ojGzUakHCv2AaI1",
+			"type": "file",
+			"file": "raw/roadmap-sh/docker/bind-mounts@wZcCW1ojGzUakHCv2AaI1.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 2784,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etapa-06",
+			"type": "text",
+			"text": "## 6. Using 3rd Party Container Images",
+			"x": 0,
+			"y": 3104,
+			"width": 300,
+			"height": 110,
+			"color": "6"
+		},
+		{
+			"id": "LShK3-1EGGuXnEvdScFR7",
+			"type": "file",
+			"file": "raw/roadmap-sh/docker/using-3rd-party-container-images@LShK3-1EGGuXnEvdScFR7.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 3156,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "jKSE_wKYf4P9wnSh_LkMi",
+			"type": "file",
+			"file": "raw/roadmap-sh/docker/databases@jKSE_wKYf4P9wnSh_LkMi.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 3104,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "YzpB7rgSR4ueQRLa0bRWa",
+			"type": "file",
+			"file": "raw/roadmap-sh/docker/command-line-utilities@YzpB7rgSR4ueQRLa0bRWa.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 3208,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etapa-07",
+			"type": "text",
+			"text": "## 7. Building and Distributing Images",
+			"x": 0,
+			"y": 3528,
+			"width": 300,
+			"height": 110,
+			"color": "6"
+		},
+		{
+			"id": "5OEfBQaYNOCi999x6QUqW",
+			"type": "file",
+			"file": "raw/roadmap-sh/docker/building-container-images@5OEfBQaYNOCi999x6QUqW.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 3632,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "yGRQcx64S-yBGEoOeMc55",
+			"type": "file",
+			"file": "raw/roadmap-sh/docker/dockerfiles@yGRQcx64S-yBGEoOeMc55.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 3528,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "frshJqVMP8D7o_7tMZMPI",
+			"type": "file",
+			"file": "raw/roadmap-sh/docker/efficient-layer-caching@frshJqVMP8D7o_7tMZMPI.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 3632,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "-8wAzF6_3gruiM3VYMvB0",
+			"type": "file",
+			"file": "raw/roadmap-sh/docker/image-size-and-security@-8wAzF6_3gruiM3VYMvB0.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 3736,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "3VKPiMfbGBxv9m_SljIQV",
+			"type": "file",
+			"file": "raw/roadmap-sh/docker/container-registries@3VKPiMfbGBxv9m_SljIQV.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 3968,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "rxVR62_yXIjc-L4GFSV6u",
+			"type": "file",
+			"file": "raw/roadmap-sh/docker/dockerhub@rxVR62_yXIjc-L4GFSV6u.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 3864,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "fh5aERX7c-lY9FPsmftoF",
+			"type": "file",
+			"file": "raw/roadmap-sh/docker/others-ghcr-ecr-gcr-acr-etc@fh5aERX7c-lY9FPsmftoF.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 3968,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "Vs4WQwgJFhA63U9Gf2ym0",
+			"type": "file",
+			"file": "raw/roadmap-sh/docker/image-tagging-best-practices@Vs4WQwgJFhA63U9Gf2ym0.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 4072,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etapa-08",
+			"type": "text",
+			"text": "## 8. Running Containers",
+			"x": 0,
+			"y": 4392,
+			"width": 300,
+			"height": 110,
+			"color": "6"
+		},
+		{
+			"id": "z2eeBXPzo-diQ67Fcfyhc",
+			"type": "file",
+			"file": "raw/roadmap-sh/docker/running-containers@z2eeBXPzo-diQ67Fcfyhc.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 4496,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "6eu5NRA1sJuaHTlHtNurc",
+			"type": "file",
+			"file": "raw/roadmap-sh/docker/docker-run@6eu5NRA1sJuaHTlHtNurc.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 4392,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "jjA9E0J8N2frfeJCNtA1m",
+			"type": "file",
+			"file": "raw/roadmap-sh/docker/docker-compose@jjA9E0J8N2frfeJCNtA1m.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 4496,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "mAaEz-bwB5DLaBbOSYGMn",
+			"type": "file",
+			"file": "raw/roadmap-sh/docker/runtime-configuration-options@mAaEz-bwB5DLaBbOSYGMn.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 4600,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etapa-09",
+			"type": "text",
+			"text": "## 9. Container Security",
+			"x": 0,
+			"y": 4920,
+			"width": 300,
+			"height": 110,
+			"color": "6"
+		},
+		{
+			"id": "78YFahP3Fg-c27reLkuK4",
+			"type": "file",
+			"file": "raw/roadmap-sh/docker/container-security@78YFahP3Fg-c27reLkuK4.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 4972,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "M5UG-ZcyhBPbksZd0ZdNt",
+			"type": "file",
+			"file": "raw/roadmap-sh/docker/image-security@M5UG-ZcyhBPbksZd0ZdNt.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 4920,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "vYug8kcwrMoWf8ft4UDNI",
+			"type": "file",
+			"file": "raw/roadmap-sh/docker/runtime-security@vYug8kcwrMoWf8ft4UDNI.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 5024,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etapa-10",
+			"type": "text",
+			"text": "## 10. Docker CLI and Networking",
+			"x": 0,
+			"y": 5344,
+			"width": 300,
+			"height": 110,
+			"color": "6"
+		},
+		{
+			"id": "b-LwyYiegbF0jIrn7HYRv",
+			"type": "file",
+			"file": "raw/roadmap-sh/docker/docker-cli@b-LwyYiegbF0jIrn7HYRv.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 5500,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "3Nsg-F3wMKEzEsXw1MBZv",
+			"type": "file",
+			"file": "raw/roadmap-sh/docker/images@3Nsg-F3wMKEzEsXw1MBZv.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 5344,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "jhwe-xfVc-C7qy8YuS5dZ",
+			"type": "file",
+			"file": "raw/roadmap-sh/docker/containers@jhwe-xfVc-C7qy8YuS5dZ.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 5448,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "eHtVLB6v3h7hatJb-9cZK",
+			"type": "file",
+			"file": "raw/roadmap-sh/docker/volumes@eHtVLB6v3h7hatJb-9cZK.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 5552,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "w5QjzvOaciK2rotOkjvjQ",
+			"type": "file",
+			"file": "raw/roadmap-sh/docker/networks@w5QjzvOaciK2rotOkjvjQ.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 5656,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "sin-nota-053",
+			"type": "text",
+			"color": "#FFE599",
+			"text": "**Networking**\n\n*Nodo del roadmap sin nota en raw/*",
+			"x": 460,
+			"y": 5784,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etapa-11",
+			"type": "text",
+			"text": "## 11. Developer Experience",
+			"x": 0,
+			"y": 6104,
+			"width": 300,
+			"height": 110,
+			"color": "6"
+		},
+		{
+			"id": "hHXTth0ZP8O-iMGR9xfu9",
+			"type": "file",
+			"file": "raw/roadmap-sh/docker/developer-experience@hHXTth0ZP8O-iMGR9xfu9.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 6260,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "4p5d3rzCHy4vjg2PRX-2k",
+			"type": "file",
+			"file": "raw/roadmap-sh/docker/hot-reloading@4p5d3rzCHy4vjg2PRX-2k.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 6104,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "LiAV9crrTHhLqeZhD25a2",
+			"type": "file",
+			"file": "raw/roadmap-sh/docker/debuggers@LiAV9crrTHhLqeZhD25a2.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 6208,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "Kmyo1_Mor9WHLkRhNShRZ",
+			"type": "file",
+			"file": "raw/roadmap-sh/docker/tests@Kmyo1_Mor9WHLkRhNShRZ.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 6312,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "oyqw4tr-taZcxt5kREh1g",
+			"type": "file",
+			"file": "raw/roadmap-sh/docker/continuous-integration@oyqw4tr-taZcxt5kREh1g.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 6416,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etapa-12",
+			"type": "text",
+			"text": "## 12. Deploying Containers",
+			"x": 0,
+			"y": 6736,
+			"width": 300,
+			"height": 110,
+			"color": "6"
+		},
+		{
+			"id": "qXOGqORi3EdqwsP9Uhi9m",
+			"type": "file",
+			"file": "raw/roadmap-sh/docker/deploying-containers@qXOGqORi3EdqwsP9Uhi9m.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 6892,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "PP_RRBo_pThe2mgf6xzMP",
+			"type": "file",
+			"file": "raw/roadmap-sh/docker/paas-options@PP_RRBo_pThe2mgf6xzMP.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 6736,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "RqXpX2XabtHYVjgg1EZR_",
+			"type": "file",
+			"file": "raw/roadmap-sh/docker/kubernetes@RqXpX2XabtHYVjgg1EZR_.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 6840,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "ks6PFN-0Z9zH7gtWaWgxz",
+			"type": "file",
+			"file": "raw/roadmap-sh/docker/docker-swarm@ks6PFN-0Z9zH7gtWaWgxz.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 6944,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "r1eJZDZYouUjnGwAtRbyU",
+			"type": "file",
+			"file": "raw/roadmap-sh/docker/nomad@r1eJZDZYouUjnGwAtRbyU.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 7048,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "siguientes",
+			"type": "text",
+			"x": 0,
+			"y": 7368,
+			"width": 420,
+			"height": 200,
+			"color": "#4136D6",
+			"text": "**Continue learning with following roadmaps**\n\n- [Cloud Computing](https://roadmap.sh/cloud-computing)\n- [Kubernetes](https://roadmap.sh/kubernetes)\n- [DevOps](https://roadmap.sh/devops)"
+		}
+	],
+	"edges": [
+		{
+			"id": "e-titulo-procedencia",
+			"fromNode": "titulo",
+			"fromSide": "right",
+			"toNode": "procedencia",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-procedencia-leyenda",
+			"fromNode": "procedencia",
+			"fromSide": "right",
+			"toNode": "leyenda",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-leyenda-curso",
+			"fromNode": "leyenda",
+			"fromSide": "right",
+			"toNode": "curso",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-curso-relacionados",
+			"fromNode": "curso",
+			"fromSide": "right",
+			"toNode": "relacionados",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-002",
+			"fromNode": "etiqueta-001",
+			"fromSide": "right",
+			"toNode": "mw-weCutd2ECKlx2DE_ZJ",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-003",
+			"fromNode": "etiqueta-001",
+			"fromSide": "right",
+			"toNode": "uKjB2qntFTpPuYUT9sdxd",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-004",
+			"fromNode": "etiqueta-001",
+			"fromSide": "right",
+			"toNode": "W5kX5jn49hghRgkEw6_S3",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-005",
+			"fromNode": "etiqueta-001",
+			"fromSide": "right",
+			"toNode": "InlMtuaUJ9EXO-OD9x1jj",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-006",
+			"fromNode": "etapa-01",
+			"fromSide": "right",
+			"toNode": "etiqueta-001",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-008",
+			"fromNode": "etiqueta-007",
+			"fromSide": "right",
+			"toNode": "XxT9UUjbKW1ARyERSLH_W",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-009",
+			"fromNode": "etiqueta-007",
+			"fromSide": "right",
+			"toNode": "EqYWfBL5l5OOquok_OvOW",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-010",
+			"fromNode": "etapa-01",
+			"fromSide": "right",
+			"toNode": "etiqueta-007",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "ruta-01",
+			"fromNode": "titulo",
+			"fromSide": "bottom",
+			"toNode": "etapa-01",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "e-011",
+			"fromNode": "Py9nst2FDJ1_hoXeX_qSF",
+			"fromSide": "right",
+			"toNode": "74JxgfJ_1qmVNZ_QRp9Ne",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-012",
+			"fromNode": "Py9nst2FDJ1_hoXeX_qSF",
+			"fromSide": "right",
+			"toNode": "i4ijY3T5gLgNz0XqRipXe",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-013",
+			"fromNode": "Py9nst2FDJ1_hoXeX_qSF",
+			"fromSide": "right",
+			"toNode": "3hatcMVLDbMuz73uTx-9P",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-014",
+			"fromNode": "Py9nst2FDJ1_hoXeX_qSF",
+			"fromSide": "right",
+			"toNode": "43drPbTwPqJQPyzwYUdBT",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-015",
+			"fromNode": "etapa-02",
+			"fromSide": "right",
+			"toNode": "Py9nst2FDJ1_hoXeX_qSF",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "ruta-02",
+			"fromNode": "etapa-01",
+			"fromSide": "bottom",
+			"toNode": "etapa-02",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "e-017",
+			"fromNode": "etiqueta-016",
+			"fromSide": "right",
+			"toNode": "BvV8VCX39wRB-g8WvGF1g",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-018",
+			"fromNode": "etiqueta-016",
+			"fromSide": "right",
+			"toNode": "fRl4EfNwlBiidzn3IV34-",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-019",
+			"fromNode": "etiqueta-016",
+			"fromSide": "right",
+			"toNode": "vEUfw_vobshuZI0-q8RZo",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-020",
+			"fromNode": "jrH1qE6EnFXL4fTyYU8gR",
+			"fromSide": "right",
+			"toNode": "etiqueta-016",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-021",
+			"fromNode": "etapa-03",
+			"fromSide": "right",
+			"toNode": "jrH1qE6EnFXL4fTyYU8gR",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "ruta-03",
+			"fromNode": "etapa-02",
+			"fromSide": "bottom",
+			"toNode": "etapa-03",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "e-022",
+			"fromNode": "01nDXqxVdMv4SeXc0nYHH",
+			"fromSide": "right",
+			"toNode": "NCdsPRhJy7UtQFNLo1J1f",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-023",
+			"fromNode": "01nDXqxVdMv4SeXc0nYHH",
+			"fromSide": "right",
+			"toNode": "0NKqLUWtJMlXn-m6wpA6f",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-024",
+			"fromNode": "etapa-04",
+			"fromSide": "right",
+			"toNode": "01nDXqxVdMv4SeXc0nYHH",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-025",
+			"fromNode": "etapa-04",
+			"fromSide": "right",
+			"toNode": "kIqx7Inf50mE9W0juwNBz",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "ruta-04",
+			"fromNode": "etapa-03",
+			"fromSide": "bottom",
+			"toNode": "etapa-04",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "e-026",
+			"fromNode": "uUPYXmwu27SBPqKZx6U_q",
+			"fromSide": "right",
+			"toNode": "086zZYjtzdCaDHm-MkSqg",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-027",
+			"fromNode": "uUPYXmwu27SBPqKZx6U_q",
+			"fromSide": "right",
+			"toNode": "woemCQmWTR-hIoWAci3d5",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-028",
+			"fromNode": "uUPYXmwu27SBPqKZx6U_q",
+			"fromSide": "right",
+			"toNode": "wZcCW1ojGzUakHCv2AaI1",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-029",
+			"fromNode": "etapa-05",
+			"fromSide": "right",
+			"toNode": "uUPYXmwu27SBPqKZx6U_q",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "ruta-05",
+			"fromNode": "etapa-04",
+			"fromSide": "bottom",
+			"toNode": "etapa-05",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "e-030",
+			"fromNode": "LShK3-1EGGuXnEvdScFR7",
+			"fromSide": "right",
+			"toNode": "jKSE_wKYf4P9wnSh_LkMi",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-031",
+			"fromNode": "LShK3-1EGGuXnEvdScFR7",
+			"fromSide": "right",
+			"toNode": "YzpB7rgSR4ueQRLa0bRWa",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-032",
+			"fromNode": "etapa-06",
+			"fromSide": "right",
+			"toNode": "LShK3-1EGGuXnEvdScFR7",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "ruta-06",
+			"fromNode": "etapa-05",
+			"fromSide": "bottom",
+			"toNode": "etapa-06",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "e-033",
+			"fromNode": "5OEfBQaYNOCi999x6QUqW",
+			"fromSide": "right",
+			"toNode": "yGRQcx64S-yBGEoOeMc55",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-034",
+			"fromNode": "5OEfBQaYNOCi999x6QUqW",
+			"fromSide": "right",
+			"toNode": "frshJqVMP8D7o_7tMZMPI",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-035",
+			"fromNode": "5OEfBQaYNOCi999x6QUqW",
+			"fromSide": "right",
+			"toNode": "-8wAzF6_3gruiM3VYMvB0",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-036",
+			"fromNode": "etapa-07",
+			"fromSide": "right",
+			"toNode": "5OEfBQaYNOCi999x6QUqW",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-037",
+			"fromNode": "3VKPiMfbGBxv9m_SljIQV",
+			"fromSide": "right",
+			"toNode": "rxVR62_yXIjc-L4GFSV6u",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-038",
+			"fromNode": "3VKPiMfbGBxv9m_SljIQV",
+			"fromSide": "right",
+			"toNode": "fh5aERX7c-lY9FPsmftoF",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-039",
+			"fromNode": "3VKPiMfbGBxv9m_SljIQV",
+			"fromSide": "right",
+			"toNode": "Vs4WQwgJFhA63U9Gf2ym0",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-040",
+			"fromNode": "etapa-07",
+			"fromSide": "right",
+			"toNode": "3VKPiMfbGBxv9m_SljIQV",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "ruta-07",
+			"fromNode": "etapa-06",
+			"fromSide": "bottom",
+			"toNode": "etapa-07",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "e-041",
+			"fromNode": "z2eeBXPzo-diQ67Fcfyhc",
+			"fromSide": "right",
+			"toNode": "6eu5NRA1sJuaHTlHtNurc",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-042",
+			"fromNode": "z2eeBXPzo-diQ67Fcfyhc",
+			"fromSide": "right",
+			"toNode": "jjA9E0J8N2frfeJCNtA1m",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-043",
+			"fromNode": "z2eeBXPzo-diQ67Fcfyhc",
+			"fromSide": "right",
+			"toNode": "mAaEz-bwB5DLaBbOSYGMn",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-044",
+			"fromNode": "etapa-08",
+			"fromSide": "right",
+			"toNode": "z2eeBXPzo-diQ67Fcfyhc",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "ruta-08",
+			"fromNode": "etapa-07",
+			"fromSide": "bottom",
+			"toNode": "etapa-08",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "e-045",
+			"fromNode": "78YFahP3Fg-c27reLkuK4",
+			"fromSide": "right",
+			"toNode": "M5UG-ZcyhBPbksZd0ZdNt",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-046",
+			"fromNode": "78YFahP3Fg-c27reLkuK4",
+			"fromSide": "right",
+			"toNode": "vYug8kcwrMoWf8ft4UDNI",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-047",
+			"fromNode": "etapa-09",
+			"fromSide": "right",
+			"toNode": "78YFahP3Fg-c27reLkuK4",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "ruta-09",
+			"fromNode": "etapa-08",
+			"fromSide": "bottom",
+			"toNode": "etapa-09",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "e-048",
+			"fromNode": "b-LwyYiegbF0jIrn7HYRv",
+			"fromSide": "right",
+			"toNode": "3Nsg-F3wMKEzEsXw1MBZv",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-049",
+			"fromNode": "b-LwyYiegbF0jIrn7HYRv",
+			"fromSide": "right",
+			"toNode": "jhwe-xfVc-C7qy8YuS5dZ",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-050",
+			"fromNode": "b-LwyYiegbF0jIrn7HYRv",
+			"fromSide": "right",
+			"toNode": "eHtVLB6v3h7hatJb-9cZK",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-051",
+			"fromNode": "b-LwyYiegbF0jIrn7HYRv",
+			"fromSide": "right",
+			"toNode": "w5QjzvOaciK2rotOkjvjQ",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-052",
+			"fromNode": "etapa-10",
+			"fromSide": "right",
+			"toNode": "b-LwyYiegbF0jIrn7HYRv",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-054",
+			"fromNode": "etapa-10",
+			"fromSide": "right",
+			"toNode": "sin-nota-053",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "ruta-10",
+			"fromNode": "etapa-09",
+			"fromSide": "bottom",
+			"toNode": "etapa-10",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "e-055",
+			"fromNode": "hHXTth0ZP8O-iMGR9xfu9",
+			"fromSide": "right",
+			"toNode": "4p5d3rzCHy4vjg2PRX-2k",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-056",
+			"fromNode": "hHXTth0ZP8O-iMGR9xfu9",
+			"fromSide": "right",
+			"toNode": "LiAV9crrTHhLqeZhD25a2",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-057",
+			"fromNode": "hHXTth0ZP8O-iMGR9xfu9",
+			"fromSide": "right",
+			"toNode": "Kmyo1_Mor9WHLkRhNShRZ",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-058",
+			"fromNode": "hHXTth0ZP8O-iMGR9xfu9",
+			"fromSide": "right",
+			"toNode": "oyqw4tr-taZcxt5kREh1g",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-059",
+			"fromNode": "etapa-11",
+			"fromSide": "right",
+			"toNode": "hHXTth0ZP8O-iMGR9xfu9",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "ruta-11",
+			"fromNode": "etapa-10",
+			"fromSide": "bottom",
+			"toNode": "etapa-11",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "e-060",
+			"fromNode": "qXOGqORi3EdqwsP9Uhi9m",
+			"fromSide": "right",
+			"toNode": "PP_RRBo_pThe2mgf6xzMP",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-061",
+			"fromNode": "qXOGqORi3EdqwsP9Uhi9m",
+			"fromSide": "right",
+			"toNode": "RqXpX2XabtHYVjgg1EZR_",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-062",
+			"fromNode": "qXOGqORi3EdqwsP9Uhi9m",
+			"fromSide": "right",
+			"toNode": "ks6PFN-0Z9zH7gtWaWgxz",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-063",
+			"fromNode": "qXOGqORi3EdqwsP9Uhi9m",
+			"fromSide": "right",
+			"toNode": "r1eJZDZYouUjnGwAtRbyU",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-064",
+			"fromNode": "etapa-12",
+			"fromSide": "right",
+			"toNode": "qXOGqORi3EdqwsP9Uhi9m",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "ruta-12",
+			"fromNode": "etapa-11",
+			"fromSide": "bottom",
+			"toNode": "etapa-12",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "ruta-fin",
+			"fromNode": "etapa-12",
+			"fromSide": "bottom",
+			"toNode": "siguientes",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "rel-065",
+			"fromNode": "jhwe-xfVc-C7qy8YuS5dZ",
+			"fromSide": "right",
+			"toNode": "74JxgfJ_1qmVNZ_QRp9Ne",
+			"toSide": "right",
+			"toEnd": "arrow",
+			"color": "2",
+			"label": "mismo tema"
+		},
+		{
+			"id": "extra-066",
+			"toEnd": "arrow",
+			"fromNode": "eHtVLB6v3h7hatJb-9cZK",
+			"fromSide": "right",
+			"toNode": "woemCQmWTR-hIoWAci3d5",
+			"toSide": "right",
+			"color": "2",
+			"label": "relacionado"
+		},
+		{
+			"id": "extra-067",
+			"toEnd": "arrow",
+			"fromNode": "-8wAzF6_3gruiM3VYMvB0",
+			"fromSide": "right",
+			"toNode": "M5UG-ZcyhBPbksZd0ZdNt",
+			"toSide": "right",
+			"color": "2",
+			"label": "relacionado"
+		},
+		{
+			"id": "extra-068",
+			"toEnd": "arrow",
+			"fromNode": "3Nsg-F3wMKEzEsXw1MBZv",
+			"fromSide": "right",
+			"toNode": "5OEfBQaYNOCi999x6QUqW",
+			"toSide": "right",
+			"color": "2",
+			"label": "relacionado"
+		}
+	]
+}

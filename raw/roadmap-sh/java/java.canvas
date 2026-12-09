@@ -1,0 +1,2373 @@
+{
+	"nodes": [
+		{
+			"id": "grupo-01",
+			"type": "group",
+			"label": "1. Learn the Basics",
+			"x": 420,
+			"y": -40,
+			"width": 810,
+			"height": 1200
+		},
+		{
+			"id": "grupo-02",
+			"type": "group",
+			"label": "2. Object Oriented Programming",
+			"x": 420,
+			"y": 1320,
+			"width": 1100,
+			"height": 2032
+		},
+		{
+			"id": "grupo-03",
+			"type": "group",
+			"label": "3. Exceptions, Lambdas, Annotations, Modules and Optionals",
+			"x": 420,
+			"y": 3512,
+			"width": 400,
+			"height": 672
+		},
+		{
+			"id": "grupo-04",
+			"type": "group",
+			"label": "4. Collections",
+			"x": 420,
+			"y": 4344,
+			"width": 750,
+			"height": 888
+		},
+		{
+			"id": "grupo-05",
+			"type": "group",
+			"label": "5. Concurrency",
+			"x": 420,
+			"y": 5392,
+			"width": 810,
+			"height": 472
+		},
+		{
+			"id": "grupo-06",
+			"type": "group",
+			"label": "6. Cryptography, Date and Time, Networking and Regular Expressions",
+			"x": 420,
+			"y": 6024,
+			"width": 400,
+			"height": 544
+		},
+		{
+			"id": "grupo-07",
+			"type": "group",
+			"label": "7. Dependency Injection, I/O and File Operations",
+			"x": 420,
+			"y": 6728,
+			"width": 400,
+			"height": 416
+		},
+		{
+			"id": "grupo-08",
+			"type": "group",
+			"label": "8. Functional Programming",
+			"x": 420,
+			"y": 7304,
+			"width": 750,
+			"height": 472
+		},
+		{
+			"id": "grupo-09",
+			"type": "group",
+			"label": "9. Build Tools",
+			"x": 420,
+			"y": 7936,
+			"width": 810,
+			"height": 368
+		},
+		{
+			"id": "grupo-10",
+			"type": "group",
+			"label": "10. Web Frameworks",
+			"x": 420,
+			"y": 8464,
+			"width": 1160,
+			"height": 472
+		},
+		{
+			"id": "grupo-11",
+			"type": "group",
+			"label": "11. Database Access",
+			"x": 420,
+			"y": 9096,
+			"width": 810,
+			"height": 472
+		},
+		{
+			"id": "grupo-12",
+			"type": "group",
+			"label": "12. Logging Frameworks and Documentation",
+			"x": 420,
+			"y": 9728,
+			"width": 810,
+			"height": 600
+		},
+		{
+			"id": "grupo-13",
+			"type": "group",
+			"label": "13. Testing",
+			"x": 420,
+			"y": 10488,
+			"width": 1160,
+			"height": 680
+		},
+		{
+			"id": "titulo",
+			"type": "text",
+			"text": "# Java\n\nStep by step guide to becoming a Java developer.",
+			"x": 0,
+			"y": -460,
+			"width": 300,
+			"height": 260,
+			"color": "1"
+		},
+		{
+			"id": "procedencia",
+			"type": "file",
+			"file": "raw/roadmap-sh/java/_procedencia.md",
+			"width": 420,
+			"x": 380,
+			"y": -460,
+			"height": 260
+		},
+		{
+			"id": "leyenda",
+			"type": "text",
+			"width": 480,
+			"text": "### Leyenda\n\n- Amarillo intenso: *topic* · amarillo claro: *subtopic* (cada tarjeta es su nota)\n- Negrita sin color: agrupador o etiqueta de roadmap.sh (sin nota propia)\n- Morado: enlace a otro roadmap · flechas grises: ruta de etapas\n- Naranja *relacionado*: añadido, no está en roadmap.sh",
+			"x": 840,
+			"y": -460,
+			"height": 260
+		},
+		{
+			"id": "backend",
+			"type": "text",
+			"width": 360,
+			"color": "#4136D6",
+			"text": "This is Java specific roadmap and intentionally skips some backend topics.\n\n↗ [Visit Backend Roadmap](https://roadmap.sh/backend)",
+			"x": 1360,
+			"y": -460,
+			"height": 260
+		},
+		{
+			"id": "faq",
+			"type": "text",
+			"width": 720,
+			"color": "4",
+			"text": "### Preguntas frecuentes (FAQ de roadmap.sh)\n\n#### What is a Java Developer?\n\nA Java Developer is a software engineer specialized in developing applications using the Java language.\n\nTheir work includes building web apps (like AEM or Liferay, both built in Java), desktop apps (such as Eclipse, the de facto IDE for Java itself), and enterprise systems (like ERP & CRM systems). Their responsibilities include writing code, solving technical issues, and ensuring the performance and reliability of the software.\n\nJava developers usually work with various tools and technologies, including JVM, frameworks like Vaadin, Struts, and others, and REST APIs, to deliver high-quality solutions.\n\nWhile Java is a very versatile language and the JVM allows for portability across multiple environments, Java developers can typically be found working in the financial, healthcare, telecom, and data-related industries.\n\nWhat do Java Developers do?Java Developers spend most of their time creating Java programs for various applications, including web apps, desktop applications, and large-scale enterprise systems. They are responsible for designing, writing, testing, and maintaining code to ensure performance, functionality, and security.\n\nOne of the most common tasks of a Java Developer is working on backend development, where they create server-side logic, manage databases, and ensure seamless communication between different parts of an application. For example, they can use Spring Boot and Hibernate to build RESTful APIs.\n\nIn enterprise environments, Java Developers work with large-scale solutions used by corporations, banks, and government institutions. For instance, they might develop an online banking system that processes thousands of transactions per second, ensuring high performance and reliability. In this case, they would work with JVM tuning, concurrency management, and database optimization to maintain system stability.\n\nOverall, Java Developers are expected to continuously learn and stay updated with the latest tech trends and best practices to ensure they deliver high-performance software solutions that meet business and user needs.\n\nWhat skills do I need to become a Java Developer?To become a Java Developer you need multiple different skills. The first thing you need is a strong foundation in the Java programming language, its ecosystem, and a proper understanding of software engineering principles.\n\nOf course, going deeper into Java, knowledge of JVM, concurrency, and memory management are crucial [java developer skills](https://roadmap.sh/java/developer-skills) to work on those large-scale enterprise systems.\n\nIf you're working with RESTful APIs (which is highly likely), understanding technologies like Hibernate and having experience with Oracle (or other types of SQL) databases are important for backend Java developers.\n\nGenerally speaking, devs should also be skilled in analyzing and solving tech problems, working within a team, and following industry standards in software development. Given the industries where Java is quite popular, familiarity with web applications, testing tools, and modern engineering practices is also very valuable.\n\nHow do I become a Java Developer?To become a Java developer, it's highly recommended to follow a structured learning process (for example, the [Java roadmap](https://roadmap.sh/java) is a good place to start).\n\nThe first thing to focus on is to learn the Java programming language, gaining an understanding of its core concepts, typing system, and some Object Oriented Programming (given how Java is highly based on it). You'll likely expand this last part over time, as it's one of the core principles around the language.\n\nOnce familiar with Java, start practicing developing small Java programs; they will give you a chance to face real-world problems and find creative solutions to them. While you're doing that, try to study best practices and understand development methodologies to help you build expertise.\n\nAnd if that wasn't enough, many aspiring developers take online training courses and gain real-world experience through entry-level roles. In the end, the best way to learn programming is by doing, and these entry-level jobs are great for that.\n\n#### Is Java Development a good career choice?\n\nJava development is, indeed, a good career choice. Given the popularity of Java developers across many industries, this can be seen as a rewarding and stable career. Even after 30 years of language evolution and considering the many other competing programming languages in the market, Java remains one of the most widely used languages in software development, powering everything from web apps to enterprise solutions.\n\nThere are companies across the globe, ranging from San Francisco all the way to India, searching for skilled Java developers to build scalable and high-performing systems.\n\nAnother factor that makes Java Development a great career choice is the strong community and endless number of learning resources. With countless training programs, open-source projects, and frameworks, developers can constantly upgrade their skills and stay relevant in a rapidly evolving industry.\n\nThe best part about this career path is that, given the high enterprise demand, it offers many opportunities for growth, exposure to innovative technologies, and the chance to work on challenging large-scale projects.\n\n#### How long does it take to become a Java Developer?\n\nBecoming a Java developer takes time and effort. However, the time required to learn the language depends on multiple factors, including the previous programming experience that the developer might bring as well as the depth of knowledge that is being aimed for (it's not the same as having a basic understanding of Java as mastering it).\n\nBecoming proficient in Java and securing a job as a Java Developer typically takes anywhere from a few months to a couple of years, again, depending on your prior experience.\n\nFor absolute beginners with no programming experience, it can take anywhere from 12 to 24 months to reach a level where they can confidently apply for entry-level roles. However, by that time, they would've fully covered all the programming basics, a great deal of Object Oriented Programming, and of course, many of the common use cases around Java.\n\nFor those with actual programming knowledge but new to Java, such as Python or JavaScript developers, the transition to becoming a Java Developer can take 6 to 12 months. Since they already understand software development concepts, their main focus is on learning Java-specific syntax, frameworks, JVM internals, memory management, and performance optimization.\n\nThe key to moving fast through this learning process is consistent practice, working on different projects, developing real-world applications, and staying updated with the latest tech trends.\n\n#### What does a Java Developer job description typically look like?\n\nA typical Java Developer job description usually involves two parts, on one side you have the classic and generic section where topics like designing and implementing Java programs, writing clean and maintainable code, and troubleshooting technical issues are mentioned, but then they go into more details and start mentioning topics like concurrency & multithreading, JVM optimization and design and implementation of scalable platforms.\n\nAfter that, they will go on to talk about databases such as Oracle, MySQL, or PostgreSQL, writing SQL queries, managing transactions, and ensuring data integrity. Which are key activities for any Java developer.\n\nWhen it comes to mentioning technologies, the list may vary depending on the industry, but they will likely include names such as Spring Boot, Maven, and JUnit, and typically IDEs such as IntelliJ or Eclipse will also be mentioned.\n\nDepending on their seniority, Java Developers may also interact with clients to understand business needs, propose architectures, and implement new features to improve user experience. For those scenarios, good soft skills are a must. Understanding how to talk to non-technical audiences and properly communicate with others are skills that will differentiate you from other developers.\n\nIn the end, the job (the job's description) can change based on the company, industry, and geography, but regardless of location, the career path offers strong growth opportunities, job stability, and the chance to work on challenging and rewarding projects.\n\n#### How is JavaScript different from Java?\n\nJavaScript is different from Java because JavaScript is a dynamic, interpreted language primarily used for web development, running directly in browsers or on servers, thanks to runtimes such as Node.js, Bun, or Deno.\n\nJava, in contrast, is a statically typed, compiled language that runs on the Java Virtual Machine (JVM) and is popular for building large-scale applications and Android software.\n\nDespite the similarity in their names, they're completely different. Their design, execution, and typical use cases differ significantly. For more details, see this [java vs javascript](https://roadmap.sh/java/vs-javascript) guide.\n\n#### How is a Java Developer different from a Python Developer?\n\nA Java developer is different from a Python developer mostly because of the primary focus of their programming languages and the slight (but significant) differences in their development lifecycle.\n\nFor the Java programmer, with Java being statically typed and compiled, their development workflow is not exactly the same as for the Python developer, whose language is dynamically typed and interpreted. This impacts performance, startup time, memory management, and how they structure code.\n\nIn terms of technological focus, Java developers typically build enterprise applications, web apps, and backend systems using Spring Boot, JPA, and RESTful APIs. They work on high-performance applications where JVM tuning, memory management, and concurrency are critical to ensure the scalability and availability of the platform.\n\nOn the other hand, Python developers tend to specialize in data science, machine learning, automation, and scripting, using frameworks like TensorFlow, Pandas, and SciKit. Mind you, Python devs can also do web development. However, in the enterprise scene, Java is one of the household names that almost no one dares to contradict.\n\nIn the end, both career paths offer a great chance at growth and stability, with Java being usually better for enterprise software, while Python excels in AI, automation, and rapid prototyping.\n\nMore on this topic here: [Java vs Python](https://roadmap.sh/java/vs-python).\n\n#### Is Java still relevant in modern software development?\n\nJava is highly relevant in modern software development, even after all these years, due to its versatility, performance, and incredible industry adoption. The language has evolved since it was first released 30 years ago, and the fact that it still remains relevant is solid proof of that process.\n\nNowadays, it's really difficult to find an industry where Java isn't a known and valid option (even if there are alternatives).\n\nMany large enterprises, startups, and tech giants continue to use Java for building web applications, desktop apps, and full cloud platforms. Java's ability to handle concurrency, optimize memory, and provide stable performance makes it ideal for high-demand applications.\n\nIn terms of flexibility and portability, the JVM (Java Virtual Machine) allows Java to run on multiple platforms, making it one of the best choices for cross-platform development in industries like financial services, e-commerce, big data processing, and enterprise applications.\n\nThis is why, even after 30 years, Java Developers continue to be quite popular. With ongoing improvements to the language, modern tools, and the growing focus on cloud computing and microservices, Java remains a top choice for software engineers looking for a long-term career in development.\n\n#### What are the typical salaries for Java Developers in different regions?\n\nThe typical salaries for Java developers will change from region to region, and even then, the seniority and responsibility of the role will also affect the final number.\n\nHowever, as a guide, we can look at some statistics from sites such as Glassdoor, which put the average annual Java developer salary in San Francisco at around $131,000. For a senior developer, the number goes, on average, up to $220,000.\n\nIn India, for example, the average we can glean from sites like Indeed is between ₹410,306 and ₹839,714 per year.\n\nAnd finally, in Europe, salaries for Java Developers vary by country. In Germany, for instance, the average annual salary is approximately €60,000, while in the United Kingdom, it ranges around £55,000.\n\nIt's important to note that these numbers are averages and can vary based on experience, industry, company size, specific job requirements, and your ability to negotiate the final salary. So, take them with a grain of salt and use them carefully.\n\n#### When is Java used vs C++?\n\nJava and C++ are both object-oriented programming languages, but they solve problems differently. C++ gives precise control over memory, hardware, and execution. Java, on the other hand, offers portability, automatic garbage collection, and a stable environment for teams that need predictable scaling. These two programming languages remain essential for modern software because they target different development needs. Check out our [Java vs. C++ guide](https://roadmap.sh/java/vs-cpp) for a full comparison between these two powerful languages.\n\n#### Is Kotlin better than Java?\n\nChoosing between Java and Kotlin isn’t about finding the “better” language. It’s about picking the one that fits your specific project needs. Both run on the Java Virtual Machine (JVM) and share a rich ecosystem, but they take different approaches to solving programming problems. Check out our [Java vs Kotlin comparison](https://roadmap.sh/java/vs-kotlin) to know all the differences between these powerful programming languages.",
+			"x": 1760,
+			"y": -460,
+			"height": 260
+		},
+		{
+			"id": "etapa-01",
+			"type": "text",
+			"text": "## 1. Learn the Basics",
+			"x": 0,
+			"y": 0,
+			"width": 300,
+			"height": 110,
+			"color": "6"
+		},
+		{
+			"id": "2TGq1y2QthnxxN-FfToSe",
+			"type": "file",
+			"file": "raw/roadmap-sh/java/learn-the-basics@2TGq1y2QthnxxN-FfToSe.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 520,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "OlbQNB6YXZjO1J7D0lZU1",
+			"type": "file",
+			"file": "raw/roadmap-sh/java/basic-syntax@OlbQNB6YXZjO1J7D0lZU1.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 0,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "QgWalJLIb6Fw0HhN1wb02",
+			"type": "file",
+			"file": "raw/roadmap-sh/java/lifecycle-of-a-program@QgWalJLIb6Fw0HhN1wb02.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 104,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "5g9mmi01WeZ4aDqNzwx_V",
+			"type": "file",
+			"file": "raw/roadmap-sh/java/data-types@5g9mmi01WeZ4aDqNzwx_V.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 208,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "VBNcAO0STaZJ1iV9A7utv",
+			"type": "file",
+			"file": "raw/roadmap-sh/java/variables-and-scopes@VBNcAO0STaZJ1iV9A7utv.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 312,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "yNDbk6r5wFqBi25xmIRF_",
+			"type": "file",
+			"file": "raw/roadmap-sh/java/type-casting@yNDbk6r5wFqBi25xmIRF_.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 416,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "aEaBobzFWv0mJHGAbgxKY",
+			"type": "file",
+			"file": "raw/roadmap-sh/java/strings-and-methods@aEaBobzFWv0mJHGAbgxKY.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 520,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "ziD_XwzJSFQP_3iLjq9pA",
+			"type": "file",
+			"file": "raw/roadmap-sh/java/math-operations@ziD_XwzJSFQP_3iLjq9pA.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 624,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "5khApwg1FZ-0qorsLyH-F",
+			"type": "file",
+			"file": "raw/roadmap-sh/java/arrays@5khApwg1FZ-0qorsLyH-F.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 728,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "sG_3ZQIE1-FQXQkk-OduQ",
+			"type": "file",
+			"file": "raw/roadmap-sh/java/conditionals@sG_3ZQIE1-FQXQkk-OduQ.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 832,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "JHUhVEjWFXTn6-wKcKevg",
+			"type": "file",
+			"file": "raw/roadmap-sh/java/loops@JHUhVEjWFXTn6-wKcKevg.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 936,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "DZ4BX4NYeCQbjGSj56lng",
+			"type": "file",
+			"file": "raw/roadmap-sh/java/basics-of-oop@DZ4BX4NYeCQbjGSj56lng.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 1040,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etapa-02",
+			"type": "text",
+			"text": "## 2. Object Oriented Programming",
+			"x": 0,
+			"y": 1360,
+			"width": 300,
+			"height": 110,
+			"color": "6"
+		},
+		{
+			"id": "etiqueta-013",
+			"type": "text",
+			"text": "**Object Oriented Programming**",
+			"x": 460,
+			"y": 2308,
+			"width": 260,
+			"height": 56
+		},
+		{
+			"id": "etiqueta-014",
+			"type": "text",
+			"text": "**Basics of OOP**",
+			"x": 810,
+			"y": 1684,
+			"width": 260,
+			"height": 56
+		},
+		{
+			"id": "LenPrQwxFsE1UVbXO_dE7",
+			"type": "file",
+			"file": "raw/roadmap-sh/java/classes-and-objects@LenPrQwxFsE1UVbXO_dE7.md",
+			"color": "#FFE599",
+			"x": 1160,
+			"y": 1360,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "xTwJYcA6ldgaw3yGmbDEd",
+			"type": "file",
+			"file": "raw/roadmap-sh/java/attributes-and-methods@xTwJYcA6ldgaw3yGmbDEd.md",
+			"color": "#FFE599",
+			"x": 1160,
+			"y": 1464,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "KYndNwfQcwRCf3zCXOwd_",
+			"type": "file",
+			"file": "raw/roadmap-sh/java/access-specifiers@KYndNwfQcwRCf3zCXOwd_.md",
+			"color": "#FFE599",
+			"x": 1160,
+			"y": 1568,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "ZcNxO6qIXIg7RaWYnZj2e",
+			"type": "file",
+			"file": "raw/roadmap-sh/java/static-keyword@ZcNxO6qIXIg7RaWYnZj2e.md",
+			"color": "#FFE599",
+			"x": 1160,
+			"y": 1672,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "Ajuc_rHObqMQBXLqRIuxh",
+			"type": "file",
+			"file": "raw/roadmap-sh/java/final-keyword@Ajuc_rHObqMQBXLqRIuxh.md",
+			"color": "#FFE599",
+			"x": 1160,
+			"y": 1776,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "zDBW20W2XMCtNTG3emJ_A",
+			"type": "file",
+			"file": "raw/roadmap-sh/java/nested-classes@zDBW20W2XMCtNTG3emJ_A.md",
+			"color": "#FFE599",
+			"x": 1160,
+			"y": 1880,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "60POZOjwHSdKYL6rfkyEy",
+			"type": "file",
+			"file": "raw/roadmap-sh/java/packages@60POZOjwHSdKYL6rfkyEy.md",
+			"color": "#FFE599",
+			"x": 1160,
+			"y": 1984,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etiqueta-023",
+			"type": "text",
+			"text": "**More about OOP**",
+			"x": 810,
+			"y": 2672,
+			"width": 260,
+			"height": 56
+		},
+		{
+			"id": "3qowgj1pas1X7oRric9eU",
+			"type": "file",
+			"file": "raw/roadmap-sh/java/object-lifecycle@3qowgj1pas1X7oRric9eU.md",
+			"color": "#FFE599",
+			"x": 1160,
+			"y": 2088,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "PXpPEmCEBUKRjwP3B5LzJ",
+			"type": "file",
+			"file": "raw/roadmap-sh/java/inheritance@PXpPEmCEBUKRjwP3B5LzJ.md",
+			"color": "#FFE599",
+			"x": 1160,
+			"y": 2192,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "qdA6bK9ZkP8p0_NH_wMuj",
+			"type": "file",
+			"file": "raw/roadmap-sh/java/abstraction@qdA6bK9ZkP8p0_NH_wMuj.md",
+			"color": "#FFE599",
+			"x": 1160,
+			"y": 2296,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "Ax2ouIZgN1DpPzKDy4fwp",
+			"type": "file",
+			"file": "raw/roadmap-sh/java/method-chaining@Ax2ouIZgN1DpPzKDy4fwp.md",
+			"color": "#FFE599",
+			"x": 1160,
+			"y": 2400,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "iH9wSsOK4a77pS7U0Yu5z",
+			"type": "file",
+			"file": "raw/roadmap-sh/java/encapsulation@iH9wSsOK4a77pS7U0Yu5z.md",
+			"color": "#FFE599",
+			"x": 1160,
+			"y": 2504,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "6wTRN2PYC6zM_Txkekx53",
+			"type": "file",
+			"file": "raw/roadmap-sh/java/interfaces@6wTRN2PYC6zM_Txkekx53.md",
+			"color": "#FFE599",
+			"x": 1160,
+			"y": 2608,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "ey1f8IsdAlDv1O3E_tNog",
+			"type": "file",
+			"file": "raw/roadmap-sh/java/enums@ey1f8IsdAlDv1O3E_tNog.md",
+			"color": "#FFE599",
+			"x": 1160,
+			"y": 2712,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "VqLV7kolfRFnvOuJAvzlg",
+			"type": "file",
+			"file": "raw/roadmap-sh/java/record@VqLV7kolfRFnvOuJAvzlg.md",
+			"color": "#FFE599",
+			"x": 1160,
+			"y": 2816,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "y-i56f1P_mMdvyBr7J4XE",
+			"type": "file",
+			"file": "raw/roadmap-sh/java/method-overloading--overriding@y-i56f1P_mMdvyBr7J4XE.md",
+			"color": "#FFE599",
+			"x": 1160,
+			"y": 2920,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "dg_UpaO8TzIN7w_QZ1n-6",
+			"type": "file",
+			"file": "raw/roadmap-sh/java/initializer-block@dg_UpaO8TzIN7w_QZ1n-6.md",
+			"color": "#FFE599",
+			"x": 1160,
+			"y": 3024,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "Kjdj862xnz8fqDYE3HKhC",
+			"type": "file",
+			"file": "raw/roadmap-sh/java/static-vs-dynamic-binding@Kjdj862xnz8fqDYE3HKhC.md",
+			"color": "#FFE599",
+			"x": 1160,
+			"y": 3128,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "3r0Er9XZHovIZz3gNyj4A",
+			"type": "file",
+			"file": "raw/roadmap-sh/java/pass-by-value--pass-by-reference@3r0Er9XZHovIZz3gNyj4A.md",
+			"color": "#FFE599",
+			"x": 1160,
+			"y": 3232,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etapa-03",
+			"type": "text",
+			"text": "## 3. Exceptions, Lambdas, Annotations, Modules and Optionals",
+			"x": 0,
+			"y": 3552,
+			"width": 300,
+			"height": 110,
+			"color": "6"
+		},
+		{
+			"id": "g9P3548F38tYGjevBc42w",
+			"type": "file",
+			"file": "raw/roadmap-sh/java/exception-handling@g9P3548F38tYGjevBc42w.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 3552,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "00_q6I95eO-PUUrKpPFY8",
+			"type": "file",
+			"file": "raw/roadmap-sh/java/lambda-expressions@00_q6I95eO-PUUrKpPFY8.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 3680,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "c--y6GcKj9am0CBdu_Hnt",
+			"type": "file",
+			"file": "raw/roadmap-sh/java/annotations@c--y6GcKj9am0CBdu_Hnt.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 3808,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "kdxy8Zssnc5lJjdmjUyMc",
+			"type": "file",
+			"file": "raw/roadmap-sh/java/modules@kdxy8Zssnc5lJjdmjUyMc.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 3936,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "l9fxK8K9fcUqR7hs5TkWU",
+			"type": "file",
+			"file": "raw/roadmap-sh/java/optionals@l9fxK8K9fcUqR7hs5TkWU.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 4064,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etapa-04",
+			"type": "text",
+			"text": "## 4. Collections",
+			"x": 0,
+			"y": 4384,
+			"width": 300,
+			"height": 110,
+			"color": "6"
+		},
+		{
+			"id": "etiqueta-043",
+			"type": "text",
+			"text": "**Collections**",
+			"x": 460,
+			"y": 4760,
+			"width": 260,
+			"height": 56
+		},
+		{
+			"id": "a-EQiBUlSgdZba1mW36op",
+			"type": "file",
+			"file": "raw/roadmap-sh/java/array-vs-arraylist@a-EQiBUlSgdZba1mW36op.md",
+			"color": "#FFE599",
+			"x": 810,
+			"y": 4384,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "XjkNd5WJ9yxW48dwHQNkZ",
+			"type": "file",
+			"file": "raw/roadmap-sh/java/set@XjkNd5WJ9yxW48dwHQNkZ.md",
+			"color": "#FFE599",
+			"x": 810,
+			"y": 4488,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "eKtdDtiJygKQ4PuEylFQY",
+			"type": "file",
+			"file": "raw/roadmap-sh/java/map@eKtdDtiJygKQ4PuEylFQY.md",
+			"color": "#FFE599",
+			"x": 810,
+			"y": 4592,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "ThoWhXb4vUvNfE70_wMfa",
+			"type": "file",
+			"file": "raw/roadmap-sh/java/queue@ThoWhXb4vUvNfE70_wMfa.md",
+			"color": "#FFE599",
+			"x": 810,
+			"y": 4696,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "DWO2-EPIUeKK5aQGiTuKc",
+			"type": "file",
+			"file": "raw/roadmap-sh/java/dequeue@DWO2-EPIUeKK5aQGiTuKc.md",
+			"color": "#FFE599",
+			"x": 810,
+			"y": 4800,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "DzfE_9WLAp-BrG3C1-MwU",
+			"type": "file",
+			"file": "raw/roadmap-sh/java/stack@DzfE_9WLAp-BrG3C1-MwU.md",
+			"color": "#FFE599",
+			"x": 810,
+			"y": 4904,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "-17LFO72I8RKjJRMXct9k",
+			"type": "file",
+			"file": "raw/roadmap-sh/java/iterator@-17LFO72I8RKjJRMXct9k.md",
+			"color": "#FFE599",
+			"x": 810,
+			"y": 5008,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "eL4pc6SaNiKP48PzN7mNe",
+			"type": "file",
+			"file": "raw/roadmap-sh/java/generic-collections@eL4pc6SaNiKP48PzN7mNe.md",
+			"color": "#FFE599",
+			"x": 810,
+			"y": 5112,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etapa-05",
+			"type": "text",
+			"text": "## 5. Concurrency",
+			"x": 0,
+			"y": 5432,
+			"width": 300,
+			"height": 110,
+			"color": "6"
+		},
+		{
+			"id": "shqS9-hg__mkOtnnl_I4l",
+			"type": "file",
+			"file": "raw/roadmap-sh/java/concurrency@shqS9-hg__mkOtnnl_I4l.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 5588,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "u_YysD7Bpnq-xkFX5yJGz",
+			"type": "file",
+			"file": "raw/roadmap-sh/java/threads@u_YysD7Bpnq-xkFX5yJGz.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 5432,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "vJSq1GJLIMQ6IIB8CMK8g",
+			"type": "file",
+			"file": "raw/roadmap-sh/java/virtual-threads@vJSq1GJLIMQ6IIB8CMK8g.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 5536,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "U4Wx3MH3LgJLa0n9Ne0Br",
+			"type": "file",
+			"file": "raw/roadmap-sh/java/volatile-keyword@U4Wx3MH3LgJLa0n9Ne0Br.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 5640,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "wEc7pSVU5G2c6Zqmtb_1k",
+			"type": "file",
+			"file": "raw/roadmap-sh/java/java-memory-model@wEc7pSVU5G2c6Zqmtb_1k.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 5744,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etapa-06",
+			"type": "text",
+			"text": "## 6. Cryptography, Date and Time, Networking and Regular Expressions",
+			"x": 0,
+			"y": 6064,
+			"width": 300,
+			"height": 110,
+			"color": "6"
+		},
+		{
+			"id": "_wV2VQq6MIY1rVHjK8pfu",
+			"type": "file",
+			"file": "raw/roadmap-sh/java/cryptography@_wV2VQq6MIY1rVHjK8pfu.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 6064,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "9h20XVRli7TDq0QIJwX2U",
+			"type": "file",
+			"file": "raw/roadmap-sh/java/date-and-time@9h20XVRli7TDq0QIJwX2U.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 6192,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "JeMG0gU8IVRBZgczjXmPi",
+			"type": "file",
+			"file": "raw/roadmap-sh/java/networking@JeMG0gU8IVRBZgczjXmPi.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 6320,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "C7rB3jkshHFN7TkHRJPlz",
+			"type": "file",
+			"file": "raw/roadmap-sh/java/regular-expressions@C7rB3jkshHFN7TkHRJPlz.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 6448,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etapa-07",
+			"type": "text",
+			"text": "## 7. Dependency Injection, I/O and File Operations",
+			"x": 0,
+			"y": 6768,
+			"width": 300,
+			"height": 110,
+			"color": "6"
+		},
+		{
+			"id": "zItXmuluDtl6HkTYQ7qMh",
+			"type": "file",
+			"file": "raw/roadmap-sh/java/dependency-injection@zItXmuluDtl6HkTYQ7qMh.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 6768,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "M0ybgK1JCycXhZ1dEpCFo",
+			"type": "file",
+			"file": "raw/roadmap-sh/java/io-operations@M0ybgK1JCycXhZ1dEpCFo.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 6896,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "NowpzyPVFcX082j5YS5i8",
+			"type": "file",
+			"file": "raw/roadmap-sh/java/file-operations@NowpzyPVFcX082j5YS5i8.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 7024,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etapa-08",
+			"type": "text",
+			"text": "## 8. Functional Programming",
+			"x": 0,
+			"y": 7344,
+			"width": 300,
+			"height": 110,
+			"color": "6"
+		},
+		{
+			"id": "etiqueta-065",
+			"type": "text",
+			"text": "**Functional Programming**",
+			"x": 460,
+			"y": 7512,
+			"width": 260,
+			"height": 56
+		},
+		{
+			"id": "dz6bCmB4dgA7VVZ448cN6",
+			"type": "file",
+			"file": "raw/roadmap-sh/java/high-order-functions@dz6bCmB4dgA7VVZ448cN6.md",
+			"color": "#FFE599",
+			"x": 810,
+			"y": 7344,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "SityDdjhhNZ9CO3Tg0VI9",
+			"type": "file",
+			"file": "raw/roadmap-sh/java/functional-interfaces@SityDdjhhNZ9CO3Tg0VI9.md",
+			"color": "#FFE599",
+			"x": 810,
+			"y": 7448,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "1Mk_zXxCCcUoX-gFxtlnf",
+			"type": "file",
+			"file": "raw/roadmap-sh/java/functional-composition@1Mk_zXxCCcUoX-gFxtlnf.md",
+			"color": "#FFE599",
+			"x": 810,
+			"y": 7552,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "WHxAwfdKHQSOg0TLX05EG",
+			"type": "file",
+			"file": "raw/roadmap-sh/java/stream-api@WHxAwfdKHQSOg0TLX05EG.md",
+			"color": "#FFE599",
+			"x": 810,
+			"y": 7656,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etapa-09",
+			"type": "text",
+			"text": "## 9. Build Tools",
+			"x": 0,
+			"y": 7976,
+			"width": 300,
+			"height": 110,
+			"color": "6"
+		},
+		{
+			"id": "81N1cZLue_Ii0uD5CV6kZ",
+			"type": "file",
+			"file": "raw/roadmap-sh/java/build-tools@81N1cZLue_Ii0uD5CV6kZ.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 8080,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "VdL_fAHxmRbuF0J627beA",
+			"type": "file",
+			"file": "raw/roadmap-sh/java/maven@VdL_fAHxmRbuF0J627beA.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 7976,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "rmDIm5dqtdlNfPhvpqS7-",
+			"type": "file",
+			"file": "raw/roadmap-sh/java/gradle@rmDIm5dqtdlNfPhvpqS7-.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 8080,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "6FMj9tMAQPii_1kLtHJLk",
+			"type": "file",
+			"file": "raw/roadmap-sh/java/bazel@6FMj9tMAQPii_1kLtHJLk.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 8184,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etapa-10",
+			"type": "text",
+			"text": "## 10. Web Frameworks",
+			"x": 0,
+			"y": 8504,
+			"width": 300,
+			"height": 110,
+			"color": "6"
+		},
+		{
+			"id": "_W84u4UXMSY0zvy6RJvFi",
+			"type": "file",
+			"file": "raw/roadmap-sh/java/web-frameworks@_W84u4UXMSY0zvy6RJvFi.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 8660,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "xoryfi4SpJlkz-PV05ql6",
+			"type": "file",
+			"file": "raw/roadmap-sh/java/spring-spring-boot@xoryfi4SpJlkz-PV05ql6.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 8504,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etiqueta-075",
+			"type": "text",
+			"text": "**Spring Boot is recommended**",
+			"x": 1280,
+			"y": 8504,
+			"width": 260,
+			"height": 56
+		},
+		{
+			"id": "w-kcKPh8U0P_jtT90_1Xy",
+			"type": "file",
+			"file": "raw/roadmap-sh/java/quarkus@w-kcKPh8U0P_jtT90_1Xy.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 8608,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "OrkJa48HIDmrLOgCBpimA",
+			"type": "file",
+			"file": "raw/roadmap-sh/java/javalin@OrkJa48HIDmrLOgCBpimA.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 8712,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "kN-mXxqUPNJNsJGQ0U_7J",
+			"type": "file",
+			"file": "raw/roadmap-sh/java/play-framework@kN-mXxqUPNJNsJGQ0U_7J.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 8816,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etapa-11",
+			"type": "text",
+			"text": "## 11. Database Access",
+			"x": 0,
+			"y": 9136,
+			"width": 300,
+			"height": 110,
+			"color": "6"
+		},
+		{
+			"id": "fV-gW51jhna2__Ln2HIIh",
+			"type": "file",
+			"file": "raw/roadmap-sh/java/database-access@fV-gW51jhna2__Ln2HIIh.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 9292,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "9UbRG752qxJdUwmqEAjN3",
+			"type": "file",
+			"file": "raw/roadmap-sh/java/jdbc@9UbRG752qxJdUwmqEAjN3.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 9136,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "X2rJ3BY1ytFKsbJqJETFu",
+			"type": "file",
+			"file": "raw/roadmap-sh/java/ebean@X2rJ3BY1ytFKsbJqJETFu.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 9240,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "UEiDzzodyEu5O1xFAFDly",
+			"type": "file",
+			"file": "raw/roadmap-sh/java/hibernate@UEiDzzodyEu5O1xFAFDly.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 9344,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "WzWOxBUKKg6LeuBmVesc2",
+			"type": "file",
+			"file": "raw/roadmap-sh/java/spring-data-jpa@WzWOxBUKKg6LeuBmVesc2.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 9448,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etapa-12",
+			"type": "text",
+			"text": "## 12. Logging Frameworks and Documentation",
+			"x": 0,
+			"y": 9768,
+			"width": 300,
+			"height": 110,
+			"color": "6"
+		},
+		{
+			"id": "d9F5Wt8onY125DLuzNULg",
+			"type": "file",
+			"file": "raw/roadmap-sh/java/logging-frameworks@d9F5Wt8onY125DLuzNULg.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 9924,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "okC1uMdyfIJAhX_R9Npsw",
+			"type": "file",
+			"file": "raw/roadmap-sh/java/logback@okC1uMdyfIJAhX_R9Npsw.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 9768,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "sFaNj_1MviaTc6UIfjXl6",
+			"type": "file",
+			"file": "raw/roadmap-sh/java/log4j2@sFaNj_1MviaTc6UIfjXl6.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 9872,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "LGlZHKqyQ-aWtHnhklhgn",
+			"type": "file",
+			"file": "raw/roadmap-sh/java/slf4j@LGlZHKqyQ-aWtHnhklhgn.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 9976,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "Fn7aAaGbwYsAp4xLuuFud",
+			"type": "file",
+			"file": "raw/roadmap-sh/java/tinylog@Fn7aAaGbwYsAp4xLuuFud.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 10080,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "vRZAtylN3zfHIv3SidYkA",
+			"type": "file",
+			"file": "raw/roadmap-sh/java/documentation@vRZAtylN3zfHIv3SidYkA.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 10208,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "d3Tsc7KPhtjS0eC4Zbq8B",
+			"type": "file",
+			"file": "raw/roadmap-sh/java/javadoc@d3Tsc7KPhtjS0eC4Zbq8B.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 10208,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etapa-13",
+			"type": "text",
+			"text": "## 13. Testing",
+			"x": 0,
+			"y": 10528,
+			"width": 300,
+			"height": 110,
+			"color": "6"
+		},
+		{
+			"id": "LgpsnXV0CTvTspjnsd0Rd",
+			"type": "file",
+			"file": "raw/roadmap-sh/java/testing@LgpsnXV0CTvTspjnsd0Rd.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 10788,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etiqueta-094",
+			"type": "text",
+			"text": "**Unit Testing**",
+			"x": 870,
+			"y": 10592,
+			"width": 260,
+			"height": 56
+		},
+		{
+			"id": "hY1-sEpTmpaj1PregdkFf",
+			"type": "file",
+			"file": "raw/roadmap-sh/java/junit@hY1-sEpTmpaj1PregdkFf.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 10528,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "XU2C8bF9ICej8LS7ZGTTv",
+			"type": "file",
+			"file": "raw/roadmap-sh/java/testng@XU2C8bF9ICej8LS7ZGTTv.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 10632,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etiqueta-098",
+			"type": "text",
+			"text": "**Integration Testing**",
+			"x": 870,
+			"y": 10800,
+			"width": 260,
+			"height": 56
+		},
+		{
+			"id": "gB4XUR9nCdF1-dOEwGcHi",
+			"type": "file",
+			"file": "raw/roadmap-sh/java/rest-assured@gB4XUR9nCdF1-dOEwGcHi.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 10736,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "U2BqOY49HaII6mKQB3SVt",
+			"type": "file",
+			"file": "raw/roadmap-sh/java/jmeter@U2BqOY49HaII6mKQB3SVt.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 10840,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etiqueta-102",
+			"type": "text",
+			"text": "**Behavior Testing**",
+			"x": 870,
+			"y": 10956,
+			"width": 260,
+			"height": 56
+		},
+		{
+			"id": "UFDy19TNkykRsKv4vRsVJ",
+			"type": "file",
+			"file": "raw/roadmap-sh/java/cucumber-jvm@UFDy19TNkykRsKv4vRsVJ.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 10944,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "mLM1HJf6_pxrUDOmb45ew",
+			"type": "file",
+			"file": "raw/roadmap-sh/java/mocking--mockito@mLM1HJf6_pxrUDOmb45ew.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 11048,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "siguientes",
+			"type": "text",
+			"x": 0,
+			"y": 11368,
+			"width": 420,
+			"height": 200,
+			"color": "#4136D6",
+			"text": "**Visit Backend path and see what you missed**\n\n- [Backend Roadmap](https://roadmap.sh/backend)"
+		}
+	],
+	"edges": [
+		{
+			"id": "e-titulo-procedencia",
+			"fromNode": "titulo",
+			"fromSide": "right",
+			"toNode": "procedencia",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-procedencia-leyenda",
+			"fromNode": "procedencia",
+			"fromSide": "right",
+			"toNode": "leyenda",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-leyenda-backend",
+			"fromNode": "leyenda",
+			"fromSide": "right",
+			"toNode": "backend",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-backend-faq",
+			"fromNode": "backend",
+			"fromSide": "right",
+			"toNode": "faq",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-001",
+			"fromNode": "2TGq1y2QthnxxN-FfToSe",
+			"fromSide": "right",
+			"toNode": "OlbQNB6YXZjO1J7D0lZU1",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-002",
+			"fromNode": "2TGq1y2QthnxxN-FfToSe",
+			"fromSide": "right",
+			"toNode": "QgWalJLIb6Fw0HhN1wb02",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-003",
+			"fromNode": "2TGq1y2QthnxxN-FfToSe",
+			"fromSide": "right",
+			"toNode": "5g9mmi01WeZ4aDqNzwx_V",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-004",
+			"fromNode": "2TGq1y2QthnxxN-FfToSe",
+			"fromSide": "right",
+			"toNode": "VBNcAO0STaZJ1iV9A7utv",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-005",
+			"fromNode": "2TGq1y2QthnxxN-FfToSe",
+			"fromSide": "right",
+			"toNode": "yNDbk6r5wFqBi25xmIRF_",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-006",
+			"fromNode": "2TGq1y2QthnxxN-FfToSe",
+			"fromSide": "right",
+			"toNode": "aEaBobzFWv0mJHGAbgxKY",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-007",
+			"fromNode": "2TGq1y2QthnxxN-FfToSe",
+			"fromSide": "right",
+			"toNode": "ziD_XwzJSFQP_3iLjq9pA",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-008",
+			"fromNode": "2TGq1y2QthnxxN-FfToSe",
+			"fromSide": "right",
+			"toNode": "5khApwg1FZ-0qorsLyH-F",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-009",
+			"fromNode": "2TGq1y2QthnxxN-FfToSe",
+			"fromSide": "right",
+			"toNode": "sG_3ZQIE1-FQXQkk-OduQ",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-010",
+			"fromNode": "2TGq1y2QthnxxN-FfToSe",
+			"fromSide": "right",
+			"toNode": "JHUhVEjWFXTn6-wKcKevg",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-011",
+			"fromNode": "2TGq1y2QthnxxN-FfToSe",
+			"fromSide": "right",
+			"toNode": "DZ4BX4NYeCQbjGSj56lng",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-012",
+			"fromNode": "etapa-01",
+			"fromSide": "right",
+			"toNode": "2TGq1y2QthnxxN-FfToSe",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "ruta-01",
+			"fromNode": "titulo",
+			"fromSide": "bottom",
+			"toNode": "etapa-01",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "e-015",
+			"fromNode": "etiqueta-014",
+			"fromSide": "right",
+			"toNode": "LenPrQwxFsE1UVbXO_dE7",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-016",
+			"fromNode": "etiqueta-014",
+			"fromSide": "right",
+			"toNode": "xTwJYcA6ldgaw3yGmbDEd",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-017",
+			"fromNode": "etiqueta-014",
+			"fromSide": "right",
+			"toNode": "KYndNwfQcwRCf3zCXOwd_",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-018",
+			"fromNode": "etiqueta-014",
+			"fromSide": "right",
+			"toNode": "ZcNxO6qIXIg7RaWYnZj2e",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-019",
+			"fromNode": "etiqueta-014",
+			"fromSide": "right",
+			"toNode": "Ajuc_rHObqMQBXLqRIuxh",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-020",
+			"fromNode": "etiqueta-014",
+			"fromSide": "right",
+			"toNode": "zDBW20W2XMCtNTG3emJ_A",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-021",
+			"fromNode": "etiqueta-014",
+			"fromSide": "right",
+			"toNode": "60POZOjwHSdKYL6rfkyEy",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-022",
+			"fromNode": "etiqueta-013",
+			"fromSide": "right",
+			"toNode": "etiqueta-014",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-024",
+			"fromNode": "etiqueta-023",
+			"fromSide": "right",
+			"toNode": "3qowgj1pas1X7oRric9eU",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-025",
+			"fromNode": "etiqueta-023",
+			"fromSide": "right",
+			"toNode": "PXpPEmCEBUKRjwP3B5LzJ",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-026",
+			"fromNode": "etiqueta-023",
+			"fromSide": "right",
+			"toNode": "qdA6bK9ZkP8p0_NH_wMuj",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-027",
+			"fromNode": "etiqueta-023",
+			"fromSide": "right",
+			"toNode": "Ax2ouIZgN1DpPzKDy4fwp",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-028",
+			"fromNode": "etiqueta-023",
+			"fromSide": "right",
+			"toNode": "iH9wSsOK4a77pS7U0Yu5z",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-029",
+			"fromNode": "etiqueta-023",
+			"fromSide": "right",
+			"toNode": "6wTRN2PYC6zM_Txkekx53",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-030",
+			"fromNode": "etiqueta-023",
+			"fromSide": "right",
+			"toNode": "ey1f8IsdAlDv1O3E_tNog",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-031",
+			"fromNode": "etiqueta-023",
+			"fromSide": "right",
+			"toNode": "VqLV7kolfRFnvOuJAvzlg",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-032",
+			"fromNode": "etiqueta-023",
+			"fromSide": "right",
+			"toNode": "y-i56f1P_mMdvyBr7J4XE",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-033",
+			"fromNode": "etiqueta-023",
+			"fromSide": "right",
+			"toNode": "dg_UpaO8TzIN7w_QZ1n-6",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-034",
+			"fromNode": "etiqueta-023",
+			"fromSide": "right",
+			"toNode": "Kjdj862xnz8fqDYE3HKhC",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-035",
+			"fromNode": "etiqueta-023",
+			"fromSide": "right",
+			"toNode": "3r0Er9XZHovIZz3gNyj4A",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-036",
+			"fromNode": "etiqueta-013",
+			"fromSide": "right",
+			"toNode": "etiqueta-023",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-037",
+			"fromNode": "etapa-02",
+			"fromSide": "right",
+			"toNode": "etiqueta-013",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "ruta-02",
+			"fromNode": "etapa-01",
+			"fromSide": "bottom",
+			"toNode": "etapa-02",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "e-038",
+			"fromNode": "etapa-03",
+			"fromSide": "right",
+			"toNode": "g9P3548F38tYGjevBc42w",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-039",
+			"fromNode": "etapa-03",
+			"fromSide": "right",
+			"toNode": "00_q6I95eO-PUUrKpPFY8",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-040",
+			"fromNode": "etapa-03",
+			"fromSide": "right",
+			"toNode": "c--y6GcKj9am0CBdu_Hnt",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-041",
+			"fromNode": "etapa-03",
+			"fromSide": "right",
+			"toNode": "kdxy8Zssnc5lJjdmjUyMc",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-042",
+			"fromNode": "etapa-03",
+			"fromSide": "right",
+			"toNode": "l9fxK8K9fcUqR7hs5TkWU",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "ruta-03",
+			"fromNode": "etapa-02",
+			"fromSide": "bottom",
+			"toNode": "etapa-03",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "e-044",
+			"fromNode": "etiqueta-043",
+			"fromSide": "right",
+			"toNode": "a-EQiBUlSgdZba1mW36op",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-045",
+			"fromNode": "etiqueta-043",
+			"fromSide": "right",
+			"toNode": "XjkNd5WJ9yxW48dwHQNkZ",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-046",
+			"fromNode": "etiqueta-043",
+			"fromSide": "right",
+			"toNode": "eKtdDtiJygKQ4PuEylFQY",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-047",
+			"fromNode": "etiqueta-043",
+			"fromSide": "right",
+			"toNode": "ThoWhXb4vUvNfE70_wMfa",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-048",
+			"fromNode": "etiqueta-043",
+			"fromSide": "right",
+			"toNode": "DWO2-EPIUeKK5aQGiTuKc",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-049",
+			"fromNode": "etiqueta-043",
+			"fromSide": "right",
+			"toNode": "DzfE_9WLAp-BrG3C1-MwU",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-050",
+			"fromNode": "etiqueta-043",
+			"fromSide": "right",
+			"toNode": "-17LFO72I8RKjJRMXct9k",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-051",
+			"fromNode": "etiqueta-043",
+			"fromSide": "right",
+			"toNode": "eL4pc6SaNiKP48PzN7mNe",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-052",
+			"fromNode": "etapa-04",
+			"fromSide": "right",
+			"toNode": "etiqueta-043",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "ruta-04",
+			"fromNode": "etapa-03",
+			"fromSide": "bottom",
+			"toNode": "etapa-04",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "e-053",
+			"fromNode": "shqS9-hg__mkOtnnl_I4l",
+			"fromSide": "right",
+			"toNode": "u_YysD7Bpnq-xkFX5yJGz",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-054",
+			"fromNode": "shqS9-hg__mkOtnnl_I4l",
+			"fromSide": "right",
+			"toNode": "vJSq1GJLIMQ6IIB8CMK8g",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-055",
+			"fromNode": "shqS9-hg__mkOtnnl_I4l",
+			"fromSide": "right",
+			"toNode": "U4Wx3MH3LgJLa0n9Ne0Br",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-056",
+			"fromNode": "shqS9-hg__mkOtnnl_I4l",
+			"fromSide": "right",
+			"toNode": "wEc7pSVU5G2c6Zqmtb_1k",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-057",
+			"fromNode": "etapa-05",
+			"fromSide": "right",
+			"toNode": "shqS9-hg__mkOtnnl_I4l",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "ruta-05",
+			"fromNode": "etapa-04",
+			"fromSide": "bottom",
+			"toNode": "etapa-05",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "e-058",
+			"fromNode": "etapa-06",
+			"fromSide": "right",
+			"toNode": "_wV2VQq6MIY1rVHjK8pfu",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-059",
+			"fromNode": "etapa-06",
+			"fromSide": "right",
+			"toNode": "9h20XVRli7TDq0QIJwX2U",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-060",
+			"fromNode": "etapa-06",
+			"fromSide": "right",
+			"toNode": "JeMG0gU8IVRBZgczjXmPi",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-061",
+			"fromNode": "etapa-06",
+			"fromSide": "right",
+			"toNode": "C7rB3jkshHFN7TkHRJPlz",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "ruta-06",
+			"fromNode": "etapa-05",
+			"fromSide": "bottom",
+			"toNode": "etapa-06",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "e-062",
+			"fromNode": "etapa-07",
+			"fromSide": "right",
+			"toNode": "zItXmuluDtl6HkTYQ7qMh",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-063",
+			"fromNode": "etapa-07",
+			"fromSide": "right",
+			"toNode": "M0ybgK1JCycXhZ1dEpCFo",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-064",
+			"fromNode": "etapa-07",
+			"fromSide": "right",
+			"toNode": "NowpzyPVFcX082j5YS5i8",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "ruta-07",
+			"fromNode": "etapa-06",
+			"fromSide": "bottom",
+			"toNode": "etapa-07",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "e-066",
+			"fromNode": "etiqueta-065",
+			"fromSide": "right",
+			"toNode": "dz6bCmB4dgA7VVZ448cN6",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-067",
+			"fromNode": "etiqueta-065",
+			"fromSide": "right",
+			"toNode": "SityDdjhhNZ9CO3Tg0VI9",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-068",
+			"fromNode": "etiqueta-065",
+			"fromSide": "right",
+			"toNode": "1Mk_zXxCCcUoX-gFxtlnf",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-069",
+			"fromNode": "etiqueta-065",
+			"fromSide": "right",
+			"toNode": "WHxAwfdKHQSOg0TLX05EG",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-070",
+			"fromNode": "etapa-08",
+			"fromSide": "right",
+			"toNode": "etiqueta-065",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "ruta-08",
+			"fromNode": "etapa-07",
+			"fromSide": "bottom",
+			"toNode": "etapa-08",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "e-071",
+			"fromNode": "81N1cZLue_Ii0uD5CV6kZ",
+			"fromSide": "right",
+			"toNode": "VdL_fAHxmRbuF0J627beA",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-072",
+			"fromNode": "81N1cZLue_Ii0uD5CV6kZ",
+			"fromSide": "right",
+			"toNode": "rmDIm5dqtdlNfPhvpqS7-",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-073",
+			"fromNode": "81N1cZLue_Ii0uD5CV6kZ",
+			"fromSide": "right",
+			"toNode": "6FMj9tMAQPii_1kLtHJLk",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-074",
+			"fromNode": "etapa-09",
+			"fromSide": "right",
+			"toNode": "81N1cZLue_Ii0uD5CV6kZ",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "ruta-09",
+			"fromNode": "etapa-08",
+			"fromSide": "bottom",
+			"toNode": "etapa-09",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "e-076",
+			"fromNode": "xoryfi4SpJlkz-PV05ql6",
+			"fromSide": "right",
+			"toNode": "etiqueta-075",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-077",
+			"fromNode": "_W84u4UXMSY0zvy6RJvFi",
+			"fromSide": "right",
+			"toNode": "xoryfi4SpJlkz-PV05ql6",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-078",
+			"fromNode": "_W84u4UXMSY0zvy6RJvFi",
+			"fromSide": "right",
+			"toNode": "w-kcKPh8U0P_jtT90_1Xy",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-079",
+			"fromNode": "_W84u4UXMSY0zvy6RJvFi",
+			"fromSide": "right",
+			"toNode": "OrkJa48HIDmrLOgCBpimA",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-080",
+			"fromNode": "_W84u4UXMSY0zvy6RJvFi",
+			"fromSide": "right",
+			"toNode": "kN-mXxqUPNJNsJGQ0U_7J",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-081",
+			"fromNode": "etapa-10",
+			"fromSide": "right",
+			"toNode": "_W84u4UXMSY0zvy6RJvFi",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "ruta-10",
+			"fromNode": "etapa-09",
+			"fromSide": "bottom",
+			"toNode": "etapa-10",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "e-082",
+			"fromNode": "fV-gW51jhna2__Ln2HIIh",
+			"fromSide": "right",
+			"toNode": "9UbRG752qxJdUwmqEAjN3",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-083",
+			"fromNode": "fV-gW51jhna2__Ln2HIIh",
+			"fromSide": "right",
+			"toNode": "X2rJ3BY1ytFKsbJqJETFu",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-084",
+			"fromNode": "fV-gW51jhna2__Ln2HIIh",
+			"fromSide": "right",
+			"toNode": "UEiDzzodyEu5O1xFAFDly",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-085",
+			"fromNode": "fV-gW51jhna2__Ln2HIIh",
+			"fromSide": "right",
+			"toNode": "WzWOxBUKKg6LeuBmVesc2",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-086",
+			"fromNode": "etapa-11",
+			"fromSide": "right",
+			"toNode": "fV-gW51jhna2__Ln2HIIh",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "ruta-11",
+			"fromNode": "etapa-10",
+			"fromSide": "bottom",
+			"toNode": "etapa-11",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "e-087",
+			"fromNode": "d9F5Wt8onY125DLuzNULg",
+			"fromSide": "right",
+			"toNode": "okC1uMdyfIJAhX_R9Npsw",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-088",
+			"fromNode": "d9F5Wt8onY125DLuzNULg",
+			"fromSide": "right",
+			"toNode": "sFaNj_1MviaTc6UIfjXl6",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-089",
+			"fromNode": "d9F5Wt8onY125DLuzNULg",
+			"fromSide": "right",
+			"toNode": "LGlZHKqyQ-aWtHnhklhgn",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-090",
+			"fromNode": "d9F5Wt8onY125DLuzNULg",
+			"fromSide": "right",
+			"toNode": "Fn7aAaGbwYsAp4xLuuFud",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-091",
+			"fromNode": "etapa-12",
+			"fromSide": "right",
+			"toNode": "d9F5Wt8onY125DLuzNULg",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-092",
+			"fromNode": "vRZAtylN3zfHIv3SidYkA",
+			"fromSide": "right",
+			"toNode": "d3Tsc7KPhtjS0eC4Zbq8B",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-093",
+			"fromNode": "etapa-12",
+			"fromSide": "right",
+			"toNode": "vRZAtylN3zfHIv3SidYkA",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "ruta-12",
+			"fromNode": "etapa-11",
+			"fromSide": "bottom",
+			"toNode": "etapa-12",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "e-095",
+			"fromNode": "etiqueta-094",
+			"fromSide": "right",
+			"toNode": "hY1-sEpTmpaj1PregdkFf",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-096",
+			"fromNode": "etiqueta-094",
+			"fromSide": "right",
+			"toNode": "XU2C8bF9ICej8LS7ZGTTv",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-097",
+			"fromNode": "LgpsnXV0CTvTspjnsd0Rd",
+			"fromSide": "right",
+			"toNode": "etiqueta-094",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-099",
+			"fromNode": "etiqueta-098",
+			"fromSide": "right",
+			"toNode": "gB4XUR9nCdF1-dOEwGcHi",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-100",
+			"fromNode": "etiqueta-098",
+			"fromSide": "right",
+			"toNode": "U2BqOY49HaII6mKQB3SVt",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-101",
+			"fromNode": "LgpsnXV0CTvTspjnsd0Rd",
+			"fromSide": "right",
+			"toNode": "etiqueta-098",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-103",
+			"fromNode": "etiqueta-102",
+			"fromSide": "right",
+			"toNode": "UFDy19TNkykRsKv4vRsVJ",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-104",
+			"fromNode": "LgpsnXV0CTvTspjnsd0Rd",
+			"fromSide": "right",
+			"toNode": "etiqueta-102",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-105",
+			"fromNode": "LgpsnXV0CTvTspjnsd0Rd",
+			"fromSide": "right",
+			"toNode": "mLM1HJf6_pxrUDOmb45ew",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-106",
+			"fromNode": "etapa-13",
+			"fromSide": "right",
+			"toNode": "LgpsnXV0CTvTspjnsd0Rd",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "ruta-13",
+			"fromNode": "etapa-12",
+			"fromSide": "bottom",
+			"toNode": "etapa-13",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "ruta-fin",
+			"fromNode": "etapa-13",
+			"fromSide": "bottom",
+			"toNode": "siguientes",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "extra-107",
+			"toEnd": "arrow",
+			"fromNode": "DZ4BX4NYeCQbjGSj56lng",
+			"fromSide": "right",
+			"toNode": "LenPrQwxFsE1UVbXO_dE7",
+			"toSide": "right",
+			"color": "2",
+			"label": "relacionado"
+		},
+		{
+			"id": "extra-108",
+			"toEnd": "arrow",
+			"fromNode": "00_q6I95eO-PUUrKpPFY8",
+			"fromSide": "right",
+			"toNode": "SityDdjhhNZ9CO3Tg0VI9",
+			"toSide": "right",
+			"color": "2",
+			"label": "relacionado"
+		},
+		{
+			"id": "extra-109",
+			"toEnd": "arrow",
+			"fromNode": "-17LFO72I8RKjJRMXct9k",
+			"fromSide": "right",
+			"toNode": "WHxAwfdKHQSOg0TLX05EG",
+			"toSide": "right",
+			"color": "2",
+			"label": "relacionado"
+		},
+		{
+			"id": "extra-110",
+			"toEnd": "arrow",
+			"fromNode": "5khApwg1FZ-0qorsLyH-F",
+			"fromSide": "right",
+			"toNode": "a-EQiBUlSgdZba1mW36op",
+			"toSide": "right",
+			"color": "2",
+			"label": "relacionado"
+		},
+		{
+			"id": "extra-111",
+			"toEnd": "arrow",
+			"fromNode": "zItXmuluDtl6HkTYQ7qMh",
+			"fromSide": "right",
+			"toNode": "xoryfi4SpJlkz-PV05ql6",
+			"toSide": "right",
+			"color": "2",
+			"label": "relacionado"
+		},
+		{
+			"id": "extra-112",
+			"toEnd": "arrow",
+			"fromNode": "WzWOxBUKKg6LeuBmVesc2",
+			"fromSide": "right",
+			"toNode": "UEiDzzodyEu5O1xFAFDly",
+			"toSide": "right",
+			"color": "2",
+			"label": "relacionado"
+		},
+		{
+			"id": "extra-113",
+			"toEnd": "arrow",
+			"fromNode": "M0ybgK1JCycXhZ1dEpCFo",
+			"fromSide": "right",
+			"toNode": "NowpzyPVFcX082j5YS5i8",
+			"toSide": "right",
+			"color": "2",
+			"label": "relacionado"
+		},
+		{
+			"id": "extra-114",
+			"toEnd": "arrow",
+			"fromNode": "c--y6GcKj9am0CBdu_Hnt",
+			"fromSide": "right",
+			"toNode": "d3Tsc7KPhtjS0eC4Zbq8B",
+			"toSide": "right",
+			"color": "2",
+			"label": "relacionado"
+		}
+	]
+}

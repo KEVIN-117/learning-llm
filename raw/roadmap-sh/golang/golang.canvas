@@ -1,0 +1,4309 @@
+{
+	"nodes": [
+		{
+			"id": "grupo-01",
+			"type": "group",
+			"label": "1. Introduction to Go",
+			"x": 420,
+			"y": -40,
+			"width": 810,
+			"height": 576
+		},
+		{
+			"id": "grupo-02",
+			"type": "group",
+			"label": "2. Language Basics",
+			"x": 420,
+			"y": 696,
+			"width": 1510,
+			"height": 1408
+		},
+		{
+			"id": "grupo-03",
+			"type": "group",
+			"label": "3. Composite Types",
+			"x": 420,
+			"y": 2264,
+			"width": 1160,
+			"height": 992
+		},
+		{
+			"id": "grupo-04",
+			"type": "group",
+			"label": "4. Conditionals and Loops",
+			"x": 420,
+			"y": 3416,
+			"width": 810,
+			"height": 1120
+		},
+		{
+			"id": "grupo-05",
+			"type": "group",
+			"label": "5. Functions and Pointers",
+			"x": 420,
+			"y": 4696,
+			"width": 1160,
+			"height": 1328
+		},
+		{
+			"id": "grupo-06",
+			"type": "group",
+			"label": "6. Methods and Interfaces",
+			"x": 420,
+			"y": 6184,
+			"width": 1160,
+			"height": 888
+		},
+		{
+			"id": "grupo-07",
+			"type": "group",
+			"label": "7. Generics",
+			"x": 420,
+			"y": 7232,
+			"width": 810,
+			"height": 576
+		},
+		{
+			"id": "grupo-08",
+			"type": "group",
+			"label": "8. Error Handling",
+			"x": 420,
+			"y": 7968,
+			"width": 750,
+			"height": 888
+		},
+		{
+			"id": "grupo-09",
+			"type": "group",
+			"label": "9. Code Organization",
+			"x": 420,
+			"y": 9016,
+			"width": 1160,
+			"height": 784
+		},
+		{
+			"id": "grupo-10",
+			"type": "group",
+			"label": "10. Concurrency",
+			"x": 420,
+			"y": 9960,
+			"width": 1160,
+			"height": 1304
+		},
+		{
+			"id": "grupo-11",
+			"type": "group",
+			"label": "11. Standard Library",
+			"x": 420,
+			"y": 11424,
+			"width": 810,
+			"height": 992
+		},
+		{
+			"id": "grupo-12",
+			"type": "group",
+			"label": "12. Testing & Benchmarking",
+			"x": 420,
+			"y": 12576,
+			"width": 750,
+			"height": 680
+		},
+		{
+			"id": "grupo-13",
+			"type": "group",
+			"label": "13. Ecosystem & Popular Libraries",
+			"x": 420,
+			"y": 13416,
+			"width": 1510,
+			"height": 1616
+		},
+		{
+			"id": "grupo-14",
+			"type": "group",
+			"label": "14. Go Toolchain and Tools",
+			"x": 420,
+			"y": 15192,
+			"width": 1450,
+			"height": 2344
+		},
+		{
+			"id": "grupo-15",
+			"type": "group",
+			"label": "15. Advanced Topics",
+			"x": 420,
+			"y": 17696,
+			"width": 750,
+			"height": 888
+		},
+		{
+			"id": "titulo",
+			"type": "text",
+			"text": "# Go\n\nStep by step guide to becoming a Go developer.",
+			"x": 0,
+			"y": -460,
+			"width": 300,
+			"height": 260,
+			"color": "1"
+		},
+		{
+			"id": "procedencia",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/_procedencia.md",
+			"width": 420,
+			"x": 380,
+			"y": -460,
+			"height": 260
+		},
+		{
+			"id": "leyenda",
+			"type": "text",
+			"width": 480,
+			"text": "### Leyenda\n\n- Amarillo intenso: *topic* · amarillo claro: *subtopic* (cada tarjeta es su nota)\n- Negrita sin color: agrupador o etiqueta de roadmap.sh (sin nota propia)\n- Morado: enlace a otro roadmap · flechas grises: ruta de etapas\n- Naranja *mismo tema* / *relacionado*: añadido, no está en roadmap.sh",
+			"x": 840,
+			"y": -460,
+			"height": 260
+		},
+		{
+			"id": "relacionados",
+			"type": "text",
+			"width": 360,
+			"color": "#4136D6",
+			"text": "**Related Roadmaps**\n\n- [Backend Roadmap](https://roadmap.sh/backend)\n- [DevOps Roadmap](https://roadmap.sh/devops)\n- [Docker Roadmap](https://roadmap.sh/docker)\n- [Kubernetes Roadmap](https://roadmap.sh/kubernetes)\n- [System Design](https://roadmap.sh/system-design)\n- [Software Design & Architecture](https://roadmap.sh/software-design-architecture)",
+			"x": 1360,
+			"y": -460,
+			"height": 260
+		},
+		{
+			"id": "faq",
+			"type": "text",
+			"width": 720,
+			"color": "4",
+			"text": "### Preguntas frecuentes (FAQ de roadmap.sh)\n\n#### What is Golang?\n\nGolang is an open-source programming language developed at Google by developers like Rob Pike. As an interesting trivia fact, Golang is often referred to as \"the go language\".\n\nThe design philosophy behind Golang revolves around the concepts of simplicity, efficiency, and performance, making it a great tool for software development. In fact, Go code is compiled, meaning that it needs to be translated into machine code before execution making it run much faster than scripting/interpreted code.\n\nAs far as programming languages go, Golang comes out of the box with a mature standard library (meaning it's capable of doing pretty much anything you want without needing extra modules) and a clean syntax that focuses on clarity. Golang is designed to provide an efficient programming environment with built-in garbage collection and strong support for concurrent programming, which is essential if you're building complex systems and scalable services.\n\nWhat is Golang used for?Golang is used for backend development and platform programming, especially in scenarios that demand efficiency and scalability. Given its design principles, this language is perfect for creating microservices, APIs, and other server-side applications that demand stable operations and proper resource management. The language has a very powerful concurrency model, making it intuitive and well-suited for developing software that can handle large-scale data processing and network operations.\n\nCompanies, especially those based in tech hubs like San Francisco and New York (such as Uber, Dropbox, Trivago and others), use Golang to build scalable and very performant services that integrate well with other technologies and provide the high-performing backend they need. Enabling a smooth process from start to finish.\n\nWhat does a Go developer do?A Go developer creates powerful and scalable backend services using the Go language.\n\nTheir role involves writing, testing, and maintaining code for integration systems (taking information from one system and sending it into another one), building RESTful microservices, and other types of backend (or server-side) solutions.\n\nThey do this by leveraging Golang's unique constructs and features to structure programs effectively. Beyond this, one of the major tasks for Go developers is to focus on optimizing code efficiency, developing K8 operators, and building small dev tools. In other words, short of frontend development, Go devs can build pretty much anything.\n\nWhat skills does a Go developer need?A Go developer needs a deep understanding of both fundamental programming concepts and the unique features of Golang. They should, obviously, be well-versed in the language itself, managing pointers, as well as understanding how to use its mature standard library.\n\nAn expert Go developer in this field must understand garbage collection and how to optimize code for high performance and scalability given how these are major design pillars for Go.\n\nOn top of that, familiarity with testing frameworks and debugging tools is also essential to ensure that applications are both reliable and efficient. Many companies assess these skills during interviews by asking a variety of [Golang interview questions](https://roadmap.sh/questions/golang) that explore topics like concurrency, data structures, and the integration of Golang with other languages and technologies.\n\nThe role requires a strong foundation in software development practices (i.e. version control, code smells, unit testing, etc) as well as a willingness to continuously learn and adapt to new tools and techniques to survive in the constantly evolving tech environment.\n\n#### Do Go and Golang refer to the same language?\n\nGo and Golang refer to the same programming language, yes. Although the official name is Go, the term Golang has become a popular nickname since the language was created back in 2009.\n\nThat said, both terms are used interchangeably in the industry, and developers around the world recognize them as representing the same open-source programming language that emphasizes efficiency, scalability, and simplicity.\n\nAlso, it doesn't hurt to have a longer, less common word when it comes to trying to find information online about the language (as you can probably guess, searching for \"go\" would not return the most relevant results immediately).\n\n#### Is Go difficult to learn?\n\nGo is not difficult to learn, in fact, by design it was built with simplicity in mind, featuring a minimalistic and clear syntax that reduces the learning curve.\n\nIts mature and extensive standard library and built-in garbage collector contribute to making the language accessible to developers regardless of their skill levels. Although every new programming language requires some adjustment, many find that Go is less challenging to learn compared to more complex alternatives.\n\nOf course, all of that changes if you're coming into the language without any prior programming knowledge, in that case, you have to learn Go, and other core programming concepts like memory access, data structures, etc. In this scenario, the difficulty would increase considerably.\n\n#### Is Golang good for beginners?\n\nGolang is good for beginners, in fact, it's considered to be an excellent starting point for those who are entering the world of software development.\n\nIts straightforward syntax and robust standard library provide a clear framework that allows new programmers to focus on understanding essential coding concepts without being overwhelmed by unnecessary complexity.\n\nThe language is designed to help developers quickly understand how to use it, and this makes Golang an attractive option for those new to programming, as it balances ease of learning with the potential for working on advanced projects.\n\nFinally, the existing resources, including tutorials, documentation, and community forums, provide support for beginners in their journey toward becoming skilled Go developers.\n\n#### Is it still worth learning Go?\n\nLearning Go is still very much worth your time, especially if you're interested in building efficient and scalable services.\n\nThe language's growing adoption (going from barely 10% of professional usage in 2021 according to StackOverflow's survey, to almost 15% in 2024), especially around building scalable backend services, microservices, and performance systems proves that Go is not only still relevant but that its relevance in the industry is in continuous growth.\n\n#### Is Golang backend or frontend?\n\nGolang is a backend language designed for building server-side applications and services. Its strengths lie in efficiently handling concurrent operations and high-throughput workloads, making it an excellent choice for developing APIs, microservices, and scalable systems.\n\nWhile Golang is not typically used for frontend development, its role in creating reliable and performance backend services is crucial for supporting full-stack projects. And while not considered a \"core\" technology for web development, there are Golang frameworks such as Iris or Beego that allow developers to create fullstack apps.\n\nThat said, to increase the gap and prove that Go is a backend language, its design focuses on resource management and robust support for network operations, which are essential for ensuring that backend services perform well under heavy loads.\n\n#### Is Golang developer a high-paying role?\n\nGolang developer is a very high-paying role when compared to others, such as JavaScript devs for example.\n\nThe role of a Golang developer is often associated with competitive salaries due to its efficiency and scalability, which are highly valued in large enterprise projects.\n\nAs businesses continue to invest in backend services and platform development, the need for skilled Golang developers grows. This demand is reflected in the career prospects and remuneration offered in this field, making it a lucrative option for software engineers who specialize in the Go language and its modern development practices.\n\nAccording to Glassdor, an entry-level Go developer role in the United States pays on average 90,000 USD, and it can go up to 200,000 USD for developers with more than 10 years of experience.\n\n#### Is Golang used in AI?\n\nGolang is not used in AI as much as other languages such as Python. While it is not the primary language used in artificial intelligence, it does have applications within the AI ecosystem.\n\nPython remains the dominant language in AI and machine learning due to its extensive libraries and frameworks that are specifically designed for data science. However, Golang is sometimes employed to build performance backends that support AI applications.\n\nIts efficient execution, concurrency model, and built-in garbage collection make it suitable for developing projects that require rapid processing and robust performance.\n\nIn this way, while Golang is not part of the main AI stack, it can still serve as a critical component in a larger AI architecture, handling tasks that demand scalability and efficient resource management.\n\n#### Is Golang better than Python?\n\nGolang is not intrinsically better than Python, just like any other language is not better than any available alternative. This is because when we're comparing programming languages, we need to add context to that comparison to understand how those languages are going to be used, what systems are they going to be running in, and many other questions that you need to ask before emitting judgment.\n\nThat said, if we're trying to compare apples to apples, then we gotta think that comparing Golang and Python involves evaluating the specific strengths and applications of each language.\n\nGolang is designed for efficiency, concurrency, and robust system-level programming, making it ideal for building scalable backend services and high-efficiency tools. Its straightforward syntax and built-in features enable developers to create optimized applications. Python, on the other hand, excels in rapid prototyping, data science, and machine learning, thanks to its extensive libraries and ease of use for complex analytical tasks.\n\nThe decision on whether Golang is better than Python depends on the project requirements (that \"context\" we mentioned before): Go may be preferable for building concurrent, performant services, while Python is often chosen for its flexibility in scientific computing and AI development. More here: [Go vs Python compared](https://roadmap.sh/golang/vs-python).\n\n#### Is Go better than JavaScript?\n\nGo outperforms JavaScript in terms of execution efficiency, but the two languages generally serve distinct purposes, making a direct comparison difficult.\n\nGo is tailored for backend work, where its focus on performance, concurrency, and scalability addresses the needs of complex server-side applications.\n\nJavaScript, on the other hand, is the cornerstone of frontend development and one of the leaders of the backend, enabling the creation of interactive websites and dynamic user interfaces.\n\nThe strengths of each language lie in their respective domains, so the choice between Go and JavaScript depends largely on the specific needs of the project, the previous expertise of the team.\n\n#### Is Golang as fast as C++?\n\nGolang is not as fast as C++. While Golang is, indeed, engineered for efficiency and performance, offering an amazing speed for many applications, it can't match the raw speed achieved by a lower-level language such as C++.\n\nGenerally speaking, C++ excels in raw speed and low-level control over system resources, making it the preferred choice for scenarios requiring maximum efficiency. However, this comes at the cost of complexity, as lower-level languages offer fewer abstraction layers compared to higher-level ones like Go. In the end, it's all about trade-offs.\n\nDespite this, Golang strikes an excellent balance between efficiency and ease of development, which is a notable achievement for a high-level language.\n\nIts built-in garbage collection, clear syntax, and comprehensive standard library make it a practical alternative for developers who seek a more accessible yet high-performing programming language.\n\nThis balance allows Golang to provide competitive performance for most modern software development needs while avoiding the steep learning curve and complexity associated with C++.\n\n#### Is Go better than Rust?\n\nGo is not better than Rust, nor is Rust intrinsically better than Go. If you think about it, neither Go nor Rust is universally better. Each has its own set of strengths, coming into their own under different circumstances.\n\nFor instance, Go, with its crisp, simple syntax and a suite of built-in tools, is great for fast problem solving. Its design, simple and avoiding complexity at all costs, allows teams to adopt it for service deployment and efficient code resolution.\n\nOn the other side you have Rust, which merits its own place in the podium for its focus on memory safety and detailed control over system resources. Its lower abstraction level (Rust is closer to the machine) explains its steeper learning curve, however, that also makes it a more challenging technology to pick up.\n\nIn the end, the choice between [Go and Rust](https://roadmap.sh/golang/vs-rust) reflects the specific needs of a project and the unique expertise of a team. For those seeking rapid, straightforward development, Go might be the path forward; and for applications where granular control and increased efficiency are paramount, Rust could very well be the preferred tool.\n\n#### Does Golang work on Windows?\n\nGolang works on Windows without any issues. The language is designed to extend across multiple operating systems, including the main three: Windows, Linux, and macOS.\n\nIts robust built-in functions allow developers to compile and run applications on Windows without needing to change much of the underlying code.\n\nThis cross-platform capability means that whether you're working on a small job or a large-scale project, you can use Golang to solve pretty much any challenges.\n\nDevelopers can easily manage file operations and use logging features to tag errors or important events, ensuring that the application behaves consistently across different environments. It is a very versatile language.\n\nIn the end, Golang's support on Windows makes it a practical choice for those looking to build performant and reliable software.",
+			"x": 1760,
+			"y": -460,
+			"height": 260
+		},
+		{
+			"id": "etapa-01",
+			"type": "text",
+			"text": "## 1. Introduction to Go",
+			"x": 0,
+			"y": 0,
+			"width": 300,
+			"height": 110,
+			"color": "6"
+		},
+		{
+			"id": "WwLLyHL5psm0GOI9bmOne",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/introduction-to-go@WwLLyHL5psm0GOI9bmOne.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 208,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "4PrkkoZ5fY-oow0O-bVhu",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/why-use-go@4PrkkoZ5fY-oow0O-bVhu.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 0,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "2rlmLn_yQQV-7DpX1qT98",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/history-of-go@2rlmLn_yQQV-7DpX1qT98.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 104,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "J5mU0v491qrm-mr1W3Msd",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/setting-up-the-environment@J5mU0v491qrm-mr1W3Msd.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 208,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "PHHviBSqhYDSNuHBFbw3l",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/hello-world-in-go@PHHviBSqhYDSNuHBFbw3l.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 312,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "_3_tFOpQisx6DSP4Yc2E2",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/go-command@_3_tFOpQisx6DSP4Yc2E2.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 416,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etapa-02",
+			"type": "text",
+			"text": "## 2. Language Basics",
+			"x": 0,
+			"y": 736,
+			"width": 300,
+			"height": 110,
+			"color": "6"
+		},
+		{
+			"id": "etiqueta-007",
+			"type": "text",
+			"text": "**Language Basics**",
+			"x": 460,
+			"y": 1372,
+			"width": 260,
+			"height": 56
+		},
+		{
+			"id": "BZKSsTgm28WV4nA74NYHO",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/variables--constants@BZKSsTgm28WV4nA74NYHO.md",
+			"color": "#FDFF00",
+			"x": 810,
+			"y": 892,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "pJUkMcrUvcxuR_w89-eEq",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/var-vs@pJUkMcrUvcxuR_w89-eEq.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 736,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "QWixUXjC8YG-i1gsKVY1v",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/zero-values@QWixUXjC8YG-i1gsKVY1v.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 840,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "-M-qrXwVt7HfJv0CSRNGS",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/const-and-iota@-M-qrXwVt7HfJv0CSRNGS.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 944,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "xUKsD2eTP9-RszHvKYp9Y",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/scope-and-shadowing@xUKsD2eTP9-RszHvKYp9Y.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 1048,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "0FJxELyk7_IiVHvZFFVm2",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/data-types@0FJxELyk7_IiVHvZFFVm2.md",
+			"color": "#FDFF00",
+			"x": 810,
+			"y": 1516,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etiqueta-013",
+			"type": "text",
+			"text": "**Numeric Types**",
+			"x": 1220,
+			"y": 1268,
+			"width": 260,
+			"height": 56
+		},
+		{
+			"id": "EAqL8Up3J63AWCZnqQph0",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/integers-signed-unsigned@EAqL8Up3J63AWCZnqQph0.md",
+			"color": "#FFE599",
+			"x": 1570,
+			"y": 1152,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "EzaH378F3kOdQbczhVjhA",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/floating-points@EzaH378F3kOdQbczhVjhA.md",
+			"color": "#FFE599",
+			"x": 1570,
+			"y": 1256,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "Mn-M7kxOKEublJGitgjNA",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/complex-numbers@Mn-M7kxOKEublJGitgjNA.md",
+			"color": "#FFE599",
+			"x": 1570,
+			"y": 1360,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "PRTou83_rD0u7p2elGG4s",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/boolean@PRTou83_rD0u7p2elGG4s.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 1464,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "IAXI7OAAAG4fU6JvVNSZI",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/runes@IAXI7OAAAG4fU6JvVNSZI.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 1568,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etiqueta-020",
+			"type": "text",
+			"text": "**Strings**",
+			"x": 1220,
+			"y": 1736,
+			"width": 260,
+			"height": 56
+		},
+		{
+			"id": "nzPe6XVqhtOZFbea6f2Hg",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/raw-string-literals@nzPe6XVqhtOZFbea6f2Hg.md",
+			"color": "#FFE599",
+			"x": 1570,
+			"y": 1672,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "7h08RUNC_uAMI6vnGdcZ1",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/interpreted-string-literals@7h08RUNC_uAMI6vnGdcZ1.md",
+			"color": "#FFE599",
+			"x": 1570,
+			"y": 1776,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "2IFxz3sFqDvUvzWNVwlWC",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/type-conversion@2IFxz3sFqDvUvzWNVwlWC.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 1880,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "ywiNCAAvpSVXTwWwguxSZ",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/commands--docs@ywiNCAAvpSVXTwWwguxSZ.md",
+			"color": "#FDFF00",
+			"x": 810,
+			"y": 1984,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etapa-03",
+			"type": "text",
+			"text": "## 3. Composite Types",
+			"x": 0,
+			"y": 2304,
+			"width": 300,
+			"height": 110,
+			"color": "6"
+		},
+		{
+			"id": "etiqueta-028",
+			"type": "text",
+			"text": "**Composite Types**",
+			"x": 460,
+			"y": 2732,
+			"width": 260,
+			"height": 56
+		},
+		{
+			"id": "Eu8JV-_W-P_bCx_PglIW0",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/arrays@Eu8JV-_W-P_bCx_PglIW0.md",
+			"color": "#FDFF00",
+			"x": 810,
+			"y": 2304,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "3aoMFQXIh3Qdo04isHwe_",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/slices@3aoMFQXIh3Qdo04isHwe_.md",
+			"color": "#FDFF00",
+			"x": 810,
+			"y": 2564,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "qUykEUH1-9Dzotc_ltV3g",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/capacity-and-growth@qUykEUH1-9Dzotc_ltV3g.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 2408,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "PWrfmYnOJRlwgdFat91bC",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/make@PWrfmYnOJRlwgdFat91bC.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 2512,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "j0zmfpaufr5TAZa_Bh8Vu",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/slice-to-array-conversion@j0zmfpaufr5TAZa_Bh8Vu.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 2616,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "s1E4PQVVSlBeyNn7xBikW",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/array-to-slice-conversion@s1E4PQVVSlBeyNn7xBikW.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 2720,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "ZxZpReGdPq8ziSlYmf2nj",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/strings@ZxZpReGdPq8ziSlYmf2nj.md",
+			"color": "#FDFF00",
+			"x": 810,
+			"y": 2824,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "XupDuVRsM5VjdaNs7JaT5",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/maps@XupDuVRsM5VjdaNs7JaT5.md",
+			"color": "#FDFF00",
+			"x": 810,
+			"y": 2928,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "dMdOz2kUc8If3LcLZEfYf",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/comma-ok-idiom@dMdOz2kUc8If3LcLZEfYf.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 2928,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "wRwt9JHZPmq8uapxMjn0a",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/structs@wRwt9JHZPmq8uapxMjn0a.md",
+			"color": "#FDFF00",
+			"x": 810,
+			"y": 3084,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "XLj16RmCe4-nKHW52Ebhf",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/embedding-structs@XLj16RmCe4-nKHW52Ebhf.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 3032,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "SW2uMlhfC-dnQakShs2km",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/struct-tags--json@SW2uMlhfC-dnQakShs2km.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 3136,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etapa-04",
+			"type": "text",
+			"text": "## 4. Conditionals and Loops",
+			"x": 0,
+			"y": 3456,
+			"width": 300,
+			"height": 110,
+			"color": "6"
+		},
+		{
+			"id": "C7wzT161ytHsCpO2zfmXo",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/conditionals@C7wzT161ytHsCpO2zfmXo.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 3560,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "dC-1LotbW29C4zZJv6ak6",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/if@dC-1LotbW29C4zZJv6ak6.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 3456,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "2XaDvTJ5pyChgt1GFZF8W",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/if-else@2XaDvTJ5pyChgt1GFZF8W.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 3560,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "ZmPhiTrB8EK0LDdaJOhc8",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/switch@ZmPhiTrB8EK0LDdaJOhc8.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 3664,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "orpxzKHFcf1BDQSefHl6O",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/loops@orpxzKHFcf1BDQSefHl6O.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 4104,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "ijS-b400c9BldRO6PlrC1",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/for-loop@ijS-b400c9BldRO6PlrC1.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 3792,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "j0w6e8Pksh30PKDvXj3yk",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/for-range@j0w6e8Pksh30PKDvXj3yk.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 3896,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "Q6ic-AGG_gnXEOdmqom89",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/iterating-maps@Q6ic-AGG_gnXEOdmqom89.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 4000,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "PC-azlCZ6wDCn1_nRyhUn",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/iterating-strings@PC-azlCZ6wDCn1_nRyhUn.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 4104,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "IWdAJ1BXqJv8EMYvFWRaH",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/break@IWdAJ1BXqJv8EMYvFWRaH.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 4208,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "BRKryB5HawXyXeBWM4QqU",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/continue@BRKryB5HawXyXeBWM4QqU.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 4312,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "O29VoTfPiU8GZ_c16ZJIp",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/goto-discouraged@O29VoTfPiU8GZ_c16ZJIp.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 4416,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etapa-05",
+			"type": "text",
+			"text": "## 5. Functions and Pointers",
+			"x": 0,
+			"y": 4736,
+			"width": 300,
+			"height": 110,
+			"color": "6"
+		},
+		{
+			"id": "axhcEfCEoFkLey4AbA84A",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/functions@axhcEfCEoFkLey4AbA84A.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 5048,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "MBafBhpEV_7qgDNPOIBBs",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/functions-basics@MBafBhpEV_7qgDNPOIBBs.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 4736,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "MUJfa0jIL_S_b2ndNpVVw",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/variadic-functions@MUJfa0jIL_S_b2ndNpVVw.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 4840,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "ai2s1bwiTcPzrXQTxFDwV",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/multiple-return-values@ai2s1bwiTcPzrXQTxFDwV.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 4944,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "cEQ9NQX7ZkKLwz_hg9L_7",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/anonymous-functions@cEQ9NQX7ZkKLwz_hg9L_7.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 5048,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "ZSiNvYDTW2RYyPttls5iz",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/closures@ZSiNvYDTW2RYyPttls5iz.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 5152,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "HIvwT8Dcr6B2NjOjy9hFv",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/named-return-values@HIvwT8Dcr6B2NjOjy9hFv.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 5256,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "z8-8nt-3GA7uN-cvOI-Qn",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/call-by-value@z8-8nt-3GA7uN-cvOI-Qn.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 5360,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "naBjKGrTBzlpapXzLHfvG",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/pointers@naBjKGrTBzlpapXzLHfvG.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 5696,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "P0fUxEbb3bVYg35VWyg8R",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/pointers-basics@P0fUxEbb3bVYg35VWyg8R.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 5488,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "NfYlEY8f_YPITT6Exp3Iw",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/pointers-with-structs@NfYlEY8f_YPITT6Exp3Iw.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 5592,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "oAvCO3GOKktkbmPahkPlT",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/with-maps--slices@oAvCO3GOKktkbmPahkPlT.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 5696,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etiqueta-065",
+			"type": "text",
+			"text": "**Get a Brief Overview**",
+			"x": 870,
+			"y": 5864,
+			"width": 260,
+			"height": 56
+		},
+		{
+			"id": "ItMgLOzaUCCdiTk221pAF",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/memory-management@ItMgLOzaUCCdiTk221pAF.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 5800,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "GG0j6MNVudvITHEOXUxim",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/garbage-collection@GG0j6MNVudvITHEOXUxim.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 5904,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etapa-06",
+			"type": "text",
+			"text": "## 6. Methods and Interfaces",
+			"x": 0,
+			"y": 6224,
+			"width": 300,
+			"height": 110,
+			"color": "6"
+		},
+		{
+			"id": "etiqueta-070",
+			"type": "text",
+			"text": "**Methods and Interfaces**",
+			"x": 460,
+			"y": 6600,
+			"width": 260,
+			"height": 56
+		},
+		{
+			"id": "jx1vln8hqRJqVZfJi6CST",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/methods-vs-functions@jx1vln8hqRJqVZfJi6CST.md",
+			"color": "#FDFF00",
+			"x": 810,
+			"y": 6224,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "6NKgb-OjGdT3QsMrDU05b",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/pointer-receivers@6NKgb-OjGdT3QsMrDU05b.md",
+			"color": "#FDFF00",
+			"x": 810,
+			"y": 6328,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "99a4irV044ybZN-boMgHv",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/value-receivers@99a4irV044ybZN-boMgHv.md",
+			"color": "#FDFF00",
+			"x": 810,
+			"y": 6432,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "hIRMnPyHRGh8xCU8BTS2n",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/interfaces@hIRMnPyHRGh8xCU8BTS2n.md",
+			"color": "#FDFF00",
+			"x": 810,
+			"y": 6744,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "nkONsPlFYCMqzWHTm_EPB",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/interfaces-basics@nkONsPlFYCMqzWHTm_EPB.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 6536,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "ueJ7ndK2SKniDVjN2aUlO",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/empty-interfaces@ueJ7ndK2SKniDVjN2aUlO.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 6640,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "wK7GNTbOsMNs0N_1N4-dU",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/embedding-interfaces@wK7GNTbOsMNs0N_1N4-dU.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 6744,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "4EJ4WnH2HA3ci2uoqmNex",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/type-assertions@4EJ4WnH2HA3ci2uoqmNex.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 6848,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "6r9XbwlBtHmJrhviG2cTD",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/type-switch@6r9XbwlBtHmJrhviG2cTD.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 6952,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etapa-07",
+			"type": "text",
+			"text": "## 7. Generics",
+			"x": 0,
+			"y": 7272,
+			"width": 300,
+			"height": 110,
+			"color": "6"
+		},
+		{
+			"id": "uEpTANOBHlFwCg5p44Lh0",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/generics@uEpTANOBHlFwCg5p44Lh0.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 7480,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "9EdDI0vJaEmz3XxXMrpX9",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/why-generics@9EdDI0vJaEmz3XxXMrpX9.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 7272,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "p7L4EUsjMnJlrbb-oDvlf",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/generic-functions@p7L4EUsjMnJlrbb-oDvlf.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 7376,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "eWZzradMaH57H4mI7Qw6n",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/generic-types--interfaces@eWZzradMaH57H4mI7Qw6n.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 7480,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "8o6A2kGnupGYaaTwgsTDp",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/type-constraints@8o6A2kGnupGYaaTwgsTDp.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 7584,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "36gt0FmNDxuIIV47aqBeH",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/type-inference@36gt0FmNDxuIIV47aqBeH.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 7688,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etapa-08",
+			"type": "text",
+			"text": "## 8. Error Handling",
+			"x": 0,
+			"y": 8008,
+			"width": 300,
+			"height": 110,
+			"color": "6"
+		},
+		{
+			"id": "etiqueta-087",
+			"type": "text",
+			"text": "**Error Handling**",
+			"x": 460,
+			"y": 8384,
+			"width": 260,
+			"height": 56
+		},
+		{
+			"id": "7EKUfKx7_7lZOs3d84iyL",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/error-handling-basics@7EKUfKx7_7lZOs3d84iyL.md",
+			"color": "#FFE599",
+			"x": 810,
+			"y": 8008,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "0mMP6QR0V-Zi25njD1TFT",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/error-interface@0mMP6QR0V-Zi25njD1TFT.md",
+			"color": "#FFE599",
+			"x": 810,
+			"y": 8112,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "dHk6Y0zFqxtCuDiQcHQsi",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/errorsnew@dHk6Y0zFqxtCuDiQcHQsi.md",
+			"color": "#FFE599",
+			"x": 810,
+			"y": 8216,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "LVaWjZfij6-z_uwkAc0MK",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/fmterrorf@LVaWjZfij6-z_uwkAc0MK.md",
+			"color": "#FFE599",
+			"x": 810,
+			"y": 8320,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "s2WlOMMKNXf6O2Qiqcm_m",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/wrappingunwrapping-errors@s2WlOMMKNXf6O2Qiqcm_m.md",
+			"color": "#FFE599",
+			"x": 810,
+			"y": 8424,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "vjfqq1XVS25FVe9smtel0",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/sentinel-errors@vjfqq1XVS25FVe9smtel0.md",
+			"color": "#FFE599",
+			"x": 810,
+			"y": 8528,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "2KyzUjcMiMgo_AvlPjYbx",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/panic-and-recover@2KyzUjcMiMgo_AvlPjYbx.md",
+			"color": "#FFE599",
+			"x": 810,
+			"y": 8632,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "rR_BIgiSR63rVlO2Igzin",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/stack-traces--debugging@rR_BIgiSR63rVlO2Igzin.md",
+			"color": "#FFE599",
+			"x": 810,
+			"y": 8736,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etapa-09",
+			"type": "text",
+			"text": "## 9. Code Organization",
+			"x": 0,
+			"y": 9056,
+			"width": 300,
+			"height": 110,
+			"color": "6"
+		},
+		{
+			"id": "etiqueta-097",
+			"type": "text",
+			"text": "**Code Organization**",
+			"x": 460,
+			"y": 9380,
+			"width": 260,
+			"height": 56
+		},
+		{
+			"id": "kep_536v13aS1V9XwHKSr",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/modules--dependencies@kep_536v13aS1V9XwHKSr.md",
+			"color": "#FDFF00",
+			"x": 810,
+			"y": 9160,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "zWXJOXo8dRnuTvYlWOL6r",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/go-mod-init@zWXJOXo8dRnuTvYlWOL6r.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 9056,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "6rwVq1bMSHoGatEfm9hkp",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/go-mod-tidy@6rwVq1bMSHoGatEfm9hkp.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 9160,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "jOiAk5coeDNVXP2QiwQis",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/go-mod-vendor@jOiAk5coeDNVXP2QiwQis.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 9264,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "AcYzrGFrwmeVYFEfhEiSZ",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/packages@AcYzrGFrwmeVYFEfhEiSZ.md",
+			"color": "#FDFF00",
+			"x": 810,
+			"y": 9368,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "dA8SMhCev1NWNM1Tsxu57",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/package-import-rules@dA8SMhCev1NWNM1Tsxu57.md",
+			"color": "#FDFF00",
+			"x": 810,
+			"y": 9472,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "eBv3i2cNA7vc01jLAbB8m",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/using-3rd-party-packages@eBv3i2cNA7vc01jLAbB8m.md",
+			"color": "#FDFF00",
+			"x": 810,
+			"y": 9576,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "CysLmwRqmQzOGAKM01AKF",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/publishing-modules@CysLmwRqmQzOGAKM01AKF.md",
+			"color": "#FDFF00",
+			"x": 810,
+			"y": 9680,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etapa-10",
+			"type": "text",
+			"text": "## 10. Concurrency",
+			"x": 0,
+			"y": 10000,
+			"width": 300,
+			"height": 110,
+			"color": "6"
+		},
+		{
+			"id": "etiqueta-107",
+			"type": "text",
+			"text": "**Concurrency**",
+			"x": 460,
+			"y": 10584,
+			"width": 260,
+			"height": 56
+		},
+		{
+			"id": "08QOxnF3rKEDekrkX7w1j",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/goroutines@08QOxnF3rKEDekrkX7w1j.md",
+			"color": "#FDFF00",
+			"x": 810,
+			"y": 10000,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "EgXagvLpJkXUI2od5K1FD",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/channels@EgXagvLpJkXUI2od5K1FD.md",
+			"color": "#FDFF00",
+			"x": 810,
+			"y": 10156,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "RBr1uAdngIsvSpIdHHOyV",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/select-statement@RBr1uAdngIsvSpIdHHOyV.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 10104,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "4_nvU_YOs9Psey5TZLQFb",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/buffered-vs-unbuffered@4_nvU_YOs9Psey5TZLQFb.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 10208,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "z8ItWHAupaastLcXY3npY",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/worker-pools@z8ItWHAupaastLcXY3npY.md",
+			"color": "#FDFF00",
+			"x": 810,
+			"y": 10312,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "nOI0juYhqJXNTiJBU4bKH",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/sync-package@nOI0juYhqJXNTiJBU4bKH.md",
+			"color": "#FDFF00",
+			"x": 810,
+			"y": 10468,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "6ydgmac11Zu9Ithe0kKj9",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/mutexes@6ydgmac11Zu9Ithe0kKj9.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 10416,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "amqOwSgVFDymAsDIobwiK",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/waitgroups@amqOwSgVFDymAsDIobwiK.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 10520,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "vxB3aGreqWBrNhiu8hcPE",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/context-package@vxB3aGreqWBrNhiu8hcPE.md",
+			"color": "#FDFF00",
+			"x": 810,
+			"y": 10676,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "p5u2tWRmRtyfBgKcSUHFU",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/deadlines--cancellations@p5u2tWRmRtyfBgKcSUHFU.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 10624,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "gChqUzY3SbPJH0H0jcoAp",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/common-usecases@gChqUzY3SbPJH0H0jcoAp.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 10728,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "2yKVKaCXrcv5X4o2d6oqm",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/concurrency-patterns@2yKVKaCXrcv5X4o2d6oqm.md",
+			"color": "#FDFF00",
+			"x": 810,
+			"y": 10936,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "8BrnnM7HM-bijbUDgnW49",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/fan-in@8BrnnM7HM-bijbUDgnW49.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 10832,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "pN8EsuKUPDUKyskodu_sC",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/fan-out@pN8EsuKUPDUKyskodu_sC.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 10936,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "loozcCzPzkni7BOdcvt1S",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/pipeline@loozcCzPzkni7BOdcvt1S.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 11040,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "GoV8yaQARJmO47e0_l_GY",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/race-detection@GoV8yaQARJmO47e0_l_GY.md",
+			"color": "#FDFF00",
+			"x": 810,
+			"y": 11144,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etapa-11",
+			"type": "text",
+			"text": "## 11. Standard Library",
+			"x": 0,
+			"y": 11464,
+			"width": 300,
+			"height": 110,
+			"color": "6"
+		},
+		{
+			"id": "-Qy9DEWVYUNRHWiXXhIWU",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/standard-library@-Qy9DEWVYUNRHWiXXhIWU.md",
+			"color": "#FDFF00",
+			"x": 460,
+			"y": 11880,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "7SYEXD5r9WKEDfecQdO5d",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/io--file-handling@7SYEXD5r9WKEDfecQdO5d.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 11464,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "-8E79Ns4q-uAgcxtghPzf",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/flag@-8E79Ns4q-uAgcxtghPzf.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 11568,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "aK9EQO1JR9hYIMkS3mdai",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/time@aK9EQO1JR9hYIMkS3mdai.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 11672,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "uB1fE15OprBcwN7p7ffJF",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/encodingjson@uB1fE15OprBcwN7p7ffJF.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 11776,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "9S1gkzBvt32uLy0IFZjrg",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/os@9S1gkzBvt32uLy0IFZjrg.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 11880,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "Z8j6Zkg1LYEYcoRgs23Ms",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/bufio@Z8j6Zkg1LYEYcoRgs23Ms.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 11984,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "hFlbSSBMcJtjXNL8jAcbc",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/slog@hFlbSSBMcJtjXNL8jAcbc.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 12088,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "9K5ffACdKNPJiWPq4tUWD",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/regexp@9K5ffACdKNPJiWPq4tUWD.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 12192,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "iIPk-jK1vBCG_rKI_MPiu",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/goembed-for-embedding@iIPk-jK1vBCG_rKI_MPiu.md",
+			"color": "#FFE599",
+			"x": 870,
+			"y": 12296,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etapa-12",
+			"type": "text",
+			"text": "## 12. Testing & Benchmarking",
+			"x": 0,
+			"y": 12616,
+			"width": 300,
+			"height": 110,
+			"color": "6"
+		},
+		{
+			"id": "etiqueta-135",
+			"type": "text",
+			"text": "**Testing & Benchmarking**",
+			"x": 460,
+			"y": 12888,
+			"width": 260,
+			"height": 56
+		},
+		{
+			"id": "nZkLFmm2GENL81y5LB0c1",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/testing-package-basics@nZkLFmm2GENL81y5LB0c1.md",
+			"color": "#FFE599",
+			"x": 810,
+			"y": 12616,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "6-mr65JzXbRzIukE7jzoZ",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/table-driven-tests@6-mr65JzXbRzIukE7jzoZ.md",
+			"color": "#FFE599",
+			"x": 810,
+			"y": 12720,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "LjLbm4JEZ19howOkju7zQ",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/mocks-and-stubs@LjLbm4JEZ19howOkju7zQ.md",
+			"color": "#FFE599",
+			"x": 810,
+			"y": 12824,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "Zt4FpqCEVlpMzclJeDiMs",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/httptest--for-http-tests@Zt4FpqCEVlpMzclJeDiMs.md",
+			"color": "#FFE599",
+			"x": 810,
+			"y": 12928,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "t9xOuLBrAzEvv2-bOU2hF",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/benchmarks@t9xOuLBrAzEvv2-bOU2hF.md",
+			"color": "#FFE599",
+			"x": 810,
+			"y": 13032,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "27lhNAdKwRrc2S2ha3QNG",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/coverage@27lhNAdKwRrc2S2ha3QNG.md",
+			"color": "#FFE599",
+			"x": 810,
+			"y": 13136,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etapa-13",
+			"type": "text",
+			"text": "## 13. Ecosystem & Popular Libraries",
+			"x": 0,
+			"y": 13456,
+			"width": 300,
+			"height": 110,
+			"color": "6"
+		},
+		{
+			"id": "etiqueta-143",
+			"type": "text",
+			"text": "**Ecosystem & Popular Libraries**",
+			"x": 460,
+			"y": 14196,
+			"width": 260,
+			"height": 56
+		},
+		{
+			"id": "2fk1ewM42WnFlDejVETys",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/building-clis@2fk1ewM42WnFlDejVETys.md",
+			"color": "#FDFF00",
+			"x": 810,
+			"y": 13560,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "3frPZLeFXnHroY7_Uk5Dn",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/cobra@3frPZLeFXnHroY7_Uk5Dn.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 13456,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "bmNLSk-XuK2EuLxPR1Sxh",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/urfavecli@bmNLSk-XuK2EuLxPR1Sxh.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 13560,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "x9hDkF73rmvbewrgRgyOv",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/bubbletea@x9hDkF73rmvbewrgRgyOv.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 13664,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "CwGw3CDVLqErQGTwjzhmL",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/web-development@CwGw3CDVLqErQGTwjzhmL.md",
+			"color": "#FDFF00",
+			"x": 810,
+			"y": 14028,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "NMLmbKjfMSqz-Iz2CooCl",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/nethttp-standard@NMLmbKjfMSqz-Iz2CooCl.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 13768,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etiqueta-149",
+			"type": "text",
+			"text": "**Frameworks (Optional)**",
+			"x": 1220,
+			"y": 14040,
+			"width": 260,
+			"height": 56
+		},
+		{
+			"id": "xM1uUCXNrJwfTgi9E75KV",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/gin@xM1uUCXNrJwfTgi9E75KV.md",
+			"color": "#FFE599",
+			"x": 1570,
+			"y": 13872,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "1qhqEYf6wYf5sfXgTUnmi",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/echo@1qhqEYf6wYf5sfXgTUnmi.md",
+			"color": "#FFE599",
+			"x": 1570,
+			"y": 13976,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "5lJPsJwgy0_T7Xl6eQxuB",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/fiber@5lJPsJwgy0_T7Xl6eQxuB.md",
+			"color": "#FFE599",
+			"x": 1570,
+			"y": 14080,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "p7yeYkbQKAjr2aA_eUno4",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/beego@p7yeYkbQKAjr2aA_eUno4.md",
+			"color": "#FFE599",
+			"x": 1570,
+			"y": 14184,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "tBY6UB3gWZAxHPCFHoU_d",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/grpc--protocol-buffers@tBY6UB3gWZAxHPCFHoU_d.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 14288,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "VcHHuIZ4lGzTxOoTwxA3e",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/orms--db-access@VcHHuIZ4lGzTxOoTwxA3e.md",
+			"color": "#FDFF00",
+			"x": 810,
+			"y": 14444,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "cOj6klfBzTQQ8G75umLQZ",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/pgx@cOj6klfBzTQQ8G75umLQZ.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 14392,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "fJdZIbAgOAB8nOEHQNsq6",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/gorm@fJdZIbAgOAB8nOEHQNsq6.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 14496,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "mGia5cJ7HFVXM0Fx5xhQE",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/logging@mGia5cJ7HFVXM0Fx5xhQE.md",
+			"color": "#FDFF00",
+			"x": 810,
+			"y": 14652,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "TR7N68_evDMu3qWHbGJcz",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/zerolog@TR7N68_evDMu3qWHbGJcz.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 14600,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "4D8QsZVAUB9vGbVFgRHt4",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/zap@4D8QsZVAUB9vGbVFgRHt4.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 14704,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "o2EYfm1WSd8Eq_ZcXYreo",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/realtime-communication@o2EYfm1WSd8Eq_ZcXYreo.md",
+			"color": "#FDFF00",
+			"x": 810,
+			"y": 14860,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "N0EG-7sU9lGFwgidXuPkV",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/melody@N0EG-7sU9lGFwgidXuPkV.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 14808,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "LOl-7BtdmYrBS0PTtHI1I",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/centrifugo@LOl-7BtdmYrBS0PTtHI1I.md",
+			"color": "#FFE599",
+			"x": 1220,
+			"y": 14912,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etapa-14",
+			"type": "text",
+			"text": "## 14. Go Toolchain and Tools",
+			"x": 0,
+			"y": 15232,
+			"width": 300,
+			"height": 110,
+			"color": "6"
+		},
+		{
+			"id": "etiqueta-167",
+			"type": "text",
+			"text": "**Go Toolchain and Tools**",
+			"x": 460,
+			"y": 16336,
+			"width": 260,
+			"height": 56
+		},
+		{
+			"id": "etiqueta-168",
+			"type": "text",
+			"text": "**Core Go Commands**",
+			"x": 810,
+			"y": 15660,
+			"width": 260,
+			"height": 56
+		},
+		{
+			"id": "rW4QPWIS2TWzFY0Ljny2N",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/go-run@rW4QPWIS2TWzFY0Ljny2N.md",
+			"color": "#FFE599",
+			"x": 1160,
+			"y": 15232,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "LXqEJwGA_0cVUbF6DVwBG",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/go-build@LXqEJwGA_0cVUbF6DVwBG.md",
+			"color": "#FFE599",
+			"x": 1160,
+			"y": 15336,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "k35Ogbvr9yTdJPo4RV4tM",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/go-install@k35Ogbvr9yTdJPo4RV4tM.md",
+			"color": "#FFE599",
+			"x": 1160,
+			"y": 15440,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "CPFiclXXVQCsbooA0iCEy",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/go-fmt@CPFiclXXVQCsbooA0iCEy.md",
+			"color": "#FFE599",
+			"x": 1160,
+			"y": 15544,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "5hnaPrYSBzxEIxFeg5tCK",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/go-mod@5hnaPrYSBzxEIxFeg5tCK.md",
+			"color": "#FFE599",
+			"x": 1160,
+			"y": 15648,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "EskFmwCwOmZHcVzedPOJI",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/go-test@EskFmwCwOmZHcVzedPOJI.md",
+			"color": "#FFE599",
+			"x": 1160,
+			"y": 15752,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "bxXzXM0zUm1vux1DKOLyf",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/go-clean@bxXzXM0zUm1vux1DKOLyf.md",
+			"color": "#FFE599",
+			"x": 1160,
+			"y": 15856,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "SoD0P5k4aSVRN96XxR5on",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/go-doc@SoD0P5k4aSVRN96XxR5on.md",
+			"color": "#FFE599",
+			"x": 1160,
+			"y": 15960,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "LnhQJVsEaS_gSijCUqAMq",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/go-version@LnhQJVsEaS_gSijCUqAMq.md",
+			"color": "#FFE599",
+			"x": 1160,
+			"y": 16064,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etiqueta-179",
+			"type": "text",
+			"text": "**Code Quality and Analysis**",
+			"x": 810,
+			"y": 16440,
+			"width": 260,
+			"height": 56
+		},
+		{
+			"id": "qoQ6_5MgTu3ur1mkEgqG5",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/go-vet@qoQ6_5MgTu3ur1mkEgqG5.md",
+			"color": "#FFE599",
+			"x": 1160,
+			"y": 16168,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "6RpfXYHnOGmM6pZ6ZBb29",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/goimports@6RpfXYHnOGmM6pZ6ZBb29.md",
+			"color": "#FFE599",
+			"x": 1160,
+			"y": 16272,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etiqueta-182",
+			"type": "text",
+			"text": "**Linters**",
+			"x": 1160,
+			"y": 16492,
+			"width": 260,
+			"height": 56
+		},
+		{
+			"id": "ksimJz7uvSh80ZIekSn_-",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/revive@ksimJz7uvSh80ZIekSn_-.md",
+			"color": "#FFE599",
+			"x": 1510,
+			"y": 16376,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "954ffF8CmXYX-L36Lfl44",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/staticcheck@954ffF8CmXYX-L36Lfl44.md",
+			"color": "#FFE599",
+			"x": 1510,
+			"y": 16480,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "hgiNcGh3ggf8dBJ8C0HCL",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/golangci-lint@hgiNcGh3ggf8dBJ8C0HCL.md",
+			"color": "#FFE599",
+			"x": 1510,
+			"y": 16584,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etiqueta-187",
+			"type": "text",
+			"text": "**Security**",
+			"x": 1160,
+			"y": 16700,
+			"width": 260,
+			"height": 56
+		},
+		{
+			"id": "K__satcG2ETNRFBpPqrLw",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/govulncheck@K__satcG2ETNRFBpPqrLw.md",
+			"color": "#FFE599",
+			"x": 1510,
+			"y": 16688,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etiqueta-191",
+			"type": "text",
+			"text": "**Code Generation / Build Tags**",
+			"x": 810,
+			"y": 16856,
+			"width": 260,
+			"height": 56
+		},
+		{
+			"id": "TstTkc_-2RZMOqtSIklEM",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/go-generate@TstTkc_-2RZMOqtSIklEM.md",
+			"color": "#FFE599",
+			"x": 1160,
+			"y": 16792,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "Jxt4HD2iA6lRXNRJIVCLs",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/build-tags@Jxt4HD2iA6lRXNRJIVCLs.md",
+			"color": "#FFE599",
+			"x": 1160,
+			"y": 16896,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etiqueta-195",
+			"type": "text",
+			"text": "**Performance and Debugging**",
+			"x": 810,
+			"y": 17116,
+			"width": 260,
+			"height": 56
+		},
+		{
+			"id": "Blz9cpgKhuqtY75oUQw6I",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/pprof@Blz9cpgKhuqtY75oUQw6I.md",
+			"color": "#FFE599",
+			"x": 1160,
+			"y": 17000,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "RE2jfECHkWvy3ldDZL938",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/trace@RE2jfECHkWvy3ldDZL938.md",
+			"color": "#FFE599",
+			"x": 1160,
+			"y": 17104,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "7aTYeCd915F3UHqb6j0Az",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/race-detector@7aTYeCd915F3UHqb6j0Az.md",
+			"color": "#FFE599",
+			"x": 1160,
+			"y": 17208,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etiqueta-200",
+			"type": "text",
+			"text": "**Deployment & Tooling**",
+			"x": 810,
+			"y": 17376,
+			"width": 260,
+			"height": 56
+		},
+		{
+			"id": "zCUmPIGVslLfECqfUgAr2",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/building-executables@zCUmPIGVslLfECqfUgAr2.md",
+			"color": "#FFE599",
+			"x": 1160,
+			"y": 17312,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "mvcWcecHA_jyQY1txFgL_",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/cross-compilation@mvcWcecHA_jyQY1txFgL_.md",
+			"color": "#FFE599",
+			"x": 1160,
+			"y": 17416,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "etapa-15",
+			"type": "text",
+			"text": "## 15. Advanced Topics",
+			"x": 0,
+			"y": 17736,
+			"width": 300,
+			"height": 110,
+			"color": "6"
+		},
+		{
+			"id": "etiqueta-205",
+			"type": "text",
+			"text": "**Advanced Topics**",
+			"x": 460,
+			"y": 18112,
+			"width": 260,
+			"height": 56
+		},
+		{
+			"id": "_2JpTdzmXxszFCauJONCi",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/memory-mgmt-in-depth@_2JpTdzmXxszFCauJONCi.md",
+			"color": "#FFE599",
+			"x": 810,
+			"y": 17736,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "ixoXVtRlrvTittqQq-Bgo",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/escape-analysis@ixoXVtRlrvTittqQq-Bgo.md",
+			"color": "#FFE599",
+			"x": 810,
+			"y": 17840,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "GO50AoBOjO-EaK3s36jSS",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/reflection@GO50AoBOjO-EaK3s36jSS.md",
+			"color": "#FFE599",
+			"x": 810,
+			"y": 17944,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "tM-AAWqMJsYZ1i6DCfBeD",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/unsafe-package@tM-AAWqMJsYZ1i6DCfBeD.md",
+			"color": "#FFE599",
+			"x": 810,
+			"y": 18048,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "zmBYvecc5zSoLCinH68gc",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/build-constraints--tags@zmBYvecc5zSoLCinH68gc.md",
+			"color": "#FFE599",
+			"x": 810,
+			"y": 18152,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "mxbs96wFJ5XGDoETA0fU_",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/cgo-basics@mxbs96wFJ5XGDoETA0fU_.md",
+			"color": "#FFE599",
+			"x": 810,
+			"y": 18256,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "xsjUeyxweN2GbcjknDjT8",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/compiler--linker-flags@xsjUeyxweN2GbcjknDjT8.md",
+			"color": "#FFE599",
+			"x": 810,
+			"y": 18360,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "NlkrCAdUCJ7kU9meQJM5_",
+			"type": "file",
+			"file": "raw/roadmap-sh/golang/plugins--dynamic-loading@NlkrCAdUCJ7kU9meQJM5_.md",
+			"color": "#FFE599",
+			"x": 810,
+			"y": 18464,
+			"width": 320,
+			"height": 80
+		},
+		{
+			"id": "siguientes",
+			"type": "text",
+			"x": 0,
+			"y": 18784,
+			"width": 420,
+			"height": 200,
+			"color": "#4136D6",
+			"text": "**Visit the following roadmaps to keep learning**\n\n- [Backend](https://roadmap.sh/backend)\n- [DevOps](https://roadmap.sh/devops)\n- [Docker](https://roadmap.sh/docker)\n- [Kubernetes](https://roadmap.sh/kubernetes)"
+		}
+	],
+	"edges": [
+		{
+			"id": "e-titulo-procedencia",
+			"fromNode": "titulo",
+			"fromSide": "right",
+			"toNode": "procedencia",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-procedencia-leyenda",
+			"fromNode": "procedencia",
+			"fromSide": "right",
+			"toNode": "leyenda",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-leyenda-relacionados",
+			"fromNode": "leyenda",
+			"fromSide": "right",
+			"toNode": "relacionados",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-relacionados-faq",
+			"fromNode": "relacionados",
+			"fromSide": "right",
+			"toNode": "faq",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-001",
+			"fromNode": "WwLLyHL5psm0GOI9bmOne",
+			"fromSide": "right",
+			"toNode": "4PrkkoZ5fY-oow0O-bVhu",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-002",
+			"fromNode": "WwLLyHL5psm0GOI9bmOne",
+			"fromSide": "right",
+			"toNode": "2rlmLn_yQQV-7DpX1qT98",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-003",
+			"fromNode": "WwLLyHL5psm0GOI9bmOne",
+			"fromSide": "right",
+			"toNode": "J5mU0v491qrm-mr1W3Msd",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-004",
+			"fromNode": "WwLLyHL5psm0GOI9bmOne",
+			"fromSide": "right",
+			"toNode": "PHHviBSqhYDSNuHBFbw3l",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-005",
+			"fromNode": "WwLLyHL5psm0GOI9bmOne",
+			"fromSide": "right",
+			"toNode": "_3_tFOpQisx6DSP4Yc2E2",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-006",
+			"fromNode": "etapa-01",
+			"fromSide": "right",
+			"toNode": "WwLLyHL5psm0GOI9bmOne",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "ruta-01",
+			"fromNode": "titulo",
+			"fromSide": "bottom",
+			"toNode": "etapa-01",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "e-008",
+			"fromNode": "BZKSsTgm28WV4nA74NYHO",
+			"fromSide": "right",
+			"toNode": "pJUkMcrUvcxuR_w89-eEq",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-009",
+			"fromNode": "BZKSsTgm28WV4nA74NYHO",
+			"fromSide": "right",
+			"toNode": "QWixUXjC8YG-i1gsKVY1v",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-010",
+			"fromNode": "BZKSsTgm28WV4nA74NYHO",
+			"fromSide": "right",
+			"toNode": "-M-qrXwVt7HfJv0CSRNGS",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-011",
+			"fromNode": "BZKSsTgm28WV4nA74NYHO",
+			"fromSide": "right",
+			"toNode": "xUKsD2eTP9-RszHvKYp9Y",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-012",
+			"fromNode": "etiqueta-007",
+			"fromSide": "right",
+			"toNode": "BZKSsTgm28WV4nA74NYHO",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-014",
+			"fromNode": "etiqueta-013",
+			"fromSide": "right",
+			"toNode": "EAqL8Up3J63AWCZnqQph0",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-015",
+			"fromNode": "etiqueta-013",
+			"fromSide": "right",
+			"toNode": "EzaH378F3kOdQbczhVjhA",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-016",
+			"fromNode": "etiqueta-013",
+			"fromSide": "right",
+			"toNode": "Mn-M7kxOKEublJGitgjNA",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-017",
+			"fromNode": "0FJxELyk7_IiVHvZFFVm2",
+			"fromSide": "right",
+			"toNode": "etiqueta-013",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-018",
+			"fromNode": "0FJxELyk7_IiVHvZFFVm2",
+			"fromSide": "right",
+			"toNode": "PRTou83_rD0u7p2elGG4s",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-019",
+			"fromNode": "0FJxELyk7_IiVHvZFFVm2",
+			"fromSide": "right",
+			"toNode": "IAXI7OAAAG4fU6JvVNSZI",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-021",
+			"fromNode": "etiqueta-020",
+			"fromSide": "right",
+			"toNode": "nzPe6XVqhtOZFbea6f2Hg",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-022",
+			"fromNode": "etiqueta-020",
+			"fromSide": "right",
+			"toNode": "7h08RUNC_uAMI6vnGdcZ1",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-023",
+			"fromNode": "0FJxELyk7_IiVHvZFFVm2",
+			"fromSide": "right",
+			"toNode": "etiqueta-020",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-024",
+			"fromNode": "0FJxELyk7_IiVHvZFFVm2",
+			"fromSide": "right",
+			"toNode": "2IFxz3sFqDvUvzWNVwlWC",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-025",
+			"fromNode": "etiqueta-007",
+			"fromSide": "right",
+			"toNode": "0FJxELyk7_IiVHvZFFVm2",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-026",
+			"fromNode": "etiqueta-007",
+			"fromSide": "right",
+			"toNode": "ywiNCAAvpSVXTwWwguxSZ",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-027",
+			"fromNode": "etapa-02",
+			"fromSide": "right",
+			"toNode": "etiqueta-007",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "ruta-02",
+			"fromNode": "etapa-01",
+			"fromSide": "bottom",
+			"toNode": "etapa-02",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "e-029",
+			"fromNode": "etiqueta-028",
+			"fromSide": "right",
+			"toNode": "Eu8JV-_W-P_bCx_PglIW0",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-030",
+			"fromNode": "3aoMFQXIh3Qdo04isHwe_",
+			"fromSide": "right",
+			"toNode": "qUykEUH1-9Dzotc_ltV3g",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-031",
+			"fromNode": "3aoMFQXIh3Qdo04isHwe_",
+			"fromSide": "right",
+			"toNode": "PWrfmYnOJRlwgdFat91bC",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-032",
+			"fromNode": "3aoMFQXIh3Qdo04isHwe_",
+			"fromSide": "right",
+			"toNode": "j0zmfpaufr5TAZa_Bh8Vu",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-033",
+			"fromNode": "3aoMFQXIh3Qdo04isHwe_",
+			"fromSide": "right",
+			"toNode": "s1E4PQVVSlBeyNn7xBikW",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-034",
+			"fromNode": "etiqueta-028",
+			"fromSide": "right",
+			"toNode": "3aoMFQXIh3Qdo04isHwe_",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-035",
+			"fromNode": "etiqueta-028",
+			"fromSide": "right",
+			"toNode": "ZxZpReGdPq8ziSlYmf2nj",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-036",
+			"fromNode": "XupDuVRsM5VjdaNs7JaT5",
+			"fromSide": "right",
+			"toNode": "dMdOz2kUc8If3LcLZEfYf",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-037",
+			"fromNode": "etiqueta-028",
+			"fromSide": "right",
+			"toNode": "XupDuVRsM5VjdaNs7JaT5",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-038",
+			"fromNode": "wRwt9JHZPmq8uapxMjn0a",
+			"fromSide": "right",
+			"toNode": "XLj16RmCe4-nKHW52Ebhf",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-039",
+			"fromNode": "wRwt9JHZPmq8uapxMjn0a",
+			"fromSide": "right",
+			"toNode": "SW2uMlhfC-dnQakShs2km",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-040",
+			"fromNode": "etiqueta-028",
+			"fromSide": "right",
+			"toNode": "wRwt9JHZPmq8uapxMjn0a",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-041",
+			"fromNode": "etapa-03",
+			"fromSide": "right",
+			"toNode": "etiqueta-028",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "ruta-03",
+			"fromNode": "etapa-02",
+			"fromSide": "bottom",
+			"toNode": "etapa-03",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "e-042",
+			"fromNode": "C7wzT161ytHsCpO2zfmXo",
+			"fromSide": "right",
+			"toNode": "dC-1LotbW29C4zZJv6ak6",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-043",
+			"fromNode": "C7wzT161ytHsCpO2zfmXo",
+			"fromSide": "right",
+			"toNode": "2XaDvTJ5pyChgt1GFZF8W",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-044",
+			"fromNode": "C7wzT161ytHsCpO2zfmXo",
+			"fromSide": "right",
+			"toNode": "ZmPhiTrB8EK0LDdaJOhc8",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-045",
+			"fromNode": "etapa-04",
+			"fromSide": "right",
+			"toNode": "C7wzT161ytHsCpO2zfmXo",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-046",
+			"fromNode": "orpxzKHFcf1BDQSefHl6O",
+			"fromSide": "right",
+			"toNode": "ijS-b400c9BldRO6PlrC1",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-047",
+			"fromNode": "orpxzKHFcf1BDQSefHl6O",
+			"fromSide": "right",
+			"toNode": "j0w6e8Pksh30PKDvXj3yk",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-048",
+			"fromNode": "orpxzKHFcf1BDQSefHl6O",
+			"fromSide": "right",
+			"toNode": "Q6ic-AGG_gnXEOdmqom89",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-049",
+			"fromNode": "orpxzKHFcf1BDQSefHl6O",
+			"fromSide": "right",
+			"toNode": "PC-azlCZ6wDCn1_nRyhUn",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-050",
+			"fromNode": "orpxzKHFcf1BDQSefHl6O",
+			"fromSide": "right",
+			"toNode": "IWdAJ1BXqJv8EMYvFWRaH",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-051",
+			"fromNode": "orpxzKHFcf1BDQSefHl6O",
+			"fromSide": "right",
+			"toNode": "BRKryB5HawXyXeBWM4QqU",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-052",
+			"fromNode": "orpxzKHFcf1BDQSefHl6O",
+			"fromSide": "right",
+			"toNode": "O29VoTfPiU8GZ_c16ZJIp",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-053",
+			"fromNode": "etapa-04",
+			"fromSide": "right",
+			"toNode": "orpxzKHFcf1BDQSefHl6O",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "ruta-04",
+			"fromNode": "etapa-03",
+			"fromSide": "bottom",
+			"toNode": "etapa-04",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "e-054",
+			"fromNode": "axhcEfCEoFkLey4AbA84A",
+			"fromSide": "right",
+			"toNode": "MBafBhpEV_7qgDNPOIBBs",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-055",
+			"fromNode": "axhcEfCEoFkLey4AbA84A",
+			"fromSide": "right",
+			"toNode": "MUJfa0jIL_S_b2ndNpVVw",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-056",
+			"fromNode": "axhcEfCEoFkLey4AbA84A",
+			"fromSide": "right",
+			"toNode": "ai2s1bwiTcPzrXQTxFDwV",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-057",
+			"fromNode": "axhcEfCEoFkLey4AbA84A",
+			"fromSide": "right",
+			"toNode": "cEQ9NQX7ZkKLwz_hg9L_7",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-058",
+			"fromNode": "axhcEfCEoFkLey4AbA84A",
+			"fromSide": "right",
+			"toNode": "ZSiNvYDTW2RYyPttls5iz",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-059",
+			"fromNode": "axhcEfCEoFkLey4AbA84A",
+			"fromSide": "right",
+			"toNode": "HIvwT8Dcr6B2NjOjy9hFv",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-060",
+			"fromNode": "axhcEfCEoFkLey4AbA84A",
+			"fromSide": "right",
+			"toNode": "z8-8nt-3GA7uN-cvOI-Qn",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-061",
+			"fromNode": "etapa-05",
+			"fromSide": "right",
+			"toNode": "axhcEfCEoFkLey4AbA84A",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-062",
+			"fromNode": "naBjKGrTBzlpapXzLHfvG",
+			"fromSide": "right",
+			"toNode": "P0fUxEbb3bVYg35VWyg8R",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-063",
+			"fromNode": "naBjKGrTBzlpapXzLHfvG",
+			"fromSide": "right",
+			"toNode": "NfYlEY8f_YPITT6Exp3Iw",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-064",
+			"fromNode": "naBjKGrTBzlpapXzLHfvG",
+			"fromSide": "right",
+			"toNode": "oAvCO3GOKktkbmPahkPlT",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-066",
+			"fromNode": "etiqueta-065",
+			"fromSide": "right",
+			"toNode": "ItMgLOzaUCCdiTk221pAF",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-067",
+			"fromNode": "etiqueta-065",
+			"fromSide": "right",
+			"toNode": "GG0j6MNVudvITHEOXUxim",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-068",
+			"fromNode": "naBjKGrTBzlpapXzLHfvG",
+			"fromSide": "right",
+			"toNode": "etiqueta-065",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-069",
+			"fromNode": "etapa-05",
+			"fromSide": "right",
+			"toNode": "naBjKGrTBzlpapXzLHfvG",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "ruta-05",
+			"fromNode": "etapa-04",
+			"fromSide": "bottom",
+			"toNode": "etapa-05",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "e-071",
+			"fromNode": "etiqueta-070",
+			"fromSide": "right",
+			"toNode": "jx1vln8hqRJqVZfJi6CST",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-072",
+			"fromNode": "etiqueta-070",
+			"fromSide": "right",
+			"toNode": "6NKgb-OjGdT3QsMrDU05b",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-073",
+			"fromNode": "etiqueta-070",
+			"fromSide": "right",
+			"toNode": "99a4irV044ybZN-boMgHv",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-074",
+			"fromNode": "hIRMnPyHRGh8xCU8BTS2n",
+			"fromSide": "right",
+			"toNode": "nkONsPlFYCMqzWHTm_EPB",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-075",
+			"fromNode": "hIRMnPyHRGh8xCU8BTS2n",
+			"fromSide": "right",
+			"toNode": "ueJ7ndK2SKniDVjN2aUlO",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-076",
+			"fromNode": "hIRMnPyHRGh8xCU8BTS2n",
+			"fromSide": "right",
+			"toNode": "wK7GNTbOsMNs0N_1N4-dU",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-077",
+			"fromNode": "hIRMnPyHRGh8xCU8BTS2n",
+			"fromSide": "right",
+			"toNode": "4EJ4WnH2HA3ci2uoqmNex",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-078",
+			"fromNode": "hIRMnPyHRGh8xCU8BTS2n",
+			"fromSide": "right",
+			"toNode": "6r9XbwlBtHmJrhviG2cTD",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-079",
+			"fromNode": "etiqueta-070",
+			"fromSide": "right",
+			"toNode": "hIRMnPyHRGh8xCU8BTS2n",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-080",
+			"fromNode": "etapa-06",
+			"fromSide": "right",
+			"toNode": "etiqueta-070",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "ruta-06",
+			"fromNode": "etapa-05",
+			"fromSide": "bottom",
+			"toNode": "etapa-06",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "e-081",
+			"fromNode": "uEpTANOBHlFwCg5p44Lh0",
+			"fromSide": "right",
+			"toNode": "9EdDI0vJaEmz3XxXMrpX9",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-082",
+			"fromNode": "uEpTANOBHlFwCg5p44Lh0",
+			"fromSide": "right",
+			"toNode": "p7L4EUsjMnJlrbb-oDvlf",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-083",
+			"fromNode": "uEpTANOBHlFwCg5p44Lh0",
+			"fromSide": "right",
+			"toNode": "eWZzradMaH57H4mI7Qw6n",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-084",
+			"fromNode": "uEpTANOBHlFwCg5p44Lh0",
+			"fromSide": "right",
+			"toNode": "8o6A2kGnupGYaaTwgsTDp",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-085",
+			"fromNode": "uEpTANOBHlFwCg5p44Lh0",
+			"fromSide": "right",
+			"toNode": "36gt0FmNDxuIIV47aqBeH",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-086",
+			"fromNode": "etapa-07",
+			"fromSide": "right",
+			"toNode": "uEpTANOBHlFwCg5p44Lh0",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "ruta-07",
+			"fromNode": "etapa-06",
+			"fromSide": "bottom",
+			"toNode": "etapa-07",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "e-088",
+			"fromNode": "etiqueta-087",
+			"fromSide": "right",
+			"toNode": "7EKUfKx7_7lZOs3d84iyL",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-089",
+			"fromNode": "etiqueta-087",
+			"fromSide": "right",
+			"toNode": "0mMP6QR0V-Zi25njD1TFT",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-090",
+			"fromNode": "etiqueta-087",
+			"fromSide": "right",
+			"toNode": "dHk6Y0zFqxtCuDiQcHQsi",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-091",
+			"fromNode": "etiqueta-087",
+			"fromSide": "right",
+			"toNode": "LVaWjZfij6-z_uwkAc0MK",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-092",
+			"fromNode": "etiqueta-087",
+			"fromSide": "right",
+			"toNode": "s2WlOMMKNXf6O2Qiqcm_m",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-093",
+			"fromNode": "etiqueta-087",
+			"fromSide": "right",
+			"toNode": "vjfqq1XVS25FVe9smtel0",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-094",
+			"fromNode": "etiqueta-087",
+			"fromSide": "right",
+			"toNode": "2KyzUjcMiMgo_AvlPjYbx",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-095",
+			"fromNode": "etiqueta-087",
+			"fromSide": "right",
+			"toNode": "rR_BIgiSR63rVlO2Igzin",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-096",
+			"fromNode": "etapa-08",
+			"fromSide": "right",
+			"toNode": "etiqueta-087",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "ruta-08",
+			"fromNode": "etapa-07",
+			"fromSide": "bottom",
+			"toNode": "etapa-08",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "e-098",
+			"fromNode": "kep_536v13aS1V9XwHKSr",
+			"fromSide": "right",
+			"toNode": "zWXJOXo8dRnuTvYlWOL6r",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-099",
+			"fromNode": "kep_536v13aS1V9XwHKSr",
+			"fromSide": "right",
+			"toNode": "6rwVq1bMSHoGatEfm9hkp",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-100",
+			"fromNode": "kep_536v13aS1V9XwHKSr",
+			"fromSide": "right",
+			"toNode": "jOiAk5coeDNVXP2QiwQis",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-101",
+			"fromNode": "etiqueta-097",
+			"fromSide": "right",
+			"toNode": "kep_536v13aS1V9XwHKSr",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-102",
+			"fromNode": "etiqueta-097",
+			"fromSide": "right",
+			"toNode": "AcYzrGFrwmeVYFEfhEiSZ",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-103",
+			"fromNode": "etiqueta-097",
+			"fromSide": "right",
+			"toNode": "dA8SMhCev1NWNM1Tsxu57",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-104",
+			"fromNode": "etiqueta-097",
+			"fromSide": "right",
+			"toNode": "eBv3i2cNA7vc01jLAbB8m",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-105",
+			"fromNode": "etiqueta-097",
+			"fromSide": "right",
+			"toNode": "CysLmwRqmQzOGAKM01AKF",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-106",
+			"fromNode": "etapa-09",
+			"fromSide": "right",
+			"toNode": "etiqueta-097",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "ruta-09",
+			"fromNode": "etapa-08",
+			"fromSide": "bottom",
+			"toNode": "etapa-09",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "e-108",
+			"fromNode": "etiqueta-107",
+			"fromSide": "right",
+			"toNode": "08QOxnF3rKEDekrkX7w1j",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-109",
+			"fromNode": "EgXagvLpJkXUI2od5K1FD",
+			"fromSide": "right",
+			"toNode": "RBr1uAdngIsvSpIdHHOyV",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-110",
+			"fromNode": "EgXagvLpJkXUI2od5K1FD",
+			"fromSide": "right",
+			"toNode": "4_nvU_YOs9Psey5TZLQFb",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-111",
+			"fromNode": "etiqueta-107",
+			"fromSide": "right",
+			"toNode": "EgXagvLpJkXUI2od5K1FD",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-112",
+			"fromNode": "etiqueta-107",
+			"fromSide": "right",
+			"toNode": "z8ItWHAupaastLcXY3npY",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-113",
+			"fromNode": "nOI0juYhqJXNTiJBU4bKH",
+			"fromSide": "right",
+			"toNode": "6ydgmac11Zu9Ithe0kKj9",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-114",
+			"fromNode": "nOI0juYhqJXNTiJBU4bKH",
+			"fromSide": "right",
+			"toNode": "amqOwSgVFDymAsDIobwiK",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-115",
+			"fromNode": "etiqueta-107",
+			"fromSide": "right",
+			"toNode": "nOI0juYhqJXNTiJBU4bKH",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-116",
+			"fromNode": "vxB3aGreqWBrNhiu8hcPE",
+			"fromSide": "right",
+			"toNode": "p5u2tWRmRtyfBgKcSUHFU",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-117",
+			"fromNode": "vxB3aGreqWBrNhiu8hcPE",
+			"fromSide": "right",
+			"toNode": "gChqUzY3SbPJH0H0jcoAp",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-118",
+			"fromNode": "etiqueta-107",
+			"fromSide": "right",
+			"toNode": "vxB3aGreqWBrNhiu8hcPE",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-119",
+			"fromNode": "2yKVKaCXrcv5X4o2d6oqm",
+			"fromSide": "right",
+			"toNode": "8BrnnM7HM-bijbUDgnW49",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-120",
+			"fromNode": "2yKVKaCXrcv5X4o2d6oqm",
+			"fromSide": "right",
+			"toNode": "pN8EsuKUPDUKyskodu_sC",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-121",
+			"fromNode": "2yKVKaCXrcv5X4o2d6oqm",
+			"fromSide": "right",
+			"toNode": "loozcCzPzkni7BOdcvt1S",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-122",
+			"fromNode": "etiqueta-107",
+			"fromSide": "right",
+			"toNode": "2yKVKaCXrcv5X4o2d6oqm",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-123",
+			"fromNode": "etiqueta-107",
+			"fromSide": "right",
+			"toNode": "GoV8yaQARJmO47e0_l_GY",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-124",
+			"fromNode": "etapa-10",
+			"fromSide": "right",
+			"toNode": "etiqueta-107",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "ruta-10",
+			"fromNode": "etapa-09",
+			"fromSide": "bottom",
+			"toNode": "etapa-10",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "e-125",
+			"fromNode": "-Qy9DEWVYUNRHWiXXhIWU",
+			"fromSide": "right",
+			"toNode": "7SYEXD5r9WKEDfecQdO5d",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-126",
+			"fromNode": "-Qy9DEWVYUNRHWiXXhIWU",
+			"fromSide": "right",
+			"toNode": "-8E79Ns4q-uAgcxtghPzf",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-127",
+			"fromNode": "-Qy9DEWVYUNRHWiXXhIWU",
+			"fromSide": "right",
+			"toNode": "aK9EQO1JR9hYIMkS3mdai",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-128",
+			"fromNode": "-Qy9DEWVYUNRHWiXXhIWU",
+			"fromSide": "right",
+			"toNode": "uB1fE15OprBcwN7p7ffJF",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-129",
+			"fromNode": "-Qy9DEWVYUNRHWiXXhIWU",
+			"fromSide": "right",
+			"toNode": "9S1gkzBvt32uLy0IFZjrg",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-130",
+			"fromNode": "-Qy9DEWVYUNRHWiXXhIWU",
+			"fromSide": "right",
+			"toNode": "Z8j6Zkg1LYEYcoRgs23Ms",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-131",
+			"fromNode": "-Qy9DEWVYUNRHWiXXhIWU",
+			"fromSide": "right",
+			"toNode": "hFlbSSBMcJtjXNL8jAcbc",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-132",
+			"fromNode": "-Qy9DEWVYUNRHWiXXhIWU",
+			"fromSide": "right",
+			"toNode": "9K5ffACdKNPJiWPq4tUWD",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-133",
+			"fromNode": "-Qy9DEWVYUNRHWiXXhIWU",
+			"fromSide": "right",
+			"toNode": "iIPk-jK1vBCG_rKI_MPiu",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-134",
+			"fromNode": "etapa-11",
+			"fromSide": "right",
+			"toNode": "-Qy9DEWVYUNRHWiXXhIWU",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "ruta-11",
+			"fromNode": "etapa-10",
+			"fromSide": "bottom",
+			"toNode": "etapa-11",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "e-136",
+			"fromNode": "etiqueta-135",
+			"fromSide": "right",
+			"toNode": "nZkLFmm2GENL81y5LB0c1",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-137",
+			"fromNode": "etiqueta-135",
+			"fromSide": "right",
+			"toNode": "6-mr65JzXbRzIukE7jzoZ",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-138",
+			"fromNode": "etiqueta-135",
+			"fromSide": "right",
+			"toNode": "LjLbm4JEZ19howOkju7zQ",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-139",
+			"fromNode": "etiqueta-135",
+			"fromSide": "right",
+			"toNode": "Zt4FpqCEVlpMzclJeDiMs",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-140",
+			"fromNode": "etiqueta-135",
+			"fromSide": "right",
+			"toNode": "t9xOuLBrAzEvv2-bOU2hF",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-141",
+			"fromNode": "etiqueta-135",
+			"fromSide": "right",
+			"toNode": "27lhNAdKwRrc2S2ha3QNG",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-142",
+			"fromNode": "etapa-12",
+			"fromSide": "right",
+			"toNode": "etiqueta-135",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "ruta-12",
+			"fromNode": "etapa-11",
+			"fromSide": "bottom",
+			"toNode": "etapa-12",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "e-144",
+			"fromNode": "2fk1ewM42WnFlDejVETys",
+			"fromSide": "right",
+			"toNode": "3frPZLeFXnHroY7_Uk5Dn",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-145",
+			"fromNode": "2fk1ewM42WnFlDejVETys",
+			"fromSide": "right",
+			"toNode": "bmNLSk-XuK2EuLxPR1Sxh",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-146",
+			"fromNode": "2fk1ewM42WnFlDejVETys",
+			"fromSide": "right",
+			"toNode": "x9hDkF73rmvbewrgRgyOv",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-147",
+			"fromNode": "etiqueta-143",
+			"fromSide": "right",
+			"toNode": "2fk1ewM42WnFlDejVETys",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-148",
+			"fromNode": "CwGw3CDVLqErQGTwjzhmL",
+			"fromSide": "right",
+			"toNode": "NMLmbKjfMSqz-Iz2CooCl",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-150",
+			"fromNode": "etiqueta-149",
+			"fromSide": "right",
+			"toNode": "xM1uUCXNrJwfTgi9E75KV",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-151",
+			"fromNode": "etiqueta-149",
+			"fromSide": "right",
+			"toNode": "1qhqEYf6wYf5sfXgTUnmi",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-152",
+			"fromNode": "etiqueta-149",
+			"fromSide": "right",
+			"toNode": "5lJPsJwgy0_T7Xl6eQxuB",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-153",
+			"fromNode": "etiqueta-149",
+			"fromSide": "right",
+			"toNode": "p7yeYkbQKAjr2aA_eUno4",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-154",
+			"fromNode": "CwGw3CDVLqErQGTwjzhmL",
+			"fromSide": "right",
+			"toNode": "etiqueta-149",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-155",
+			"fromNode": "CwGw3CDVLqErQGTwjzhmL",
+			"fromSide": "right",
+			"toNode": "tBY6UB3gWZAxHPCFHoU_d",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-156",
+			"fromNode": "etiqueta-143",
+			"fromSide": "right",
+			"toNode": "CwGw3CDVLqErQGTwjzhmL",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-157",
+			"fromNode": "VcHHuIZ4lGzTxOoTwxA3e",
+			"fromSide": "right",
+			"toNode": "cOj6klfBzTQQ8G75umLQZ",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-158",
+			"fromNode": "VcHHuIZ4lGzTxOoTwxA3e",
+			"fromSide": "right",
+			"toNode": "fJdZIbAgOAB8nOEHQNsq6",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-159",
+			"fromNode": "etiqueta-143",
+			"fromSide": "right",
+			"toNode": "VcHHuIZ4lGzTxOoTwxA3e",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-160",
+			"fromNode": "mGia5cJ7HFVXM0Fx5xhQE",
+			"fromSide": "right",
+			"toNode": "TR7N68_evDMu3qWHbGJcz",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-161",
+			"fromNode": "mGia5cJ7HFVXM0Fx5xhQE",
+			"fromSide": "right",
+			"toNode": "4D8QsZVAUB9vGbVFgRHt4",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-162",
+			"fromNode": "etiqueta-143",
+			"fromSide": "right",
+			"toNode": "mGia5cJ7HFVXM0Fx5xhQE",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-163",
+			"fromNode": "o2EYfm1WSd8Eq_ZcXYreo",
+			"fromSide": "right",
+			"toNode": "N0EG-7sU9lGFwgidXuPkV",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-164",
+			"fromNode": "o2EYfm1WSd8Eq_ZcXYreo",
+			"fromSide": "right",
+			"toNode": "LOl-7BtdmYrBS0PTtHI1I",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-165",
+			"fromNode": "etiqueta-143",
+			"fromSide": "right",
+			"toNode": "o2EYfm1WSd8Eq_ZcXYreo",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-166",
+			"fromNode": "etapa-13",
+			"fromSide": "right",
+			"toNode": "etiqueta-143",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "ruta-13",
+			"fromNode": "etapa-12",
+			"fromSide": "bottom",
+			"toNode": "etapa-13",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "e-169",
+			"fromNode": "etiqueta-168",
+			"fromSide": "right",
+			"toNode": "rW4QPWIS2TWzFY0Ljny2N",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-170",
+			"fromNode": "etiqueta-168",
+			"fromSide": "right",
+			"toNode": "LXqEJwGA_0cVUbF6DVwBG",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-171",
+			"fromNode": "etiqueta-168",
+			"fromSide": "right",
+			"toNode": "k35Ogbvr9yTdJPo4RV4tM",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-172",
+			"fromNode": "etiqueta-168",
+			"fromSide": "right",
+			"toNode": "CPFiclXXVQCsbooA0iCEy",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-173",
+			"fromNode": "etiqueta-168",
+			"fromSide": "right",
+			"toNode": "5hnaPrYSBzxEIxFeg5tCK",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-174",
+			"fromNode": "etiqueta-168",
+			"fromSide": "right",
+			"toNode": "EskFmwCwOmZHcVzedPOJI",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-175",
+			"fromNode": "etiqueta-168",
+			"fromSide": "right",
+			"toNode": "bxXzXM0zUm1vux1DKOLyf",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-176",
+			"fromNode": "etiqueta-168",
+			"fromSide": "right",
+			"toNode": "SoD0P5k4aSVRN96XxR5on",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-177",
+			"fromNode": "etiqueta-168",
+			"fromSide": "right",
+			"toNode": "LnhQJVsEaS_gSijCUqAMq",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-178",
+			"fromNode": "etiqueta-167",
+			"fromSide": "right",
+			"toNode": "etiqueta-168",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-180",
+			"fromNode": "etiqueta-179",
+			"fromSide": "right",
+			"toNode": "qoQ6_5MgTu3ur1mkEgqG5",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-181",
+			"fromNode": "etiqueta-179",
+			"fromSide": "right",
+			"toNode": "6RpfXYHnOGmM6pZ6ZBb29",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-183",
+			"fromNode": "etiqueta-182",
+			"fromSide": "right",
+			"toNode": "ksimJz7uvSh80ZIekSn_-",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-184",
+			"fromNode": "etiqueta-182",
+			"fromSide": "right",
+			"toNode": "954ffF8CmXYX-L36Lfl44",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-185",
+			"fromNode": "etiqueta-182",
+			"fromSide": "right",
+			"toNode": "hgiNcGh3ggf8dBJ8C0HCL",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-186",
+			"fromNode": "etiqueta-179",
+			"fromSide": "right",
+			"toNode": "etiqueta-182",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-188",
+			"fromNode": "etiqueta-187",
+			"fromSide": "right",
+			"toNode": "K__satcG2ETNRFBpPqrLw",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-189",
+			"fromNode": "etiqueta-179",
+			"fromSide": "right",
+			"toNode": "etiqueta-187",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-190",
+			"fromNode": "etiqueta-167",
+			"fromSide": "right",
+			"toNode": "etiqueta-179",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-192",
+			"fromNode": "etiqueta-191",
+			"fromSide": "right",
+			"toNode": "TstTkc_-2RZMOqtSIklEM",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-193",
+			"fromNode": "etiqueta-191",
+			"fromSide": "right",
+			"toNode": "Jxt4HD2iA6lRXNRJIVCLs",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-194",
+			"fromNode": "etiqueta-167",
+			"fromSide": "right",
+			"toNode": "etiqueta-191",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-196",
+			"fromNode": "etiqueta-195",
+			"fromSide": "right",
+			"toNode": "Blz9cpgKhuqtY75oUQw6I",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-197",
+			"fromNode": "etiqueta-195",
+			"fromSide": "right",
+			"toNode": "RE2jfECHkWvy3ldDZL938",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-198",
+			"fromNode": "etiqueta-195",
+			"fromSide": "right",
+			"toNode": "7aTYeCd915F3UHqb6j0Az",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-199",
+			"fromNode": "etiqueta-167",
+			"fromSide": "right",
+			"toNode": "etiqueta-195",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-201",
+			"fromNode": "etiqueta-200",
+			"fromSide": "right",
+			"toNode": "zCUmPIGVslLfECqfUgAr2",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-202",
+			"fromNode": "etiqueta-200",
+			"fromSide": "right",
+			"toNode": "mvcWcecHA_jyQY1txFgL_",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-203",
+			"fromNode": "etiqueta-167",
+			"fromSide": "right",
+			"toNode": "etiqueta-200",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-204",
+			"fromNode": "etapa-14",
+			"fromSide": "right",
+			"toNode": "etiqueta-167",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "ruta-14",
+			"fromNode": "etapa-13",
+			"fromSide": "bottom",
+			"toNode": "etapa-14",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "e-206",
+			"fromNode": "etiqueta-205",
+			"fromSide": "right",
+			"toNode": "_2JpTdzmXxszFCauJONCi",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-207",
+			"fromNode": "etiqueta-205",
+			"fromSide": "right",
+			"toNode": "ixoXVtRlrvTittqQq-Bgo",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-208",
+			"fromNode": "etiqueta-205",
+			"fromSide": "right",
+			"toNode": "GO50AoBOjO-EaK3s36jSS",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-209",
+			"fromNode": "etiqueta-205",
+			"fromSide": "right",
+			"toNode": "tM-AAWqMJsYZ1i6DCfBeD",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-210",
+			"fromNode": "etiqueta-205",
+			"fromSide": "right",
+			"toNode": "zmBYvecc5zSoLCinH68gc",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-211",
+			"fromNode": "etiqueta-205",
+			"fromSide": "right",
+			"toNode": "mxbs96wFJ5XGDoETA0fU_",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-212",
+			"fromNode": "etiqueta-205",
+			"fromSide": "right",
+			"toNode": "xsjUeyxweN2GbcjknDjT8",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-213",
+			"fromNode": "etiqueta-205",
+			"fromSide": "right",
+			"toNode": "NlkrCAdUCJ7kU9meQJM5_",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "e-214",
+			"fromNode": "etapa-15",
+			"fromSide": "right",
+			"toNode": "etiqueta-205",
+			"toSide": "left",
+			"toEnd": "none",
+			"color": "#2B78E4"
+		},
+		{
+			"id": "ruta-15",
+			"fromNode": "etapa-14",
+			"fromSide": "bottom",
+			"toNode": "etapa-15",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "ruta-fin",
+			"fromNode": "etapa-15",
+			"fromSide": "bottom",
+			"toNode": "siguientes",
+			"toSide": "top",
+			"toEnd": "arrow"
+		},
+		{
+			"id": "rel-215",
+			"fromNode": "GoV8yaQARJmO47e0_l_GY",
+			"fromSide": "right",
+			"toNode": "7aTYeCd915F3UHqb6j0Az",
+			"toSide": "right",
+			"toEnd": "arrow",
+			"color": "2",
+			"label": "mismo tema"
+		},
+		{
+			"id": "rel-216",
+			"fromNode": "Jxt4HD2iA6lRXNRJIVCLs",
+			"fromSide": "right",
+			"toNode": "zmBYvecc5zSoLCinH68gc",
+			"toSide": "right",
+			"toEnd": "arrow",
+			"color": "2",
+			"label": "mismo tema"
+		},
+		{
+			"id": "rel-217",
+			"fromNode": "ItMgLOzaUCCdiTk221pAF",
+			"fromSide": "right",
+			"toNode": "_2JpTdzmXxszFCauJONCi",
+			"toSide": "right",
+			"toEnd": "arrow",
+			"color": "2",
+			"label": "mismo tema"
+		},
+		{
+			"id": "extra-218",
+			"toEnd": "arrow",
+			"fromNode": "_3_tFOpQisx6DSP4Yc2E2",
+			"fromSide": "right",
+			"toNode": "ywiNCAAvpSVXTwWwguxSZ",
+			"toSide": "right",
+			"color": "2",
+			"label": "relacionado"
+		},
+		{
+			"id": "extra-219",
+			"toEnd": "arrow",
+			"fromNode": "ywiNCAAvpSVXTwWwguxSZ",
+			"fromSide": "right",
+			"toNode": "SoD0P5k4aSVRN96XxR5on",
+			"toSide": "right",
+			"color": "2",
+			"label": "relacionado"
+		},
+		{
+			"id": "extra-220",
+			"toEnd": "arrow",
+			"fromNode": "kep_536v13aS1V9XwHKSr",
+			"fromSide": "right",
+			"toNode": "5hnaPrYSBzxEIxFeg5tCK",
+			"toSide": "right",
+			"color": "2",
+			"label": "relacionado"
+		},
+		{
+			"id": "extra-221",
+			"toEnd": "arrow",
+			"fromNode": "nZkLFmm2GENL81y5LB0c1",
+			"fromSide": "right",
+			"toNode": "EskFmwCwOmZHcVzedPOJI",
+			"toSide": "right",
+			"color": "2",
+			"label": "relacionado"
+		},
+		{
+			"id": "extra-222",
+			"toEnd": "arrow",
+			"fromNode": "t9xOuLBrAzEvv2-bOU2hF",
+			"fromSide": "right",
+			"toNode": "Blz9cpgKhuqtY75oUQw6I",
+			"toSide": "right",
+			"color": "2",
+			"label": "relacionado"
+		},
+		{
+			"id": "extra-223",
+			"toEnd": "arrow",
+			"fromNode": "SW2uMlhfC-dnQakShs2km",
+			"fromSide": "right",
+			"toNode": "uB1fE15OprBcwN7p7ffJF",
+			"toSide": "right",
+			"color": "2",
+			"label": "relacionado"
+		},
+		{
+			"id": "extra-224",
+			"toEnd": "arrow",
+			"fromNode": "hFlbSSBMcJtjXNL8jAcbc",
+			"fromSide": "right",
+			"toNode": "mGia5cJ7HFVXM0Fx5xhQE",
+			"toSide": "right",
+			"color": "2",
+			"label": "relacionado"
+		},
+		{
+			"id": "extra-225",
+			"toEnd": "arrow",
+			"fromNode": "CPFiclXXVQCsbooA0iCEy",
+			"fromSide": "right",
+			"toNode": "6RpfXYHnOGmM6pZ6ZBb29",
+			"toSide": "right",
+			"color": "2",
+			"label": "relacionado"
+		},
+		{
+			"id": "extra-226",
+			"toEnd": "arrow",
+			"fromNode": "PWrfmYnOJRlwgdFat91bC",
+			"fromSide": "right",
+			"toNode": "XupDuVRsM5VjdaNs7JaT5",
+			"toSide": "right",
+			"color": "2",
+			"label": "relacionado"
+		},
+		{
+			"id": "extra-227",
+			"toEnd": "arrow",
+			"fromNode": "ZxZpReGdPq8ziSlYmf2nj",
+			"fromSide": "right",
+			"toNode": "PC-azlCZ6wDCn1_nRyhUn",
+			"toSide": "right",
+			"color": "2",
+			"label": "relacionado"
+		},
+		{
+			"id": "extra-228",
+			"toEnd": "arrow",
+			"fromNode": "GG0j6MNVudvITHEOXUxim",
+			"fromSide": "right",
+			"toNode": "ixoXVtRlrvTittqQq-Bgo",
+			"toSide": "right",
+			"color": "2",
+			"label": "relacionado"
+		},
+		{
+			"id": "extra-229",
+			"toEnd": "arrow",
+			"fromNode": "4EJ4WnH2HA3ci2uoqmNex",
+			"fromSide": "right",
+			"toNode": "GO50AoBOjO-EaK3s36jSS",
+			"toSide": "right",
+			"color": "2",
+			"label": "relacionado"
+		}
+	]
+}
