@@ -1,0 +1,35 @@
+{
+  "permissions": {
+    "deny": [
+      "Edit(/raw/**)",
+      "Edit(/mis-notas/**)",
+      "Edit(/cards/**)",
+      "Edit(/adr/**)",
+      "Edit(/plantillas/**)",
+      "Edit(/tablero.base)",
+      "Edit(/.obsidian/**)",
+      "Bash(git push *)",
+      "Bash(git add -A*)",
+      "Bash(git add .)",
+      "Edit(/CLAUDE.md)",
+      "Edit(/README.md)",
+      "Edit(/.claude/**)"
+    ]
+  },
+  "sandbox": {
+    "enabled": true,
+    "failIfUnavailable": true,
+    "allowUnsandboxedCommands": false,
+    "filesystem": {
+      "denyWrite": [
+        "/home/kerbero/profile/repos/learning/raw",
+        "/home/kerbero/profile/repos/learning/mis-notas",
+        "/home/kerbero/profile/repos/learning/cards",
+        "/home/kerbero/profile/repos/learning/adr",
+        "/home/kerbero/profile/repos/learning/plantillas",
+        "/home/kerbero/profile/repos/learning/tablero.base",
+        "/home/kerbero/profile/repos/learning/.obsidian"
+      ]
+    }
+  }
+}

@@ -1,0 +1,12 @@
+views:
+  - type: kanban
+    name: View
+    filters:
+      and:
+        - file.folder == "cards"
+    groupBy:
+      property: file.folder
+      direction: ASC
+    sort:
+      - property: file.name
+        direction: DESC

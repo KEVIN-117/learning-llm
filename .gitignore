@@ -1,0 +1,12 @@
+# Obsidian: estado local
+.obsidian/workspace*.json
+.obsidian/cache
+
+# Plugins: solo se versiona su manifiesto y su configuración; el código se reinstala
+.obsidian/plugins/*/*
+!.obsidian/plugins/*/manifest.json
+!.obsidian/plugins/*/data.json
+.trash/
+
+# Sistema
+.DS_Store
